@@ -105,9 +105,12 @@ def test_english(report):
     assert "MEMORY" in text and "Possible upgrade" in text
 
 
-def test_colors_and_wrapping(report):
+def test_colors_and_wrapping(report, monkeypatch):
     text = run(["-r", report], color=True)[1]
     assert text == run(["-r", report])[1]  # pas de terminal : pas de couleurs — no terminal: no colors
+    # Couleurs forcées : la CI Windows n'a pas de vraie console où activer les séquences ANSI.
+    # Colors forced: the Windows CI has no real console in which to turn on ANSI sequences.
+    monkeypatch.setattr(cli, "_enable_ansi", lambda: True)
     out = io.StringIO()
     term = cli.Terminal(out, color=True, width=60)
     term.rows([("Libellé", "un texte assez long pour être coupé en plusieurs lignes à soixante colonnes", "watch")])

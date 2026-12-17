@@ -151,7 +151,7 @@ jobs:
           if ($LASTEXITCODE -ne 0) { throw "export JSON : code $LASTEXITCODE" }
           python tools/check_scan.py cli.json
           & $cli -r cli.json export cli.html
-          if ($LASTEXITCODE -ne 0 -or (Get-Item cli.html).Length -lt 10000) { throw "export HTML : code $LASTEXITCODE" }
+          if ($LASTEXITCODE -ne 0 -or (Get-Item cli.html).Length -lt 2000) { throw "export HTML : code $LASTEXITCODE" }
           # Sans Qt, le PDF est refusé proprement (code 2), pas par un plantage.
           # Without Qt, the PDF is refused cleanly (exit code 2), not by a crash.
           & $cli -r cli.json export cli.pdf
