@@ -8,6 +8,28 @@ Toutes les évolutions notables d'Atlas PC Monitor sont décrites ici. Le format
 [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et les numéros de version suivent
 [le versionnage sémantique](https://semver.org/lang/fr/).
 
+## [Unreleased]
+
+### English
+
+#### Added
+
+- Terminal version, `AtlasPCMonitor-CLI.exe` (or `python atlas_cli.py`): summary, findings with their advice, every detail page, search, comparison, exports and intervention sheet, in color in PowerShell or the Command Prompt. A console program without Qt, about three times lighter than the application; commands and pages in English or in French.
+
+#### Fixed
+
+- Tests: the sample inventory of the window tests is dated, so time-dependent findings (restart, drivers) no longer change with the day the tests run.
+
+### Français
+
+#### Ajouts
+
+- Version terminal, `AtlasPCMonitor-CLI.exe` (ou `python atlas_cli.py`) : résumé, constats avec leurs conseils, toutes les pages de détail, recherche, comparaison, exports et fiche d'intervention, en couleur dans PowerShell ou l'Invite de commandes. Programme console sans Qt, environ trois fois plus léger que l'application ; commandes et pages en français ou en anglais.
+
+#### Corrections
+
+- Tests : l'inventaire d'exemple des tests de la fenêtre est daté, pour que les constats qui dépendent du temps (redémarrage, pilotes) ne changent plus selon le jour où les tests tournent.
+
 ## [1.3.0] - 2026-11-16
 
 ### English

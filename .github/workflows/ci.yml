@@ -133,13 +133,41 @@ jobs:
           $p = Start-Process -FilePath dist\AtlasPCMonitor.exe -ArgumentList "onefile.json", "--pdf", "-o", "onefile.pdf" -Wait -PassThru
           if ($p.ExitCode -ne 0) { throw "Export PDF (fichier unique) : code $($p.ExitCode)" }
           if ((Get-Item onefile.pdf).Length -lt 10000) { throw "onefile.pdf invalide" }
-          Get-Item dist\AtlasPCMonitor.exe, AtlasPCMonitor-windows.zip | Format-Table Name, @{n="Mo"; e={[math]::Round($_.Length / 1MB, 1)}}
+      - name: Version terminal (console, sans Qt)
+        run: pyinstaller atlas_cli.spec --noconfirm
+      - name: Lancer la version terminal
+        shell: pwsh
+        run: |
+          # Exécutable console : sa sortie arrive directement dans le journal, sur un vrai inventaire.
+          # Console executable: its output goes straight into the log, on a real inventory.
+          $cli = "dist\AtlasPCMonitor-CLI.exe"
+          & $cli --no-color
+          if ($LASTEXITCODE -ne 0) { throw "résumé : code $LASTEXITCODE" }
+          & $cli --no-color constats
+          if ($LASTEXITCODE -ne 0) { throw "constats : code $LASTEXITCODE" }
+          & $cli --no-color --lang en show all | Out-Null
+          if ($LASTEXITCODE -ne 0) { throw "pages : code $LASTEXITCODE" }
+          & $cli export cli.json
+          if ($LASTEXITCODE -ne 0) { throw "export JSON : code $LASTEXITCODE" }
+          python tools/check_scan.py cli.json
+          & $cli -r cli.json export cli.html
+          if ($LASTEXITCODE -ne 0 -or (Get-Item cli.html).Length -lt 10000) { throw "export HTML : code $LASTEXITCODE" }
+          # Sans Qt, le PDF est refusé proprement (code 2), pas par un plantage.
+          # Without Qt, the PDF is refused cleanly (exit code 2), not by a crash.
+          & $cli -r cli.json export cli.pdf
+          if ($LASTEXITCODE -ne 2) { throw "export PDF sans Qt : code $LASTEXITCODE au lieu de 2" }
+          $global:LASTEXITCODE = 0
+          $version = python -c "import atlas; print(atlas.__version__)"
+          $info = (Get-Item $cli).VersionInfo
+          if ($info.ProductVersion -ne $version -or $info.FileDescription -ne "Atlas PC Monitor (terminal)") { throw "Propriétés : $($info.FileDescription) $($info.ProductVersion)" }
+          Get-Item dist\AtlasPCMonitor.exe, $cli, AtlasPCMonitor-windows.zip | Format-Table Name, @{n="Mo"; e={[math]::Round($_.Length / 1MB, 1)}}
       - uses: actions/upload-artifact@v7
         with:
           name: AtlasPCMonitor-windows
           path: |
             AtlasPCMonitor-windows.zip
             dist/AtlasPCMonitor.exe
+            dist/AtlasPCMonitor-CLI.exe
 
   linux-appimage:
     name: Paquets Linux (AppImage, .deb, .rpm)
@@ -279,6 +307,7 @@ jobs:
 
           - `AtlasPCMonitor.exe`: single file for Windows 10/11, run it directly · fichier unique pour Windows 10/11, à lancer directement.
           - `AtlasPCMonitor-windows.zip`: the same application as a folder, faster start and fewer antivirus warnings · la même application en dossier, démarrage plus rapide et moins d'alertes antivirus.
+          - `AtlasPCMonitor-CLI.exe`: terminal version for PowerShell or the Command Prompt, no graphical interface · version terminal pour PowerShell ou l'Invite de commandes, sans interface graphique.
           - `AtlasPCMonitor-*-x86_64.AppImage`: report viewer for Linux (glibc 2.35 or later) · visionneuse de rapports pour Linux (glibc 2.35 ou plus).
           - `atlas-pc-monitor_*_amd64.deb`: the same viewer as a package for Debian, Ubuntu, Linux Mint · la même visionneuse en paquet pour Debian, Ubuntu, Linux Mint.
           - `atlas-pc-monitor-*.x86_64.rpm`: the same viewer as a package for Fedora, openSUSE · la même visionneuse en paquet pour Fedora, openSUSE.
@@ -286,9 +315,9 @@ jobs:
 
           The executables are not code-signed: SmartScreen may ask for confirmation (More info → Run anyway). · Les exécutables ne sont pas signés : SmartScreen peut demander une confirmation (Informations complémentaires → Exécuter quand même).
           NOTES
-          cp artefacts/dist/AtlasPCMonitor.exe artefacts/AtlasPCMonitor-windows.zip artefacts/AtlasPCMonitor-*-x86_64.AppImage .
+          cp artefacts/dist/AtlasPCMonitor.exe artefacts/dist/AtlasPCMonitor-CLI.exe artefacts/AtlasPCMonitor-windows.zip artefacts/AtlasPCMonitor-*-x86_64.AppImage .
           cp artefacts/atlas-pc-monitor_*_amd64.deb artefacts/atlas-pc-monitor-*.x86_64.rpm .
-          files="AtlasPCMonitor.exe AtlasPCMonitor-windows.zip $(ls AtlasPCMonitor-*-x86_64.AppImage atlas-pc-monitor_*_amd64.deb atlas-pc-monitor-*.x86_64.rpm)"
+          files="AtlasPCMonitor.exe AtlasPCMonitor-CLI.exe AtlasPCMonitor-windows.zip $(ls AtlasPCMonitor-*-x86_64.AppImage atlas-pc-monitor_*_amd64.deb atlas-pc-monitor-*.x86_64.rpm)"
           sha256sum $files > SHA256SUMS.txt
           cat SHA256SUMS.txt
           gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --verify-tag \

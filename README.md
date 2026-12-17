@@ -30,6 +30,8 @@ like a circuit board.
 - **Sharing mode**: hides the machine's identifiers before a screenshot or an export.
 - **Comparison** with an older report: what changed on the machine.
 - **JSON, PDF, HTML and text exports**, and a **command line** to do everything without the interface.
+- **Terminal version** (`AtlasPCMonitor-CLI.exe`): summary, findings and every page in color in PowerShell or
+  the Command Prompt, without the graphical interface.
 - **Report viewer**, on Windows as well as on Linux (AppImage): open a JSON report made on another PC,
   with its findings, intervention sheet and comparison.
 - **English and French**: interface, findings, reports and intervention sheet, switched with the **EN/FR**
@@ -165,6 +167,33 @@ python atlas_pc.py --help
 
 The `--debug` log contains the raw inventory, **not masked**.
 
+### Terminal version
+
+`AtlasPCMonitor-CLI.exe` (or `python atlas_cli.py`) shows the same diagnosis in a terminal (PowerShell,
+Command Prompt, Windows Terminal), in color, without the graphical interface. It is a console program,
+about three times lighter than the application, as it does not need Qt.
+
+```
+AtlasPCMonitor-CLI.exe                       summary: computer, findings, components
+AtlasPCMonitor-CLI.exe findings              every finding, with its advice
+AtlasPCMonitor-CLI.exe show memory           one detail page (show all: every page)
+AtlasPCMonitor-CLI.exe pages                 list of the pages: system, processor, memory, storage…
+AtlasPCMonitor-CLI.exe search ddr4           search across every page
+AtlasPCMonitor-CLI.exe compare old.json      what changed since an earlier report
+AtlasPCMonitor-CLI.exe export report.html    report as HTML, JSON or text
+AtlasPCMonitor-CLI.exe sheet sheet.html --client "Jane Smith"
+                                             intervention sheet
+AtlasPCMonitor-CLI.exe -r report.json        works on a report instead of scanning this computer
+AtlasPCMonitor-CLI.exe findings --fail-on watch
+                                             exit code 3 if something is to watch or to fix (scripts)
+```
+
+Commands also take their French name (`constats`, `page`, `chercher`, `comparer`, `fiche`), and pages
+their name in either language (`memoire` or `memory`, or the beginning: `mem`). `--partage` hides the
+identifiers, `--lang en` switches to English, and `--no-color` (or the `NO_COLOR` variable) removes the
+colors; they are also left out when the output goes to a file. PDF export needs the application:
+`AtlasPCMonitor.exe --pdf -o report.pdf`.
+
 ### Standalone executable
 
 ```
@@ -172,6 +201,7 @@ python -m pip install -r requirements-dev.txt pillow
 set "QT_QPA_PLATFORM=offscreen" && python tools/make_icon.py build/atlas-pc-monitor.ico
 pyinstaller atlas_pc.spec --noconfirm                           → dist/AtlasPCMonitor/ folder
 set "ATLAS_ONEFILE=1" && pyinstaller atlas_pc.spec --noconfirm   → single file dist/AtlasPCMonitor.exe
+pyinstaller atlas_cli.spec --noconfirm                          → terminal version dist/AtlasPCMonitor-CLI.exe
 ```
 
 The folder (“onedir”) is distributed whole, zipped: it starts faster and antivirus software and
@@ -244,6 +274,7 @@ The manual checks to run on real PCs are listed (in French) in [`docs/ESSAIS-WIN
 | File | Role |
 | --- | --- |
 | `atlas_pc.py` | launcher |
+| `atlas_cli.py`, `atlas/cli.py` | terminal version: commands, colors, layout |
 | `atlas/collect.py` | PowerShell script, call, inventory normalization |
 | `atlas/findings.py` | finding rules and their thresholds |
 | `atlas/pages.py` | page content, search, report comparison |
@@ -301,6 +332,8 @@ carte électronique.
 - **Mode partage** : masque les identifiants du poste avant une capture ou un export.
 - **Comparaison** avec un ancien rapport : ce qui a changé sur le poste.
 - **Exports** JSON, PDF, HTML et texte, et une **ligne de commande** pour tout faire sans interface.
+- **Version terminal** (`AtlasPCMonitor-CLI.exe`) : résumé, constats et toutes les pages en couleur dans
+  PowerShell ou l'Invite de commandes, sans interface graphique.
 - **Visionneuse de rapports**, sous Windows comme sous Linux (AppImage) : ouvrir un rapport JSON fait
   sur un autre PC, avec ses constats, sa fiche d'intervention et la comparaison.
 - **Français et anglais** : interface, constats, rapports et fiche d'intervention, au choix avec le bouton
@@ -438,6 +471,33 @@ python atlas_pc.py --help
 
 Le journal `--debug` contient l'inventaire brut, **non masqué**.
 
+### Version terminal
+
+`AtlasPCMonitor-CLI.exe` (ou `python atlas_cli.py`) affiche le même diagnostic dans un terminal
+(PowerShell, Invite de commandes, Windows Terminal), en couleur, sans interface graphique. C'est un
+programme console, environ trois fois plus léger que l'application, car il se passe de Qt.
+
+```
+AtlasPCMonitor-CLI.exe                       résumé : poste, constats, composants
+AtlasPCMonitor-CLI.exe constats              tous les constats, avec leurs conseils
+AtlasPCMonitor-CLI.exe page memoire          une page de détail (page all : toutes)
+AtlasPCMonitor-CLI.exe pages                 liste des pages : systeme, processeur, memoire, stockage…
+AtlasPCMonitor-CLI.exe chercher ddr4         recherche dans toutes les pages
+AtlasPCMonitor-CLI.exe comparer ancien.json  ce qui a changé depuis un rapport antérieur
+AtlasPCMonitor-CLI.exe export rapport.html   rapport en HTML, JSON ou texte
+AtlasPCMonitor-CLI.exe fiche fiche.html --client "Mme Dupont"
+                                             fiche d'intervention
+AtlasPCMonitor-CLI.exe -r rapport.json       travaille sur un rapport au lieu d'analyser ce poste
+AtlasPCMonitor-CLI.exe constats --fail-on watch
+                                             code de sortie 3 s'il y a quelque chose à surveiller ou à corriger (scripts)
+```
+
+Les commandes ont aussi leur nom anglais (`findings`, `show`, `search`, `compare`, `sheet`), et les pages
+se nomment dans l'une ou l'autre langue (`memoire` ou `memory`, ou leur début : `mem`). `--partage`
+masque les identifiants, `--lang en` passe en anglais et `--no-color` (ou la variable `NO_COLOR`) retire
+les couleurs ; elles disparaissent aussi quand la sortie part dans un fichier. L'export PDF demande
+l'application : `AtlasPCMonitor.exe --pdf -o rapport.pdf`.
+
 ### Exécutable autonome
 
 ```
@@ -445,6 +505,7 @@ python -m pip install -r requirements-dev.txt pillow
 set "QT_QPA_PLATFORM=offscreen" && python tools/make_icon.py build/atlas-pc-monitor.ico
 pyinstaller atlas_pc.spec --noconfirm                           → dossier dist/AtlasPCMonitor/
 set "ATLAS_ONEFILE=1" && pyinstaller atlas_pc.spec --noconfirm   → fichier unique dist/AtlasPCMonitor.exe
+pyinstaller atlas_cli.spec --noconfirm                          → version terminal dist/AtlasPCMonitor-CLI.exe
 ```
 
 Le dossier (« onedir ») se distribue entier, zippé : il démarre plus vite et les antivirus comme
@@ -517,6 +578,7 @@ Les essais à faire à la main sur de vrais PC sont listés dans [`docs/ESSAIS-W
 | Fichier | Rôle |
 | --- | --- |
 | `atlas_pc.py` | lanceur |
+| `atlas_cli.py`, `atlas/cli.py` | version terminal : commandes, couleurs, mise en page |
 | `atlas/collect.py` | script PowerShell, appel, normalisation de l'inventaire |
 | `atlas/findings.py` | règles des constats et leurs seuils |
 | `atlas/pages.py` | contenu des pages, recherche, comparaison de rapports |

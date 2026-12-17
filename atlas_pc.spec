@@ -17,10 +17,11 @@
 #   AtlasPCMonitor.exe --json -o report.json
 
 import os
-import re
 import sys
 
-VERSION = re.search(r'__version__ = "([^"]+)"', open("atlas/__init__.py", encoding="utf-8").read()).group(1)
+# Propriétés de l'exe, communes avec atlas_cli.spec — exe properties, shared with atlas_cli.spec
+sys.path.insert(0, os.path.join(SPECPATH, "packaging", "windows"))
+from version_info import version_info  # noqa: E402
 
 a = Analysis(
     ["atlas_pc.py"],
@@ -62,36 +63,7 @@ pyz = PYZ(a.pure)
 ICON = "build/atlas-pc-monitor.ico" if os.path.exists("build/atlas-pc-monitor.ico") else None
 
 
-def version_info():
-    """Propriétés du fichier .exe (onglet « Détails » de l'Explorateur) ; seulement sous Windows.
-
-    Properties of the .exe file (Explorer's "Details" tab); Windows only.
-    """
-    if sys.platform != "win32":
-        return None
-    from PyInstaller.utils.win32 import versioninfo as v
-
-    numbers = tuple(int(n) for n in re.findall(r"\d+", VERSION)[:3]) + (0,)
-    strings = {
-        "CompanyName": "Bulls64",
-        "FileDescription": "Atlas PC Monitor",
-        "FileVersion": VERSION,
-        "InternalName": "AtlasPCMonitor",
-        "LegalCopyright": "© 2026 Bulls64 — MIT License",
-        "OriginalFilename": "AtlasPCMonitor.exe",
-        "ProductName": "Atlas PC Monitor",
-        "ProductVersion": VERSION,
-    }
-    return v.VSVersionInfo(
-        ffi=v.FixedFileInfo(filevers=numbers, prodvers=numbers),
-        kids=[
-            v.StringFileInfo([v.StringTable("040904B0", [v.StringStruct(k, val) for k, val in strings.items()])]),
-            v.VarFileInfo([v.VarStruct("Translation", [0x0409, 1200])]),
-        ],
-    )
-
-
-VERSION_INFO = version_info()
+VERSION_INFO = version_info("AtlasPCMonitor", "Atlas PC Monitor")
 
 if os.environ.get("ATLAS_ONEFILE", "").strip() == "1":
     exe = EXE(pyz, a.scripts, a.binaries, a.datas, [], name="AtlasPCMonitor", console=False, upx=False, icon=ICON, version=VERSION_INFO)

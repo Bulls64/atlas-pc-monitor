@@ -8,6 +8,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 GIB = 1024**3
 
+# Date d'analyse de l'inventaire d'exemple, deux jours après son dernier démarrage (LastBootUpTime).
+# Scan date of the sample inventory, two days after its last boot (LastBootUpTime).
+SAMPLE_CAPTURED_AT = "2026-11-11T10:30:00+01:00"
+
 # Ce que renverrait le script PowerShell sur un portable type (valeurs fictives).
 # What the PowerShell script would return on a typical laptop (made-up values).
 PAYLOAD = {
@@ -198,7 +202,7 @@ def data(payload, monkeypatch):
     monkeypatch.setattr(collect, "is_windows", lambda: True)
     stdout = "﻿" + json.dumps(payload, ensure_ascii=False)
     result = collect.scan(runner=lambda: (0, stdout, ""))
-    result["captured_at"] = "2026-11-11T10:30:00+01:00"
+    result["captured_at"] = SAMPLE_CAPTURED_AT
     return result
 
 
@@ -217,7 +221,11 @@ def win(qtbot, monkeypatch, tmp_path):
     theme.set_theme("dark")
 
     def fake_scan():
-        return collect.scan(runner=lambda: (0, json.dumps(PAYLOAD), ""))
+        result = collect.scan(runner=lambda: (0, json.dumps(PAYLOAD), ""))
+        # Date d'analyse figée : sinon les constats qui dépendent du temps (redémarrage, pilotes) changent selon le jour du test.
+        # Fixed scan date: otherwise the time-dependent findings (restart, drivers) change with the day of the test.
+        result["captured_at"] = SAMPLE_CAPTURED_AT
+        return result
 
     w = window.MainWindow(scanner=fake_scan)
     qtbot.addWidget(w)
