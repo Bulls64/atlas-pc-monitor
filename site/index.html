@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas PC Monitor — inventaire et diagnostic de PC Windows</title>
+<meta name="description" content="Atlas PC Monitor inventorie le matériel d&#x27;un PC Windows, signale ce qu&#x27;il faut corriger et prépare la fiche d&#x27;intervention. Gratuit, open source, hors ligne.">
+<meta name="theme-color" content="#0c1512">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://bulls64.github.io/atlas-pc-monitor/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Atlas PC Monitor">
+<meta property="og:description" content="Atlas PC Monitor inventorie le matériel d&#x27;un PC Windows, signale ce qu&#x27;il faut corriger et prépare la fiche d&#x27;intervention. Gratuit, open source, hors ligne.">
+<meta property="og:url" content="https://bulls64.github.io/atlas-pc-monitor/">
+<meta property="og:image" content="https://bulls64.github.io/atlas-pc-monitor/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0c1512}
+.board{background-color:#0c1512;background-image:radial-gradient(rgba(238,244,240,0.06) 1px,transparent 1px);background-size:22px 22px}
+a{color:#52d6c2;text-decoration:none}a:hover{color:#8fe8da}
+.btn:hover{filter:brightness(1.08)}
+.ghost:hover{background:rgba(233,164,61,0.10)}
+.tab:hover{border-color:rgba(233,164,61,0.55)}
+.dl:hover{border-color:rgba(233,164,61,0.55);background:#1a2f28}
+a:focus-visible,button:focus-visible{outline:2px solid #52d6c2;outline-offset:3px}
+
+.tab{font: 500 15px Inter, sans-serif; padding: 11px 18px; min-height: 44px; border-radius: 999px; cursor: pointer; background: #142520; color: #eef4f0; border: 1px solid rgba(233,164,61,0.25)}
+.tab[aria-selected="true"]{font-weight: 600; background: #e8a33d; color: #16110a; border: 1px solid #e8a33d}
+.panel[hidden]{display: none !important}
+html{scroll-behavior: smooth}
+section[id]{scroll-margin-top: 80px}
+@media (max-width: 640px){header{position: static !important}}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior: auto}}
+</style>
+</head>
+<body>
+<div class="board" style="font-family: Inter, system-ui, sans-serif; color: #eef4f0; min-height: 100vh">
+
+<header style="position: sticky; top: 0; z-index: 10; background: rgba(12,21,18,0.92); border-bottom: 1px solid rgba(233,164,61,0.18); backdrop-filter: blur(8px)">
+<nav aria-label="Navigation principale" style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<a href="#accueil" style="display: flex; align-items: center; gap: 12px; color: #eef4f0">
+<svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true"><g stroke="#c98a4b" stroke-width="2" stroke-linecap="round"><path d="M13 3v4M13 33v4M3 13h4M33 13h4M20 3v4M20 33v4M3 20h4M33 20h4M27 3v4M27 33v4M3 27h4M33 27h4"></path></g><rect x="8" y="8" width="24" height="24" rx="4" fill="#1a2f28" stroke="#e8a33d" stroke-width="2"></rect><path d="M20 13l7 7-7 7-7-7z" fill="#52d6c2"></path><circle cx="12.5" cy="12.5" r="1.6" fill="#e8a33d"></circle></svg>
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: 0.04em">ATLAS PC MONITOR</span>
+</a>
+<div style="display: flex; align-items: center; gap: 22px; flex-wrap: wrap; font-size: 15px">
+<a href="#fonctionnalites" style="color: #a9bdb4">Fonctionnalités</a>
+<a href="#apercu" style="color: #a9bdb4">Aperçu</a>
+<a href="#confidentialite" style="color: #a9bdb4">Confidentialité</a>
+<a href="https://github.com/Bulls64/atlas-pc-monitor" style="color: #a9bdb4">GitHub</a>
+<a class="btn" href="#telecharger" style="background: #e8a33d; color: #16110a; font-weight: 600; padding: 11px 18px; border-radius: 8px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Télécharger</a>
+</div>
+</nav>
+</header>
+
+<main>
+<section id="accueil" style="max-width: 1200px; margin: 0 auto; padding: 88px 24px 72px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; color: #e8a33d">INVENTAIRE · DIAGNOSTIC · WINDOWS 10 ET 11</p>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(40px, 5.2vw, 64px); line-height: 1.04; letter-spacing: -0.02em">Ce qu'il y a dans le PC. Et ce qui cloche.</h1>
+<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #a9bdb4; max-width: 540px">Atlas PC Monitor inventorie tout le matériel d'un PC Windows en une seule analyse, signale ce qu'il faut corriger avec un conseil pour chaque point, et prépare la fiche d'intervention à imprimer.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a class="btn" href="https://github.com/Bulls64/atlas-pc-monitor/releases/download/v1.3.0/AtlasPCMonitor.exe" style="background: #e8a33d; color: #16110a; font-weight: 600; font-size: 16px; padding: 14px 22px; border-radius: 10px; display: inline-flex; align-items: center; gap: 10px">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"></path></svg>
+Télécharger pour Windows</a>
+<a class="ghost" href="https://github.com/Bulls64/atlas-pc-monitor" style="color: #eef4f0; font-weight: 500; font-size: 16px; padding: 14px 22px; border-radius: 10px; border: 1px solid rgba(233,164,61,0.30); display: inline-flex; align-items: center">Voir le code sur GitHub</a>
+</div>
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #a9bdb4">v1.3.0 · gratuit · open source (MIT) · français et anglais</p>
+</div>
+<figure style="flex: 1 1 560px; min-width: 0; margin: 0; position: relative">
+<div style="border: 1px solid rgba(233,164,61,0.30); border-radius: 14px; overflow: hidden; background: #142520; box-shadow: 0 30px 80px rgba(0,0,0,0.45)">
+<img src="img/vue-ensemble.webp" width="1320" height="1112" fetchpriority="high" alt="Vue d'ensemble d'Atlas PC Monitor : plan de carte des composants, constats et résumé du poste" style="display: block; width: 100%; height: auto">
+</div>
+<figcaption style="margin-top: 12px; font-size: 13px; color: #a9bdb4">Vue d'ensemble : chaque composant sur le plan de la carte, avec son état.</figcaption>
+</figure>
+</section>
+
+<section aria-label="En bref" style="border-top: 1px solid rgba(233,164,61,0.18); border-bottom: 1px solid rgba(233,164,61,0.18); background: rgba(20,37,32,0.6)">
+<div style="max-width: 1200px; margin: 0 auto; padding: 32px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px">
+<div><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 30px; color: #e8a33d">1 requête</p><p style="margin: 6px 0 0; font-size: 15px; color: #a9bdb4">PowerShell/CIM pour tout l'inventaire</p></div>
+<div><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 30px; color: #e8a33d">0 donnée envoyée</p><p style="margin: 6px 0 0; font-size: 15px; color: #a9bdb4">fonctionne hors ligne, sans télémétrie</p></div>
+<div><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 30px; color: #e8a33d">4 formats</p><p style="margin: 6px 0 0; font-size: 15px; color: #a9bdb4">d'export : PDF, HTML, JSON, texte</p></div>
+<div><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 30px; color: #e8a33d">2 langues</p><p style="margin: 6px 0 0; font-size: 15px; color: #a9bdb4">français et anglais, en un clic</p></div>
+</div>
+</section>
+
+<section id="fonctionnalites" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px 40px">
+<p style="margin: 0 0 12px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; color: #e8a33d">FONCTIONNALITÉS</p>
+<h2 style="margin: 0 0 16px; font-family: 'Space Grotesk', sans-serif; font-size: 42px; line-height: 1.1; letter-spacing: -0.01em; max-width: 760px">Pensé pour l'atelier : du diagnostic à la fiche remise au client.</h2>
+<p style="margin: 0 0 48px; font-size: 18px; line-height: 1.6; color: #a9bdb4; max-width: 720px">Brancher, lancer, lire. Atlas PC Monitor remplace l'aller-retour entre les informations système, le Gestionnaire de périphériques et les outils de chaque composant.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
+<article style="background: #142520; border: 1px solid rgba(233,164,61,0.18); border-radius: 12px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 600; color: #52d6c2; letter-spacing: 0.08em">INVENTAIRE</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600">Tout le matériel, une analyse</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #a9bdb4">Machine, BIOS/UEFI, processeur, mémoire, cartes graphiques et écrans, disques, réseau, audio, batterie, TPM, démarrage sécurisé, activation de Windows.</p>
+</article>
+<article style="background: #142520; border: 1px solid rgba(233,164,61,0.18); border-radius: 12px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 600; color: #52d6c2; letter-spacing: 0.08em">CONSTATS</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600">Un diagnostic qui conseille</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #a9bdb4">Chaque problème trouvé est classé par urgence et vient avec ce qu’il faut faire, du disque usé à la mémoire mal montée.</p>
+</article>
+<article style="background: #142520; border: 1px solid rgba(233,164,61,0.18); border-radius: 12px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 600; color: #52d6c2; letter-spacing: 0.08em">FICHE A4</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600">Fiche d&#x27;intervention</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #a9bdb4">Machine, constats, demande du client et travaux réalisés sur une page, à imprimer ou à enregistrer en PDF.</p>
+</article>
+<article style="background: #142520; border: 1px solid rgba(233,164,61,0.18); border-radius: 12px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 600; color: #52d6c2; letter-spacing: 0.08em">MÉMOIRE</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600">Conseiller d’évolution</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #a9bdb4">Quelles barrettes acheter, et comment atteindre la capacité suivante sans rien jeter.</p>
+</article>
+<article style="background: #142520; border: 1px solid rgba(233,164,61,0.18); border-radius: 12px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 600; color: #52d6c2; letter-spacing: 0.08em">WINDOWS 11</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600">Compatibilité Windows 11</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #a9bdb4">Fin de prise en charge de Windows 10 et critères de Windows 11 vérifiés un par un.</p>
+</article>
+<article style="background: #142520; border: 1px solid rgba(233,164,61,0.18); border-radius: 12px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 600; color: #52d6c2; letter-spacing: 0.08em">COMPARAISON</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600">Avant / après</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #a9bdb4">Comparez avec un rapport plus ancien pour voir ce qui a changé sur la machine.</p>
+</article>
+<article style="background: #142520; border: 1px solid rgba(233,164,61,0.18); border-radius: 12px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 600; color: #52d6c2; letter-spacing: 0.08em">EXPORTS</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600">PDF, HTML, JSON, texte</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #a9bdb4">Un rapport pour chaque usage, et une ligne de commande pour tout faire sans l’interface.</p>
+</article>
+<article style="background: #142520; border: 1px solid rgba(233,164,61,0.18); border-radius: 12px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 600; color: #52d6c2; letter-spacing: 0.08em">LINUX</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600">Visionneuse Linux</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #a9bdb4">AppImage, paquets .deb et .rpm pour ouvrir et comparer les rapports faits sous Windows.</p>
+</article>
+<article style="background: #142520; border: 1px solid rgba(233,164,61,0.18); border-radius: 12px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 600; color: #52d6c2; letter-spacing: 0.08em">MISES À JOUR</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600">À jour en un clic</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #a9bdb4">Les Paramètres trouvent la nouvelle version, vérifient son empreinte et l’installent.</p>
+</article>
+</div>
+</section>
+
+<section id="apercu" style="max-width: 1200px; margin: 0 auto; padding: 72px 24px">
+<p style="margin: 0 0 12px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; color: #e8a33d">APERÇU</p>
+<h2 style="margin: 0 0 32px; font-family: 'Space Grotesk', sans-serif; font-size: 42px; line-height: 1.1; letter-spacing: -0.01em">L'appli, écran par écran.</h2>
+<div role="tablist" aria-label="Écrans de l'application" style="display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px">
+<button class="tab" role="tab" id="tab-0" aria-controls="panel-0" aria-selected="true" tabindex="0" type="button">Vue d&#x27;ensemble</button>
+<button class="tab" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="false" tabindex="-1" type="button">Constats</button>
+<button class="tab" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" tabindex="-1" type="button">Mémoire</button>
+<button class="tab" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" tabindex="-1" type="button">Stockage</button>
+<button class="tab" role="tab" id="tab-4" aria-controls="panel-4" aria-selected="false" tabindex="-1" type="button">Mode partage</button>
+<button class="tab" role="tab" id="tab-5" aria-controls="panel-5" aria-selected="false" tabindex="-1" type="button">Fiche d&#x27;intervention</button>
+</div>
+<div class="panel" role="tabpanel" id="panel-0" aria-labelledby="tab-0" style="display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+<div style="flex: 2 1 560px; min-width: 0; border: 1px solid rgba(233,164,61,0.30); border-radius: 14px; overflow: hidden; background: #142520">
+<img src="img/vue-ensemble.webp" alt="Vue d&#x27;ensemble en thème sombre" style="display: block; width: 100%; height: auto">
+</div>
+<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; line-height: 1.2">Le poste d&#x27;un coup d&#x27;œil</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #a9bdb4">Processeur, mémoire, disques, carte graphique et réseau sur le plan de la carte : chaque puce prend la couleur de son état, un clic ouvre son détail.</p>
+</div>
+</div>
+<div class="panel" role="tabpanel" id="panel-1" aria-labelledby="tab-1" hidden style="display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+<div style="flex: 2 1 560px; min-width: 0; border: 1px solid rgba(233,164,61,0.30); border-radius: 14px; overflow: hidden; background: #142520">
+<img src="img/constats.webp" alt="Liste des constats classés par niveau" loading="lazy" style="display: block; width: 100%; height: auto">
+</div>
+<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; line-height: 1.2">Ce qui cloche, et quoi faire</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #a9bdb4">Mémoire en simple canal, disque usé, volume plein, fin de prise en charge de Windows 10, pilote générique… Chaque constat est classé (à corriger, à surveiller, à noter) et arrive avec son conseil.</p>
+</div>
+</div>
+<div class="panel" role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden style="display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+<div style="flex: 2 1 560px; min-width: 0; border: 1px solid rgba(233,164,61,0.30); border-radius: 14px; overflow: hidden; background: #142520">
+<img src="img/memoire-clair.webp" alt="Page mémoire en thème clair avec le conseiller d’évolution" loading="lazy" style="display: block; width: 100%; height: auto">
+</div>
+<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; line-height: 1.2">Le conseiller mémoire</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #a9bdb4">Barrettes installées, emplacements libres, capacité maximale : l&#x27;appli dit quelles barrettes acheter pour passer à la capacité suivante.</p>
+</div>
+</div>
+<div class="panel" role="tabpanel" id="panel-3" aria-labelledby="tab-3" hidden style="display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+<div style="flex: 2 1 560px; min-width: 0; border: 1px solid rgba(233,164,61,0.30); border-radius: 14px; overflow: hidden; background: #142520">
+<img src="img/stockage.webp" alt="Page stockage avec disques et volumes" loading="lazy" style="display: block; width: 100%; height: auto">
+</div>
+<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; line-height: 1.2">Disques et volumes</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #a9bdb4">SSD ou HDD réel, NVMe ou SATA, santé et usure, volumes et BitLocker : de quoi décider avant une panne.</p>
+</div>
+</div>
+<div class="panel" role="tabpanel" id="panel-4" aria-labelledby="tab-4" hidden style="display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+<div style="flex: 2 1 560px; min-width: 0; border: 1px solid rgba(233,164,61,0.30); border-radius: 14px; overflow: hidden; background: #142520">
+<img src="img/mode-partage.webp" alt="Écran en mode partage, identifiants masqués" loading="lazy" style="display: block; width: 100%; height: auto">
+</div>
+<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; line-height: 1.2">Partager sans rien exposer</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #a9bdb4">Un clic masque le nom du poste, les numéros de série et la fin des adresses MAC et IP, à l&#x27;écran comme dans les exports.</p>
+</div>
+</div>
+<div class="panel" role="tabpanel" id="panel-5" aria-labelledby="tab-5" hidden style="display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+<div style="flex: 2 1 560px; min-width: 0; border: 1px solid rgba(233,164,61,0.30); border-radius: 14px; overflow: hidden; background: #142520">
+<img src="img/fiche-a4.webp" alt="Fiche d&#x27;intervention A4" loading="lazy" style="display: block; width: 100%; height: auto">
+</div>
+<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; line-height: 1.2">La fiche à remettre au client</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #a9bdb4">Une page A4 avec la machine, les constats et le travail réalisé, prête à imprimer ou à enregistrer en PDF.</p>
+</div>
+</div>
+</section>
+
+<section id="confidentialite" style="max-width: 1200px; margin: 0 auto; padding: 72px 24px">
+<div style="background: #142520; border: 1px solid rgba(82,214,194,0.30); border-radius: 16px; padding: 48px; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 380px; min-width: 0">
+<p style="margin: 0 0 12px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; color: #52d6c2">CONFIDENTIALITÉ</p>
+<h2 style="margin: 0 0 16px; font-family: 'Space Grotesk', sans-serif; font-size: 36px; line-height: 1.15">Le poste du client reste chez le client.</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #a9bdb4">Aucune télémétrie, aucun compte, aucune donnée de l'inventaire envoyée. L'appli ne se connecte que pour chercher une mise à jour, quand vous le demandez.</p>
+</div>
+<ul style="flex: 1 1 380px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 16px; font-size: 16px; line-height: 1.55">
+<li style="display: flex; gap: 12px"><span aria-hidden="true" style="color: #52d6c2; font-weight: 700">◆</span><span><strong>Mode partage</strong> : nom du poste, numéros de série, adresses MAC et IP masqués avant une capture ou un export.</span></li>
+<li style="display: flex; gap: 12px"><span aria-hidden="true" style="color: #52d6c2; font-weight: 700">◆</span><span><strong>Rien d'installé en arrière-plan</strong> : pas de service ni de pilote, l'exe se lance tel quel.</span></li>
+<li style="display: flex; gap: 12px"><span aria-hidden="true" style="color: #52d6c2; font-weight: 700">◆</span><span><strong>Code ouvert</strong> : tout est lisible sur GitHub, sous licence MIT.</span></li>
+</ul>
+</div>
+</section>
+
+<section id="telecharger" style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 96px">
+<p style="margin: 0 0 12px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; color: #e8a33d">TÉLÉCHARGER · VERSION 1.3.0</p>
+<h2 style="margin: 0 0 16px; font-family: 'Space Grotesk', sans-serif; font-size: 42px; line-height: 1.1; letter-spacing: -0.01em">Prêt en un téléchargement.</h2>
+<p style="margin: 0 0 40px; font-size: 18px; line-height: 1.6; color: #a9bdb4; max-width: 760px">L'inventaire se fait sous Windows. Sous Linux, Atlas PC Monitor ouvre, compare, imprime et exporte les rapports faits sur des PC Windows.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px">
+<a class="dl" href="https://github.com/Bulls64/atlas-pc-monitor/releases/download/v1.3.0/AtlasPCMonitor.exe" style="display: flex; align-items: center; gap: 18px; padding: 22px; border-radius: 12px; background: #142520; border: 1px solid rgba(233,164,61,0.18); color: #eef4f0">
+<span style="flex: none; width: 48px; height: 48px; border-radius: 10px; background: rgba(232,163,61,0.14); color: #e8a33d; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-weight: 600; font-size: 13px">EXE</span>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 18px">Windows — fichier unique</span>
+<span style="font-size: 14px; color: #a9bdb4">Windows 10 et 11, à lancer directement.</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #a9bdb4; overflow-wrap: anywhere">AtlasPCMonitor.exe · 38,9 Mo</span>
+</span>
+</a>
+<a class="dl" href="https://github.com/Bulls64/atlas-pc-monitor/releases/download/v1.3.0/AtlasPCMonitor-windows.zip" style="display: flex; align-items: center; gap: 18px; padding: 22px; border-radius: 12px; background: #142520; border: 1px solid rgba(233,164,61,0.18); color: #eef4f0">
+<span style="flex: none; width: 48px; height: 48px; border-radius: 10px; background: rgba(232,163,61,0.14); color: #e8a33d; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-weight: 600; font-size: 13px">ZIP</span>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 18px">Windows — dossier</span>
+<span style="font-size: 14px; color: #a9bdb4">Démarre plus vite, moins d’alertes antivirus.</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #a9bdb4; overflow-wrap: anywhere">AtlasPCMonitor-windows.zip · 40,2 Mo</span>
+</span>
+</a>
+<a class="dl" href="https://github.com/Bulls64/atlas-pc-monitor/releases/download/v1.3.0/atlas-pc-monitor_1.3.0-1_amd64.deb" style="display: flex; align-items: center; gap: 18px; padding: 22px; border-radius: 12px; background: #142520; border: 1px solid rgba(233,164,61,0.18); color: #eef4f0">
+<span style="flex: none; width: 48px; height: 48px; border-radius: 10px; background: rgba(232,163,61,0.14); color: #e8a33d; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-weight: 600; font-size: 13px">DEB</span>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 18px">Debian, Ubuntu, Linux Mint</span>
+<span style="font-size: 14px; color: #a9bdb4">Paquet avec commande et entrée de menu.</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #a9bdb4; overflow-wrap: anywhere">atlas-pc-monitor_1.3.0-1_amd64.deb · 47,4 Mo</span>
+</span>
+</a>
+<a class="dl" href="https://github.com/Bulls64/atlas-pc-monitor/releases/download/v1.3.0/atlas-pc-monitor-1.3.0-1.x86_64.rpm" style="display: flex; align-items: center; gap: 18px; padding: 22px; border-radius: 12px; background: #142520; border: 1px solid rgba(233,164,61,0.18); color: #eef4f0">
+<span style="flex: none; width: 48px; height: 48px; border-radius: 10px; background: rgba(232,163,61,0.14); color: #e8a33d; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-weight: 600; font-size: 13px">RPM</span>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 18px">Fedora, openSUSE</span>
+<span style="font-size: 14px; color: #a9bdb4">Paquet avec commande et entrée de menu.</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #a9bdb4; overflow-wrap: anywhere">atlas-pc-monitor-1.3.0-1.x86_64.rpm · 46,3 Mo</span>
+</span>
+</a>
+<a class="dl" href="https://github.com/Bulls64/atlas-pc-monitor/releases/download/v1.3.0/AtlasPCMonitor-1.3.0-x86_64.AppImage" style="display: flex; align-items: center; gap: 18px; padding: 22px; border-radius: 12px; background: #142520; border: 1px solid rgba(233,164,61,0.18); color: #eef4f0">
+<span style="flex: none; width: 48px; height: 48px; border-radius: 10px; background: rgba(232,163,61,0.14); color: #e8a33d; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-weight: 600; font-size: 13px">APP</span>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 18px">Linux — AppImage</span>
+<span style="font-size: 14px; color: #a9bdb4">Toutes distributions avec glibc 2.35 ou plus.</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #a9bdb4; overflow-wrap: anywhere">AtlasPCMonitor-1.3.0-x86_64.AppImage · 63,1 Mo</span>
+</span>
+</a>
+</div>
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px; line-height: 1.6; color: #a9bdb4">
+<p style="margin: 0; flex: 1 1 420px">L'exécutable n'est pas signé : au premier lancement, Windows SmartScreen peut demander une confirmation (<em>Informations complémentaires</em>, puis <em>Exécuter quand même</em>). Les empreintes SHA-256 de chaque fichier sont publiées dans <a href="https://github.com/Bulls64/atlas-pc-monitor/releases/download/v1.3.0/SHA256SUMS.txt">SHA256SUMS.txt</a>.</p>
+<p style="margin: 0; flex: 1 1 320px">Une fois installé, Atlas PC Monitor se met à jour depuis ses <strong>Paramètres</strong>. Toutes les versions et leurs notes : <a href="https://github.com/Bulls64/atlas-pc-monitor/releases">page des releases</a>.</p>
+</div>
+<pre style="margin: 32px 0 0; padding: 22px 24px; border-radius: 12px; background: #101c17; border: 1px solid rgba(233,164,61,0.18); font-family: 'IBM Plex Mono', monospace; font-size: 14px; line-height: 1.8; color: #eef4f0; overflow-x: auto"><span style="color: #a9bdb4"># Sans interface, en ligne de commande</span>
+AtlasPCMonitor.exe --json -o poste.json        <span style="color: #a9bdb4">inventaire réutilisable</span>
+AtlasPCMonitor.exe --pdf -o rapport.pdf        <span style="color: #a9bdb4">rapport A4 avec les constats</span>
+AtlasPCMonitor.exe --fiche -o fiche.html       <span style="color: #a9bdb4">fiche d'intervention</span>
+atlas-pc-monitor poste.json                    <span style="color: #a9bdb4">sous Linux : ouvrir un rapport</span></pre>
+</section>
+</main>
+
+<footer style="border-top: 1px solid rgba(233,164,61,0.18)">
+<div style="max-width: 1200px; margin: 0 auto; padding: 32px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 14px; color: #a9bdb4">
+<p style="margin: 0">Atlas PC Monitor · © 2026 Bulls64 · licence MIT</p>
+<p style="margin: 0; display: flex; gap: 20px; flex-wrap: wrap"><a href="https://github.com/Bulls64/atlas-pc-monitor">Code source</a><a href="https://github.com/Bulls64/atlas-pc-monitor/blob/main/CHANGELOG.md">Journal des versions</a><a href="https://github.com/Bulls64/atlas-pc-monitor/blob/main/THIRD-PARTY-NOTICES.md">Mentions tierces</a></p>
+</div>
+</footer>
+</div>
+<script>
+// Onglets de l'aperçu : clic et flèches du clavier — Preview tabs: click and arrow keys
+(function () {
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+  function pick(i, focus) {
+    tabs.forEach(function (t, j) {
+      var on = i === j;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+    if (focus) tabs[i].focus();
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { pick(i); });
+    t.addEventListener('keydown', function (e) {
+      var n = tabs.length, k = e.key;
+      var j = k === 'ArrowRight' ? (i + 1) % n : k === 'ArrowLeft' ? (i - 1 + n) % n : k === 'Home' ? 0 : k === 'End' ? n - 1 : -1;
+      if (j >= 0) { e.preventDefault(); pick(j, true); }
+    });
+  });
+})();
+</script>
+</body>
+</html>

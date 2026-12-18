@@ -2,6 +2,8 @@
 
 **[English](#english)** · **[Français](#français)**
 
+Website / Site web : **https://bulls64.github.io/atlas-pc-monitor/**
+
 ## English
 
 A hardware inventory and diagnostic tool for Windows PCs, in the spirit of Speccy.
@@ -292,6 +294,7 @@ The manual checks to run on real PCs are listed (in French) in [`docs/ESSAIS-WIN
 | `tests/` | tests (pytest, pytest-qt) |
 | `tools/` | real inventory check, screenshots, icon, AppImage, .deb and .rpm builds |
 | `packaging/linux/` | AppImage and package launchers, `.desktop` shortcut |
+| `site/` | promotional website, published on GitHub Pages by `.github/workflows/pages.yml` |
 
 ### License
 
@@ -596,6 +599,7 @@ Les essais à faire à la main sur de vrais PC sont listés dans [`docs/ESSAIS-W
 | `tests/` | tests (pytest, pytest-qt) |
 | `tools/` | vérification d'un inventaire réel, captures, icône, construction de l'AppImage et des paquets .deb et .rpm |
 | `packaging/linux/` | lanceurs de l'AppImage et des paquets, raccourci `.desktop` |
+| `site/` | site de présentation, publié sur GitHub Pages par `.github/workflows/pages.yml` |
 
 ### Licence
 
