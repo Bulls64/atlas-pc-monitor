@@ -2,7 +2,7 @@
 
 **[English](#english)** · **[Français](#français)**
 
-Website / Site web : **https://bulls64.github.io/atlas-pc-monitor/**
+Website / Site web : **https://bulls64.github.io/atlas-pc-monitor/** · Documentation (FR) : https://bulls64.github.io/atlas-pc-monitor/documentation.html
 
 ## English
 

@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Documentation — Atlas PC Monitor</title>
+<meta name="description" content="Documentation d&#x27;Atlas PC Monitor : installation, interface, constats et seuils, fiche d&#x27;intervention, mode partage, exports, mises à jour, ligne de commande, version terminal et Linux.">
+<meta name="theme-color" content="#0c1512">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://bulls64.github.io/atlas-pc-monitor/documentation.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Documentation — Atlas PC Monitor">
+<meta property="og:description" content="Documentation d&#x27;Atlas PC Monitor : installation, interface, constats et seuils, fiche d&#x27;intervention, mode partage, exports, mises à jour, ligne de commande, version terminal et Linux.">
+<meta property="og:url" content="https://bulls64.github.io/atlas-pc-monitor/documentation.html">
+<meta property="og:image" content="https://bulls64.github.io/atlas-pc-monitor/img/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0c1512;color:#eef4f0;font-family:Inter,system-ui,sans-serif}
+.board{background-color:#0c1512;background-image:radial-gradient(rgba(238,244,240,0.06) 1px,transparent 1px);background-size:22px 22px;min-height:100vh}
+a{color:#52d6c2;text-decoration:none}a:hover{color:#8fe8da;text-decoration:underline}
+header a:hover,footer a:hover{text-decoration:none}
+.btn:hover{filter:brightness(1.08)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #52d6c2;outline-offset:3px}
+html{scroll-behavior:smooth}
+[id]{scroll-margin-top:84px}
+.layout{max-width:1200px;margin:0 auto;padding:48px 24px 96px;display:grid;grid-template-columns:250px minmax(0,1fr);gap:56px;align-items:start}
+.toc{position:sticky;top:96px;max-height:calc(100vh - 120px);overflow:auto;font-size:14px;line-height:1.4;padding-right:8px}
+.toc summary{font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;letter-spacing:.14em;color:#e8a33d;cursor:pointer;list-style:none;margin-bottom:12px}
+.toc summary::-webkit-details-marker{display:none}
+.toc ul{list-style:none;margin:0;padding:0}
+.toc>details>ul>li{margin:0 0 10px}
+.toc>details>ul>li>a{color:#eef4f0;font-weight:500}
+.toc li ul{margin:6px 0 0 12px;padding-left:10px;border-left:1px solid rgba(233,164,61,0.18)}
+.toc li ul a{color:#a9bdb4;display:block;padding:3px 0}
+.toc a.active{color:#e8a33d !important}
+.doc{max-width:820px;font-size:16px;line-height:1.7;color:#d4e0da}
+.doc section{padding-bottom:40px;margin-bottom:40px;border-bottom:1px solid rgba(233,164,61,0.12)}
+.doc section:last-child{border-bottom:0}
+.kicker{margin:0 0 12px;font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:600;letter-spacing:.14em;color:#e8a33d}
+.doc h1{margin:0 0 20px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(34px,4.4vw,52px);line-height:1.08;letter-spacing:-.02em;color:#eef4f0}
+.doc h2{margin:0 0 16px;font-family:'Space Grotesk',sans-serif;font-size:32px;line-height:1.15;color:#eef4f0}
+.doc section>h2:not(:first-child){margin-top:40px}
+.doc h3{margin:32px 0 12px;font-family:'Space Grotesk',sans-serif;font-size:21px;color:#eef4f0}
+.doc p{margin:0 0 16px}
+.lead{font-size:19px;color:#a9bdb4}
+.doc strong{color:#eef4f0}
+.doc ul{margin:0 0 16px;padding-left:22px}.doc li{margin-bottom:6px}.doc li::marker{color:#52d6c2}
+code{font-family:'IBM Plex Mono',monospace;font-size:.88em;background:#142520;border:1px solid rgba(233,164,61,0.16);border-radius:5px;padding:1px 6px;color:#eef4f0;overflow-wrap:anywhere}
+pre{margin:0 0 20px;padding:18px 20px;border-radius:12px;background:#101c17;border:1px solid rgba(233,164,61,0.18);font-family:'IBM Plex Mono',monospace;font-size:13.5px;line-height:1.75;color:#eef4f0;overflow-x:auto}
+pre .c{color:#a9bdb4}
+kbd{font-family:'IBM Plex Mono',monospace;font-size:.82em;background:#1a2f28;border:1px solid rgba(233,164,61,0.30);border-bottom-width:2px;border-radius:5px;padding:1px 6px;color:#eef4f0}
+figure{margin:8px 0 28px}
+figure img{display:block;width:100%;height:auto;border:1px solid rgba(233,164,61,0.30);border-radius:12px;background:#142520}
+figcaption{margin-top:10px;font-size:13px;color:#a9bdb4}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;align-items:start}
+.table{overflow-x:auto;margin:0 0 24px;border:1px solid rgba(233,164,61,0.18);border-radius:12px}
+table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.55}
+th{text-align:left;font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#e8a33d;background:#142520;padding:12px 14px;border-bottom:1px solid rgba(233,164,61,0.18)}
+td{padding:11px 14px;border-top:1px solid rgba(238,244,240,0.07);vertical-align:top}
+tbody tr:first-child td{border-top:0}
+td[rowspan]{font-weight:600;color:#eef4f0;background:rgba(20,37,32,0.5)}
+td:not(:last-child) code{white-space:nowrap;overflow-wrap:normal}
+td.muted{color:#a9bdb4;font-size:13.5px}
+.lvl{display:inline-block;white-space:nowrap;font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;border:1px solid}
+.lvl.fix{color:#ff8a7a;border-color:rgba(255,138,122,0.45);background:rgba(255,138,122,0.10)}
+.lvl.watch{color:#e8a33d;border-color:rgba(232,163,61,0.45);background:rgba(232,163,61,0.10)}
+.lvl.info{color:#8fb8ff;border-color:rgba(143,184,255,0.45);background:rgba(143,184,255,0.10)}
+.lvl.ok{color:#52d6c2;border-color:rgba(82,214,194,0.45);background:rgba(82,214,194,0.10)}
+.levels{display:grid;gap:8px;margin:0 0 24px}.levels p{margin:0}.levels .lvl{min-width:104px;text-align:center;margin-right:10px}
+.note{background:#142520;border:1px solid rgba(82,214,194,0.30);border-left:3px solid #52d6c2;border-radius:10px;padding:18px 20px 4px;margin:0 0 24px}
+.note pre{margin-bottom:16px}
+dl{margin:0}dt{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:18px;color:#eef4f0;margin:22px 0 6px}dt:first-child{margin-top:0}dd{margin:0}
+@media (max-width:900px){.layout{grid-template-columns:minmax(0,1fr);gap:24px;padding-top:32px}.toc{position:static;max-height:none;background:#142520;border:1px solid rgba(233,164,61,0.18);border-radius:12px;padding:16px 18px}.toc summary{margin-bottom:0}.toc details[open] summary{margin-bottom:12px}}
+@media (max-width:640px){header{position:static !important}.doc h2{font-size:27px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="board">
+<header style="position: sticky; top: 0; z-index: 10; background: rgba(12,21,18,0.92); border-bottom: 1px solid rgba(233,164,61,0.18); backdrop-filter: blur(8px)">
+<nav aria-label="Navigation principale" style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<a href="./#accueil" style="display: flex; align-items: center; gap: 12px; color: #eef4f0">
+<svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true"><g stroke="#c98a4b" stroke-width="2" stroke-linecap="round"><path d="M13 3v4M13 33v4M3 13h4M33 13h4M20 3v4M20 33v4M3 20h4M33 20h4M27 3v4M27 33v4M3 27h4M33 27h4"></path></g><rect x="8" y="8" width="24" height="24" rx="4" fill="#1a2f28" stroke="#e8a33d" stroke-width="2"></rect><path d="M20 13l7 7-7 7-7-7z" fill="#52d6c2"></path><circle cx="12.5" cy="12.5" r="1.6" fill="#e8a33d"></circle></svg>
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: 0.04em">ATLAS PC MONITOR</span>
+</a>
+<div style="display: flex; align-items: center; gap: 22px; flex-wrap: wrap; font-size: 15px">
+<a href="./#fonctionnalites" style="color: #a9bdb4">Fonctionnalités</a>
+<a href="./#apercu" style="color: #a9bdb4">Aperçu</a>
+<a href="documentation.html" aria-current="page" style="color: #eef4f0">Documentation</a>
+<a href="https://github.com/Bulls64/atlas-pc-monitor" style="color: #a9bdb4">GitHub</a>
+<a class="btn" href="./#telecharger" style="background: #e8a33d; color: #16110a; font-weight: 600; padding: 11px 18px; border-radius: 8px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Télécharger</a>
+</div>
+</nav>
+</header>
+<div class="layout">
+<nav class="toc" aria-label="Sommaire de la documentation"><details open><summary>SOMMAIRE</summary>
+<ul><li><a href="#presentation">Présentation</a><ul><li><a href="#fonctions">Ce que fait l'application</a></li></ul></li><li><a href="#installation">Installation et premier lancement</a><ul><li><a href="#installation-windows">Sous Windows, sans Python</a></li><li><a href="#installation-sources">Depuis les sources, avec Python</a></li><li><a href="#administrateur">Droits administrateur</a></li></ul></li><li><a href="#interface">Prise en main de l'interface</a><ul><li><a href="#entete">En-tête</a></li><li><a href="#barre-laterale">Barre latérale</a></li><li><a href="#vue-ensemble">Vue d'ensemble</a></li><li><a href="#copier">Copier une valeur</a></li><li><a href="#raccourcis">Raccourcis clavier</a></li></ul></li><li><a href="#constats">Constats</a><ul><li><a href="#regles">Liste des contrôles</a></li><li><a href="#windows-11">Critères de Windows 11</a></li><li><a href="#seuils">Régler les seuils</a></li></ul></li><li><a href="#pages">Pages de détail</a><ul><li><a href="#memoire">Mémoire et conseiller d'évolution</a></li></ul></li><li><a href="#fiche">Fiche d'intervention</a></li><li><a href="#partage">Mode partage</a></li><li><a href="#rapports">Rapports : exports, comparaison, visionneuse</a><ul><li><a href="#exports">Exports</a></li><li><a href="#comparaison">Comparaison</a></li><li><a href="#visionneuse">Visionneuse</a></li></ul></li><li><a href="#parametres">Paramètres et mises à jour</a><ul><li><a href="#reglages">Réglages</a></li><li><a href="#mises-a-jour">Mises à jour</a></li></ul></li><li><a href="#confidentialite">Confidentialité</a></li><li><a href="#ligne-de-commande">Ligne de commande</a></li><li><a href="#terminal">Version terminal</a><ul><li><a href="#terminal-commandes">Commandes</a></li><li><a href="#terminal-options">Options communes</a></li><li><a href="#terminal-codes">Codes de sortie</a></li></ul></li><li><a href="#linux">Linux : visionneuse de rapports</a><ul><li><a href="#appimage">AppImage</a></li><li><a href="#paquets">Paquets .deb et .rpm</a></li></ul></li><li><a href="#depannage">Dépannage</a></li><li><a href="#developpement">Développement</a><ul><li><a href="#construire">Construire les exécutables</a></li><li><a href="#code">Organisation du code</a></li></ul></li><li><a href="#licence">Licence</a></li></ul>
+</details></nav>
+<main class="doc">
+<section id="presentation">
+<p class="kicker">DOCUMENTATION</p>
+<h1>Mode d'emploi d'Atlas PC Monitor</h1>
+<p class="lead">Atlas PC Monitor fait l'inventaire matériel d'un PC Windows, dans l'esprit de Speccy. Il lit la configuration du poste, la traduit en <strong>constats</strong> (ce qui est à corriger, à surveiller ou en ordre) et prépare une <strong>fiche d'intervention</strong> prête à imprimer.</p>
+<p>L'interface existe en français et en anglais. Elle reprend l'identité visuelle du site BAUSTECH PC : l'application est dessinée comme une carte électronique. Cette page décrit la version <span data-version>v1.4.0</span>.</p>
+<figure><img src="img/vue-ensemble.webp" width="1320" height="1112" alt="Vue d'ensemble d'Atlas PC Monitor en thème sombre : plan de carte mère, constats et mémoire utilisée"><figcaption>Vue d'ensemble en thème sombre. Toutes les captures sont faites avec l'inventaire d'exemple des tests, pas avec un vrai poste.</figcaption></figure>
+
+<h2 id="fonctions">Ce que fait l'application</h2>
+<ul>
+<li><strong>Inventaire complet</strong> en une seule requête PowerShell/CIM : modèle du poste, BIOS/UEFI, processeur, mémoire (type, format, vitesses), cartes graphiques et écrans, disques (SSD ou HDD réel, NVMe ou SATA, santé, usure), volumes et BitLocker, réseau, audio, batterie, TPM, démarrage sécurisé, activation de Windows.</li>
+<li><strong>Constats automatiques</strong>, avec un conseil pour chacun : mémoire en mono-canal ou sous sa vitesse nominale, barrettes dépareillées, disque en alerte ou usé, volume plein, batterie usée, Windows 10 en fin de prise en charge et éligibilité à Windows 11, pilote graphique générique ou ancien, périphériques en erreur…</li>
+<li><strong>Fiche d'intervention A4</strong>, à imprimer ou à enregistrer en PDF.</li>
+<li><strong>Conseiller d'évolution mémoire</strong> : quelles barrettes acheter, et comment passer à la capacité supérieure.</li>
+<li><strong>Mode partage</strong> : masque les identifiants du poste avant une capture ou un export.</li>
+<li><strong>Comparaison</strong> avec un ancien rapport : ce qui a changé sur le poste.</li>
+<li><strong>Exports</strong> PDF, HTML, JSON et texte, une <strong>ligne de commande</strong> et une <strong>version terminal</strong> pour tout faire sans interface.</li>
+<li><strong>Visionneuse de rapports</strong>, sous Windows comme sous Linux : ouvrir un rapport JSON fait sur un autre PC, avec ses constats, sa fiche et la comparaison.</li>
+</ul>
+</section>
+
+<section id="installation">
+<h2>Installation et premier lancement</h2>
+<h3 id="installation-windows">Sous Windows, sans Python</h3>
+<p>Téléchargez l'un des fichiers suivants sur la <a href="https://github.com/Bulls64/atlas-pc-monitor/releases/latest">page de la dernière version</a>. Ils fonctionnent sous Windows 10 et 11, sans installation.</p>
+<div class="table"><table>
+<thead><tr><th>Fichier</th><th>Pour quoi faire</th></tr></thead>
+<tbody>
+<tr><td><code>AtlasPCMonitor.exe</code></td><td>L'application en un seul fichier, facile à transporter sur une clé USB. Elle se décompresse dans le dossier temporaire à chaque lancement.</td></tr>
+<tr><td><code>AtlasPCMonitor-windows.zip</code></td><td>La même application en dossier : elle démarre plus vite et les antivirus la signalent moins souvent. Décompressez le dossier entier, puis lancez <code>AtlasPCMonitor.exe</code>.</td></tr>
+<tr><td><code>AtlasPCMonitor-CLI.exe</code></td><td>La <a href="#terminal">version terminal</a>, pour PowerShell ou l'Invite de commandes, sans interface graphique.</td></tr>
+<tr><td><code>SHA256SUMS.txt</code></td><td>Les empreintes SHA-256 de tous les fichiers de la version.</td></tr>
+</tbody></table></div>
+<div class="note"><p><strong>Alerte SmartScreen.</strong> Les exécutables ne sont pas signés : au premier lancement, Windows peut afficher « Windows a protégé votre ordinateur ». Cliquez sur <em>Informations complémentaires</em>, puis sur <em>Exécuter quand même</em>.</p>
+<p>Pour vérifier que le fichier est bien celui publié, comparez son empreinte avec la ligne correspondante de <code>SHA256SUMS.txt</code> :</p>
+<pre>Get-FileHash .\AtlasPCMonitor.exe</pre></div>
+
+<h3 id="installation-sources">Depuis les sources, avec Python</h3>
+<p>Il faut Python 3.9 ou plus récent. Le plus simple est de double-cliquer sur <code>lancer_atlas.bat</code> : au premier lancement, il installe PySide6 (l'interface graphique) pour l'utilisateur courant. À la main :</p>
+<pre>git clone https://github.com/Bulls64/atlas-pc-monitor.git
+cd atlas-pc-monitor
+python -m pip install -r requirements.txt
+python atlas_pc.py</pre>
+
+<h3 id="administrateur">Droits administrateur</h3>
+<p>L'application fonctionne sans droits particuliers, mais certaines sources ne se lisent qu'en session administrateur : le TPM, BitLocker, le démarrage sécurisé, les compteurs de fiabilité des disques (température, heures, usure) et les températures. Le bouton <strong>Relancer en administrateur</strong> apparaît dans la barre latérale quand c'est utile, et chaque page indique pourquoi une information manque. Le constat « Analyse partielle sans droits administrateur » le rappelle aussi.</p>
+</section>
+
+<section id="interface">
+<h2>Prise en main de l'interface</h2>
+<p>La fenêtre se compose d'un en-tête, d'une barre latérale avec les pages et les actions, et de la page affichée. L'analyse se lance toute seule à l'ouverture et dure quelques secondes.</p>
+<h3 id="entete">En-tête</h3>
+<ul>
+<li><strong>Recherche</strong> (<kbd>Ctrl</kbd>+<kbd>F</kbd>) : parcourt toutes les pages sans tenir compte des accents ; <kbd>Échap</kbd> en sort.</li>
+<li><strong>Mode partage</strong> : masque les identifiants du poste (voir <a href="#partage">Mode partage</a>).</li>
+<li><strong>FR/EN</strong> : change la langue à la volée, rapports et fiche compris.</li>
+<li><strong>Thème</strong> : sombre ou clair.</li>
+<li><strong>⚙ Paramètres</strong> : langue, thème, mises à jour, nouveautés de la version et à propos.</li>
+<li><strong>Actualiser</strong> (<kbd>F5</kbd>) : relance l'analyse ; quand un rapport est ouvert, revient à l'inventaire de ce poste.</li>
+</ul>
+<h3 id="barre-laterale">Barre latérale</h3>
+<p>Elle liste les pages (Vue d'ensemble, Constats, puis les <a href="#pages">pages de détail</a>) avec un badge qui compte les constats importants, et les actions :</p>
+<ul>
+<li><strong>Fiche d'intervention</strong> : remplir et imprimer la fiche (voir <a href="#fiche">Fiche d'intervention</a>).</li>
+<li><strong>Exporter le rapport</strong> : en PDF, HTML, JSON ou texte (voir <a href="#exports">Exports</a>).</li>
+<li><strong>Copier le rapport</strong> : le rapport texte dans le presse-papiers, prêt à coller dans un ticket ou un message.</li>
+<li><strong>Comparer à un rapport</strong> : ce qui a changé depuis un rapport JSON antérieur.</li>
+<li><strong>Ouvrir un rapport</strong> (<kbd>Ctrl</kbd>+<kbd>O</kbd>) : afficher un rapport JSON fait sur un autre PC. Un fichier <code>.json</code> glissé sur la fenêtre s'ouvre aussi.</li>
+<li><strong>Relancer en administrateur</strong> : quand des sources manquent faute de droits.</li>
+</ul>
+<h3 id="vue-ensemble">Vue d'ensemble</h3>
+<p>Le poste est dessiné comme un plan de carte mère : processeur, mémoire, disques, carte graphique et réseau. Chaque composant prend la couleur de son état, et un clic ouvre sa page de détail. À côté, le résumé des constats et la mémoire utilisée.</p>
+<h3 id="copier">Copier une valeur</h3>
+<p>Dans les pages de détail, chaque valeur se sélectionne et se copie : <kbd>Ctrl</kbd>+<kbd>C</kbd>, double-clic ou clic droit.</p>
+<h3 id="raccourcis">Raccourcis clavier</h3>
+<div class="table"><table>
+<thead><tr><th>Touche</th><th>Action</th></tr></thead>
+<tbody>
+<tr><td><kbd>F5</kbd></td><td>Actualiser l'analyse, ou revenir à l'inventaire de ce poste</td></tr>
+<tr><td><kbd>Ctrl</kbd>+<kbd>F</kbd></td><td>Rechercher dans toutes les pages</td></tr>
+<tr><td><kbd>Échap</kbd></td><td>Sortir de la recherche</td></tr>
+<tr><td><kbd>Ctrl</kbd>+<kbd>O</kbd></td><td>Ouvrir un rapport JSON</td></tr>
+<tr><td><kbd>Ctrl</kbd>+<kbd>C</kbd></td><td>Copier la valeur sélectionnée</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="constats">
+<h2>Constats</h2>
+<p>La page Constats est le banc de test du poste. Chaque point est classé par niveau, avec son explication, un conseil et un lien vers la page concernée.</p>
+<div class="levels">
+<p><span class="lvl fix">À corriger</span> un problème à traiter pendant l'intervention.</p>
+<p><span class="lvl watch">À surveiller</span> rien d'urgent, mais à garder à l'œil ou à signaler au client.</p>
+<p><span class="lvl info">À noter</span> une information utile, sans action nécessaire.</p>
+<p><span class="lvl ok">OK</span> le domaine a été vérifié et rien n'est à signaler.</p>
+</div>
+<figure><img src="img/constats.webp" width="1320" height="1282" loading="lazy" alt="Page Constats : compteurs par niveau, constats avec LED et conseils, encart fiche d'intervention"><figcaption>Page Constats : compteurs par niveau, constats et conseils.</figcaption></figure>
+<h3 id="regles">Liste des contrôles</h3>
+<p>Les seuils ci-dessous sont des choix d'atelier, pas des normes.</p>
+<div class="table"><table>
+<thead><tr><th>Domaine</th><th>Constat</th><th>Niveau</th><th>Quand</th></tr></thead>
+<tbody>
+<tr><td rowspan="6">Mémoire</td><td>Mémoire en mono-canal</td><td><span class="lvl watch">À surveiller</span></td><td>une seule barrette alors que la carte a plusieurs emplacements (« Une seule barrette, un seul emplacement » est seulement <span class="lvl info">À noter</span>)</td></tr>
+<tr><td>Barrettes probablement sur le même canal</td><td><span class="lvl watch">À surveiller</span></td><td>toutes les barrettes sont déclarées sur le même canal</td></tr>
+<tr><td>Barrettes dépareillées</td><td><span class="lvl watch">À surveiller</span></td><td>capacités ou références différentes</td></tr>
+<tr><td>Mémoire sous sa vitesse nominale</td><td><span class="lvl info">À noter</span></td><td>vitesse configurée inférieure à 95 % de la vitesse nominale (XMP/EXPO souvent désactivé)</td></tr>
+<tr><td>Mémoire presque saturée</td><td><span class="lvl watch">À surveiller</span></td><td>plus de 90 % utilisés au moment de l'analyse</td></tr>
+<tr><td colspan="3" class="muted">Les contrôles de barrettes sont ignorés sur une machine virtuelle.</td></tr>
+<tr><td rowspan="7">Stockage</td><td>Disque défaillant</td><td><span class="lvl fix">À corriger</span></td><td>Windows signale une panne imminente (SMART) ou un état défaillant</td></tr>
+<tr><td>Disque en alerte</td><td><span class="lvl watch">À surveiller</span></td><td>état de santé « Avertissement »</td></tr>
+<tr><td>SSD très usé</td><td><span class="lvl fix">À corriger</span></td><td>usure de 80 % ou plus</td></tr>
+<tr><td>Disque chaud</td><td><span class="lvl watch">À surveiller</span></td><td>60 °C ou plus</td></tr>
+<tr><td>Volume presque plein</td><td><span class="lvl fix">À corriger</span></td><td>moins de 5 % ou moins de 5 Go libres (Windows Update échoue souvent en dessous)</td></tr>
+<tr><td>Volume bien rempli</td><td><span class="lvl watch">À surveiller</span></td><td>moins de 10 % libres ; les partitions de moins de 20 Go (récupération, OEM) sont ignorées</td></tr>
+<tr><td>Volume système non chiffré</td><td><span class="lvl info">À noter</span></td><td>BitLocker inactif sur le volume de Windows</td></tr>
+<tr><td rowspan="5">Windows</td><td>Windows 10 n'est plus pris en charge</td><td><span class="lvl fix">À corriger</span></td><td>fin de prise en charge dépassée (14 octobre 2025 ; les éditions LTSC ont leur propre calendrier). « Fin proche » est <span class="lvl watch">À surveiller</span> à moins d'un an</td></tr>
+<tr><td>Non éligible à Windows 11 en l'état</td><td><span class="lvl watch">À surveiller</span></td><td>un critère matériel n'est pas respecté (voir ci-dessous) ; « à confirmer » si un critère n'a pas pu être lu</td></tr>
+<tr><td>Windows n'est pas activé</td><td><span class="lvl fix">À corriger</span></td><td>licence non activée</td></tr>
+<tr><td>Démarrage sécurisé désactivé</td><td><span class="lvl watch">À surveiller</span></td><td>Secure Boot désactivé dans l'UEFI</td></tr>
+<tr><td>Pas de redémarrage depuis N jours</td><td><span class="lvl watch">À surveiller</span></td><td>allumé depuis 14 jours ou plus (le démarrage rapide garde la session)</td></tr>
+<tr><td rowspan="4">Pilotes</td><td>Pilote graphique générique</td><td><span class="lvl fix">À corriger</span></td><td>carte graphique sur le pilote de base de Microsoft</td></tr>
+<tr><td>Pilote graphique ancien</td><td><span class="lvl watch">À surveiller</span></td><td>pilote daté de plus d'un an (hors pilotes fournis avec Windows)</td></tr>
+<tr><td>Périphérique(s) en erreur</td><td><span class="lvl fix">À corriger</span></td><td>périphériques en erreur dans le Gestionnaire de périphériques</td></tr>
+<tr><td>Périphérique(s) désactivé(s)</td><td><span class="lvl info">À noter</span></td><td>périphériques désactivés volontairement</td></tr>
+<tr><td rowspan="2">Batterie</td><td>Batterie à remplacer</td><td><span class="lvl fix">À corriger</span></td><td>usure de 50 % ou plus</td></tr>
+<tr><td>Batterie usée</td><td><span class="lvl watch">À surveiller</span></td><td>usure de 30 % ou plus</td></tr>
+<tr><td>Analyse</td><td>Analyse partielle sans droits administrateur</td><td><span class="lvl info">À noter</span></td><td>des sources n'ont pas pu être lues faute de droits</td></tr>
+</tbody></table></div>
+<h3 id="windows-11">Critères de Windows 11</h3>
+<p>Le constat Windows 11 vérifie les critères matériels un par un : TPM 2.0, démarrage UEFI, 4 Go de mémoire, 64 Go de stockage, processeur 64 bits avec 2 cœurs à 1 GHz. Le TPM et l'UEFI s'activent souvent dans le BIOS (fTPM, PTT, mode UEFI) avant de conclure à un remplacement. La liste des processeurs pris en charge par Microsoft n'est pas vérifiée.</p>
+<h3 id="seuils">Régler les seuils</h3>
+<p>Les seuils se règlent en tête de <a href="https://github.com/Bulls64/atlas-pc-monitor/blob/main/atlas/findings.py"><code>atlas/findings.py</code></a> (usure des SSD, température des disques, espace libre, usure de la batterie, âge des pilotes, durée sans redémarrage…), pour une version lancée depuis les sources.</p>
+</section>
+
+<section id="pages">
+<h2>Pages de détail</h2>
+<p>Chaque page regroupe les informations d'un composant. Quand une source est vide ou illisible, la page dit pourquoi (droits administrateur, machine virtuelle, matériel absent).</p>
+<div class="table"><table>
+<thead><tr><th>Page</th><th>Contenu</th></tr></thead>
+<tbody>
+<tr><td>Système</td><td>Nom, fabricant et modèle de l'ordinateur, hyperviseur détecté ; édition, version et build de Windows, date d'installation, dernier démarrage, activation et licence ; mode de démarrage (UEFI ou BIOS hérité), démarrage sécurisé, TPM, session administrateur ; durée de l'analyse.</td></tr>
+<tr><td>Processeur</td><td>Modèle, socket, cœurs et threads, fréquences, caches L2 et L3, virtualisation activée dans le firmware, charge.</td></tr>
+<tr><td>Mémoire</td><td>Mémoire installée, utilisable et utilisée, emplacements occupés, capacité maximale de la carte mère ; le conseiller d'évolution ; chaque barrette avec son emplacement, son type, son format, ses vitesses nominale et configurée, sa référence.</td></tr>
+<tr><td>Carte mère</td><td>Fabricant, modèle et révision ; version et date du BIOS/UEFI, numéro de série de la machine ; zones thermiques ACPI.</td></tr>
+<tr><td>Graphiques</td><td>Chaque carte graphique avec sa mémoire dédiée, la version et la date de son pilote, le mode vidéo ; chaque écran avec sa diagonale et son année de fabrication.</td></tr>
+<tr><td>Stockage</td><td>Un tableau par disque : type réel (SSD ou HDD), interface (NVMe, SATA, USB), capacité, santé, température, heures de fonctionnement, usure, erreurs de lecture, firmware ; volumes et BitLocker.</td></tr>
+<tr><td>Réseau</td><td>Chaque carte active avec son état, son débit, ses adresses MAC, IPv4 et IPv6, sa passerelle et ses serveurs DNS.</td></tr>
+<tr><td>Audio</td><td>Les périphériques audio.</td></tr>
+<tr><td>Batterie</td><td>Charge, état, capacité d'origine et capacité à pleine charge, usure.</td></tr>
+</tbody></table></div>
+<figure><img src="img/stockage.webp" width="1320" height="900" loading="lazy" alt="Page Stockage : un tableau par disque avec type, interface, santé et usure"><figcaption>Page Stockage.</figcaption></figure>
+<h3 id="memoire">Mémoire et conseiller d'évolution</h3>
+<p>Les barrettes sont dessinées et la barrette dépareillée est signalée. Le conseiller montre les évolutions possibles d'après les emplacements libres, le type et le format de mémoire et la capacité maximale de la carte mère : quelles barrettes acheter, et comment passer à la capacité suivante sans rien jeter quand c'est possible.</p>
+<figure><img src="img/memoire-clair.webp" width="1320" height="1329" loading="lazy" alt="Page Mémoire en thème clair : barrettes dessinées, conseiller d'évolution et comparatif des barrettes"><figcaption>Page Mémoire en thème clair, avec le conseiller d'évolution.</figcaption></figure>
+</section>
+
+<section id="fiche">
+<h2>Fiche d'intervention</h2>
+<p>L'action <strong>Fiche d'intervention</strong> ouvre un formulaire. Le technicien y saisit :</p>
+<ul>
+<li>son nom (mémorisé d'une fois sur l'autre) ;</li>
+<li>le client, son contact et la référence de l'intervention ;</li>
+<li>la demande du client, les travaux réalisés et les recommandations. Un lien reprend les conseils des constats dans les recommandations.</li>
+</ul>
+<p>La fiche A4 s'ouvre ensuite dans le navigateur avec la description du poste et ses constats. <kbd>Ctrl</kbd>+<kbd>P</kbd> l'imprime ou l'enregistre en PDF. Laissés vides, les champs s'impriment comme des lignes à remplir à la main.</p>
+<div class="pair">
+<figure><img src="img/fiche.webp" width="660" height="764" loading="lazy" alt="Formulaire de la fiche d'intervention"><figcaption>Saisie dans l'application.</figcaption></figure>
+<figure><img src="img/fiche-a4.webp" width="862" height="1031" loading="lazy" alt="Fiche d'intervention A4 remplie, avec le poste diagnostiqué et les constats"><figcaption>Fiche imprimée (A4).</figcaption></figure>
+</div>
+</section>
+
+<section id="partage">
+<h2>Mode partage</h2>
+<p>Un rapport contient des identifiants : nom du poste, numéros de série, adresses MAC et IP. Avant d'envoyer une capture ou un rapport à quelqu'un d'autre, activez le <strong>mode partage</strong> dans l'en-tête. Il masque, à l'écran comme dans les copies, les exports et la fiche :</p>
+<ul>
+<li>le nom du poste (remplacé par « POSTE-MASQUÉ ») et le domaine ;</li>
+<li>les numéros de série (machine, carte mère, barrettes, disques, écrans) ;</li>
+<li>la fin des adresses MAC (le préfixe du fabricant reste lisible) ;</li>
+<li>le dernier octet des adresses IPv4 (le sous-réseau reste lisible) et les adresses IPv6 en entier.</li>
+</ul>
+<figure><img src="img/mode-partage.webp" width="1320" height="900" loading="lazy" alt="Page Carte mère en mode partage : numéros de série remplacés par « masqué »"><figcaption>Page Carte mère en mode partage.</figcaption></figure>
+</section>
+
+<section id="rapports">
+<h2>Rapports : exports, comparaison, visionneuse</h2>
+<h3 id="exports">Exports</h3>
+<div class="table"><table>
+<thead><tr><th>Format</th><th>Usage</th></tr></thead>
+<tbody>
+<tr><td>PDF</td><td>Rapport A4 avec le poste et les constats, à joindre à une facture ou à un ticket.</td></tr>
+<tr><td>HTML</td><td>Le même rapport, lisible dans n'importe quel navigateur.</td></tr>
+<tr><td>JSON</td><td>L'inventaire complet. C'est le seul format qui se rouvre dans Atlas PC Monitor : pour la comparaison, la visionneuse et la fiche faite plus tard.</td></tr>
+<tr><td>Texte</td><td>Un rapport brut, à coller dans un message.</td></tr>
+</tbody></table></div>
+<p>En mode partage, les exports sont masqués aussi.</p>
+<h3 id="comparaison">Comparaison</h3>
+<p><strong>Comparer à un rapport</strong> charge un rapport JSON antérieur du même poste et liste ce qui a changé : composant ajouté ou retiré, pilote mis à jour, disque remplacé… Les valeurs qui bougent d'une analyse à l'autre (charge, mémoire utilisée, températures) sont ignorées. C'est le moyen de montrer au client le travail fait : un rapport avant l'intervention, un après.</p>
+<h3 id="visionneuse">Visionneuse</h3>
+<p><strong>Ouvrir un rapport</strong> (<kbd>Ctrl</kbd>+<kbd>O</kbd>, ou glisser-déposer) affiche un rapport JSON fait sur un autre PC, avec ses constats, sa fiche, ses exports et la comparaison. <kbd>F5</kbd> revient à l'inventaire du poste. Sous Linux, c'est le seul mode de l'application.</p>
+</section>
+
+<section id="parametres">
+<h2>Paramètres et mises à jour</h2>
+<h3 id="reglages">Réglages</h3>
+<p>Le bouton <strong>⚙ Paramètres</strong> de l'en-tête regroupe la langue, le thème, les mises à jour, les nouveautés de la version et la section <em>À propos</em> (version et lien vers le dépôt). Au premier lancement, la langue suit celle de l'affichage de Windows : français si Windows est en français, anglais sinon.</p>
+<p>La langue, le thème, le mode partage, le nom du technicien et l'option de mise à jour sont mémorisés dans <code>%APPDATA%\AtlasPC\config.json</code>.</p>
+<h3 id="mises-a-jour">Mises à jour</h3>
+<p><em>Rechercher une mise à jour</em> interroge la dernière version publiée sur GitHub. <em>Installer et redémarrer</em> télécharge le fichier qui correspond à votre installation, vérifie son empreinte SHA-256 avec <code>SHA256SUMS.txt</code>, remplace l'application et la relance :</p>
+<div class="table"><table>
+<thead><tr><th>Installation</th><th>Ce qui se passe</th></tr></thead>
+<tbody>
+<tr><td>Fichier unique <code>AtlasPCMonitor.exe</code></td><td>Remplacé sur place ; l'ancien reste en <code>.old</code> jusqu'au lancement suivant.</td></tr>
+<tr><td>Dossier (<code>AtlasPCMonitor-windows.zip</code>)</td><td><code>_internal</code> et l'exe sont échangés une fois l'application fermée ; vos propres fichiers rangés dans le dossier ne sont pas touchés.</td></tr>
+<tr><td>AppImage</td><td>Remplacée par la nouvelle AppImage.</td></tr>
+<tr><td>Paquet .deb ou .rpm</td><td>Rien n'est remplacé : les paramètres renvoient vers le nouveau paquet, à installer de la même façon.</td></tr>
+<tr><td>Sources (<code>python atlas_pc.py</code>)</td><td>Rien n'est remplacé : faites <code>git pull</code> ou téléchargez la nouvelle version.</td></tr>
+</tbody></table></div>
+<p>Dans un dossier où vous n'avez pas le droit d'écrire (Program Files), relancez en administrateur avant d'installer. La recherche au démarrage est une option, désactivée par défaut.</p>
+<p>Au premier lancement après une mise à jour, une fenêtre <em>Nouveautés de la vX</em> liste les changements de la version, tirés du <a href="https://github.com/Bulls64/atlas-pc-monitor/blob/main/CHANGELOG.md">journal des versions</a>. Elle se rouvre depuis les paramètres.</p>
+</section>
+
+<section id="confidentialite">
+<h2>Confidentialité</h2>
+<p>Atlas PC Monitor ne contient aucune télémétrie et n'envoie aucune donnée de l'inventaire sur le réseau. Il ne se connecte que pour chercher une mise à jour, quand vous le demandez ou au démarrage si vous avez coché l'option : il interroge alors <code>api.github.com</code> et télécharge la nouvelle version depuis GitHub. L'inventaire est lu sur le poste lui-même (PowerShell/CIM) et ne le quitte que si vous l'exportez, le copiez ou l'imprimez.</p>
+<ul>
+<li>Enregistré sur le poste : seulement les préférences, dans <code>%APPDATA%\AtlasPC\config.json</code>.</li>
+<li>La fiche d'intervention est écrite dans le dossier temporaire (<code>%TEMP%\AtlasPCMonitor</code>) pour l'ouvrir dans le navigateur.</li>
+<li><code>--debug</code> écrit dans le dossier temporaire un journal avec l'inventaire brut, <strong>non masqué</strong> (<code>atlas-debug.log</code>).</li>
+<li>Rien n'est installé en arrière-plan : ni service ni pilote.</li>
+</ul>
+</section>
+
+<section id="ligne-de-commande">
+<h2>Ligne de commande</h2>
+<p><code>AtlasPCMonitor.exe</code> (ou <code>python atlas_pc.py</code>) accepte des options pour tout faire sans ouvrir l'interface. Ces commandes n'ont pas besoin de PySide6, sauf le PDF.</p>
+<pre>AtlasPCMonitor.exe --json                    <span class="c">inventaire JSON sur la sortie standard</span>
+AtlasPCMonitor.exe --text                    <span class="c">rapport texte</span>
+AtlasPCMonitor.exe -o rapport.html           <span class="c">rapport dans un fichier (.json, .pdf, .html ou .txt)</span>
+AtlasPCMonitor.exe --pdf -o rapport.pdf      <span class="c">rapport PDF au format A4</span>
+AtlasPCMonitor.exe --fiche -o fiche.html --client "Mme Dupont" --technicien Chris
+                                             <span class="c">fiche d'intervention</span>
+AtlasPCMonitor.exe --json --anonyme          <span class="c">inventaire sans identifiants</span>
+AtlasPCMonitor.exe rapport.json              <span class="c">ouvre un rapport JSON dans l'interface</span>
+AtlasPCMonitor.exe --fiche rapport.json -o fiche.html
+                                             <span class="c">fiche d'un rapport déjà fait, sans analyser ce poste</span>
+AtlasPCMonitor.exe --lang en --text          <span class="c">rapport en anglais (--lang fr : en français)</span>
+AtlasPCMonitor.exe --debug                   <span class="c">journal détaillé dans le dossier temporaire</span>
+AtlasPCMonitor.exe --help</pre>
+<div class="table"><table>
+<thead><tr><th>Option</th><th>Effet</th></tr></thead>
+<tbody>
+<tr><td><code>--json</code>, <code>--text</code>, <code>--html</code></td><td>Imprime l'inventaire ou le rapport sur la sortie standard, sans interface.</td></tr>
+<tr><td><code>--pdf</code></td><td>Enregistre le rapport en PDF (avec <code>-o</code>).</td></tr>
+<tr><td><code>--fiche</code></td><td>Fiche d'intervention HTML imprimable, avec <code>--technicien</code>, <code>--client</code> et <code>--reference</code>.</td></tr>
+<tr><td><code>-o</code>, <code>--output FICHIER</code></td><td>Écrit dans ce fichier ; le format suit l'extension.</td></tr>
+<tr><td><code>--anonyme</code></td><td>Mode partage : masque nom du poste, numéros de série, MAC et IP.</td></tr>
+<tr><td><code>--lang en|fr</code></td><td>Langue de l'interface et des rapports. Par défaut : préférence enregistrée, sinon celle du système.</td></tr>
+<tr><td><code>--debug</code></td><td>Journal détaillé (<code>atlas-debug.log</code>) dans le dossier temporaire, avec l'inventaire brut non masqué.</td></tr>
+<tr><td><code>rapport.json</code></td><td>Travaille sur un rapport existant au lieu d'analyser ce poste (seul usage possible hors Windows).</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="terminal">
+<h2>Version terminal</h2>
+<p><code>AtlasPCMonitor-CLI.exe</code> (ou <code>python atlas_cli.py</code>) affiche le même diagnostic dans un terminal (PowerShell, Invite de commandes, Windows Terminal), en couleur, sans interface graphique. C'est un programme console, environ trois fois plus léger que l'application, car il se passe de Qt. Il convient aux scripts et au dépannage à distance.</p>
+<pre>AtlasPCMonitor-CLI.exe                       <span class="c">résumé : poste, constats, composants</span>
+AtlasPCMonitor-CLI.exe constats              <span class="c">tous les constats, avec leurs conseils</span>
+AtlasPCMonitor-CLI.exe voir memoire          <span class="c">une page de détail (voir tout : toutes)</span>
+AtlasPCMonitor-CLI.exe pages                 <span class="c">liste des pages : systeme, processeur, memoire, stockage…</span>
+AtlasPCMonitor-CLI.exe chercher ddr4         <span class="c">recherche dans toutes les pages</span>
+AtlasPCMonitor-CLI.exe comparer ancien.json  <span class="c">ce qui a changé depuis un rapport antérieur</span>
+AtlasPCMonitor-CLI.exe exporter rapport.html <span class="c">rapport en HTML, JSON ou texte</span>
+AtlasPCMonitor-CLI.exe fiche fiche.html --client "Mme Dupont"
+                                             <span class="c">fiche d'intervention</span>
+AtlasPCMonitor-CLI.exe json                  <span class="c">inventaire complet en JSON</span>
+AtlasPCMonitor-CLI.exe -r rapport.json       <span class="c">travaille sur un rapport au lieu d'analyser ce poste</span></pre>
+<h3 id="terminal-commandes">Commandes</h3>
+<div class="table"><table>
+<thead><tr><th>Commande</th><th>Autres noms</th><th>Rôle</th></tr></thead>
+<tbody>
+<tr><td><code>resume</code></td><td><code>summary</code></td><td>Résumé du poste, des constats et des composants (commande par défaut).</td></tr>
+<tr><td><code>constats</code></td><td><code>findings</code></td><td>Tous les constats avec leurs conseils. <code>--fail-on fix</code> ou <code>--fail-on watch</code> renvoie le code 3 s'il y a un constat de ce niveau ou plus grave.</td></tr>
+<tr><td><code>voir PAGE…</code></td><td><code>show</code>, <code>page</code></td><td>Une ou plusieurs pages de détail ; <code>tout</code> ou <code>all</code> pour toutes.</td></tr>
+<tr><td><code>pages</code></td><td></td><td>Liste des noms de pages.</td></tr>
+<tr><td><code>chercher MOTS</code></td><td><code>search</code></td><td>Recherche dans toutes les pages, sans tenir compte des accents.</td></tr>
+<tr><td><code>comparer ANCIEN.json</code></td><td><code>compare</code></td><td>Ce qui a changé : valeurs anciennes en rouge, nouvelles en vert.</td></tr>
+<tr><td><code>exporter FICHIER</code></td><td><code>export</code></td><td>Rapport en <code>.html</code>, <code>.json</code> ou <code>.txt</code>. Le PDF demande l'application : <code>AtlasPCMonitor.exe --pdf -o rapport.pdf</code>.</td></tr>
+<tr><td><code>fiche FICHIER.html</code></td><td><code>sheet</code></td><td>Fiche d'intervention, avec <code>--technicien</code>, <code>--client</code> et <code>--reference</code>.</td></tr>
+<tr><td><code>json</code></td><td></td><td>Inventaire complet en JSON sur la sortie standard.</td></tr>
+</tbody></table></div>
+<p>Les pages se nomment dans l'une ou l'autre langue (<code>memoire</code> ou <code>memory</code>), ou par leur début (<code>mem</code>).</p>
+<h3 id="terminal-options">Options communes</h3>
+<div class="table"><table>
+<thead><tr><th>Option</th><th>Effet</th></tr></thead>
+<tbody>
+<tr><td><code>-r</code>, <code>--rapport FICHIER</code></td><td>Affiche un rapport JSON au lieu d'analyser ce poste (seul usage possible hors Windows).</td></tr>
+<tr><td><code>--partage</code>, <code>--anonyme</code></td><td>Mode partage : masque nom du poste, numéros de série, MAC et IP.</td></tr>
+<tr><td><code>--lang en|fr</code></td><td>Langue de l'affichage.</td></tr>
+<tr><td><code>--sans-couleur</code>, <code>--no-color</code></td><td>Sans couleurs, comme avec la variable <code>NO_COLOR</code>. Les couleurs disparaissent aussi quand la sortie part dans un fichier ; <code>FORCE_COLOR</code> les garde.</td></tr>
+</tbody></table></div>
+<h3 id="terminal-codes">Codes de sortie</h3>
+<div class="table"><table>
+<thead><tr><th>Code</th><th>Signification</th></tr></thead>
+<tbody>
+<tr><td><code>0</code></td><td>Tout s'est bien passé.</td></tr>
+<tr><td><code>1</code></td><td>L'analyse du poste a échoué, ou la recherche n'a rien trouvé.</td></tr>
+<tr><td><code>2</code></td><td>Mauvaise utilisation : commande ou page inconnue, fichier illisible, PDF demandé, rapport manquant hors Windows.</td></tr>
+<tr><td><code>3</code></td><td>Avec <code>--fail-on</code> : un constat du niveau demandé a été trouvé.</td></tr>
+</tbody></table></div>
+<p>Exemple dans un script PowerShell, pour signaler les postes qui ont un problème à corriger :</p>
+<pre>.\AtlasPCMonitor-CLI.exe constats --fail-on fix
+if ($LASTEXITCODE -eq 3) { Write-Warning "$env:COMPUTERNAME : intervention nécessaire" }</pre>
+</section>
+
+<section id="linux">
+<h2>Linux : visionneuse de rapports</h2>
+<p>L'inventaire se fait sous Windows. Sous Linux, Atlas PC Monitor est une <strong>visionneuse</strong> : il ouvre les rapports JSON faits sur des PC Windows (<em>Exporter le rapport</em>, ou <code>AtlasPCMonitor.exe --json -o rapport.json</code>) et en tire les constats, la fiche d'intervention, les exports et la comparaison.</p>
+<h3 id="appimage">AppImage</h3>
+<p>Elle fonctionne sur toutes les distributions dont la glibc vaut 2.35 ou plus (Ubuntu 22.04, Debian 12, Fedora récente…).</p>
+<pre>chmod +x AtlasPCMonitor-<span data-version-num>1.4.0</span>-x86_64.AppImage
+./AtlasPCMonitor-<span data-version-num>1.4.0</span>-x86_64.AppImage                    <span class="c">interface</span>
+./AtlasPCMonitor-<span data-version-num>1.4.0</span>-x86_64.AppImage rapport.json       <span class="c">ouvre directement un rapport</span>
+./AtlasPCMonitor-<span data-version-num>1.4.0</span>-x86_64.AppImage --fiche rapport.json -o fiche.html</pre>
+<p>Si l'AppImage ne démarre pas faute de FUSE, installez <code>libfuse2</code> (ou lancez-la avec <code>--appimage-extract-and-run</code>).</p>
+<h3 id="paquets">Paquets .deb et .rpm</h3>
+<p>La même visionneuse, installée dans <code>/opt/atlas-pc-monitor</code>, avec la commande <code>atlas-pc-monitor</code> et une entrée de menu :</p>
+<pre>sudo apt install ./atlas-pc-monitor_<span data-version-num>1.4.0</span>-1_amd64.deb      <span class="c">Debian 12+, Ubuntu 22.04+, Linux Mint 21+</span>
+sudo dnf install ./atlas-pc-monitor-<span data-version-num>1.4.0</span>-1.x86_64.rpm     <span class="c">Fedora</span>
+sudo zypper install --allow-unsigned-rpm ./atlas-pc-monitor-<span data-version-num>1.4.0</span>-1.x86_64.rpm   <span class="c">openSUSE</span>
+atlas-pc-monitor rapport.json</pre>
+<p>Les paquets ne sont pas signés. Installée ainsi, l'application ne se met pas à jour elle-même : installez le nouveau paquet de la même façon.</p>
+<p>Avec Python, la <a href="#terminal">version terminal</a> lit aussi un rapport sous Linux : <code>python3 atlas_cli.py -r rapport.json</code>.</p>
+</section>
+
+<section id="depannage">
+<h2>Dépannage</h2>
+<dl>
+<dt>Windows bloque le lancement (SmartScreen)</dt>
+<dd>Les exécutables ne sont pas signés. <em>Informations complémentaires</em>, puis <em>Exécuter quand même</em>. Vérifiez l'empreinte avec <code>SHA256SUMS.txt</code> en cas de doute. Le dossier <code>AtlasPCMonitor-windows.zip</code> déclenche moins d'alertes que le fichier unique.</dd>
+<dt>Des informations manquent (TPM, BitLocker, températures, usure des disques)</dt>
+<dd>Ces sources demandent une session administrateur : utilisez <strong>Relancer en administrateur</strong>. Certaines restent vides sur une machine virtuelle ou un matériel qui ne les expose pas (températures, batterie, audio) ; la page l'indique.</dd>
+<dt>La mise à jour échoue</dt>
+<dd>Dans un dossier protégé comme Program Files, relancez en administrateur avant d'installer. Si l'empreinte ne correspond pas, rien n'est remplacé : réessayez plus tard ou téléchargez la version à la main.</dd>
+<dt>L'export PDF ne marche pas dans la version terminal</dt>
+<dd>C'est normal : le PDF est mis en page par Qt, que la version terminal n'embarque pas. Utilisez <code>AtlasPCMonitor.exe --pdf -o rapport.pdf</code>.</dd>
+<dt>Pas de couleurs ou des caractères bizarres dans le terminal</dt>
+<dd>Utilisez Windows Terminal ou PowerShell récent. <code>--sans-couleur</code> retire les couleurs.</dd>
+<dt>L'AppImage ne démarre pas</dt>
+<dd>Installez <code>libfuse2</code>, ou lancez-la avec <code>--appimage-extract-and-run</code>. Elle demande une glibc 2.35 ou plus.</dd>
+<dt>Signaler un problème</dt>
+<dd>Ouvrez une <a href="https://github.com/Bulls64/atlas-pc-monitor/issues">issue sur GitHub</a>. Joignez le rapport JSON exporté <strong>en mode partage</strong>, et si besoin le journal <code>--debug</code> (attention : ce journal n'est pas masqué, relisez-le avant de l'envoyer).</dd>
+</dl>
+</section>
+
+<section id="developpement">
+<h2>Développement</h2>
+<p>Atlas PC Monitor est écrit en Python avec une interface PySide6 (Qt 6). L'analyse, les constats, les pages et les exports ne dépendent pas de Qt.</p>
+<pre>python -m pip install -r requirements-dev.txt
+pytest                          <span class="c">tests (l'interface est testée sans écran)</span>
+ruff check . ; ruff format .    <span class="c">contrôle et mise en forme</span>
+python tools/captures.py [--lang en]
+                                <span class="c">régénère les captures</span>
+python tools/check_scan.py scan.json
+                                <span class="c">vérifie un inventaire Windows réel</span></pre>
+<h3 id="construire">Construire les exécutables</h3>
+<pre>pyinstaller atlas_pc.spec --noconfirm                            <span class="c">dossier dist/AtlasPCMonitor/</span>
+set "ATLAS_ONEFILE=1" &amp;&amp; pyinstaller atlas_pc.spec --noconfirm   <span class="c">fichier unique dist/AtlasPCMonitor.exe</span>
+pyinstaller atlas_cli.spec --noconfirm                           <span class="c">version terminal dist/AtlasPCMonitor-CLI.exe</span>
+tools/build_appimage.sh                                          <span class="c">AppImage (sous Linux)</span>
+tools/build_linux_packages.sh                                    <span class="c">paquets .deb et .rpm (sous Linux)</span></pre>
+<p>La CI GitHub lance les tests sous Linux et Windows, fait un vrai inventaire sur Windows, construit et essaie les exécutables, l'AppImage et les paquets (installés sur Debian, Ubuntu, Fedora et openSUSE). Un tag <code>v*</code> publie la version avec tous ses fichiers et leurs empreintes.</p>
+<h3 id="code">Organisation du code</h3>
+<div class="table"><table>
+<thead><tr><th>Fichier</th><th>Rôle</th></tr></thead>
+<tbody>
+<tr><td><code>atlas_pc.py</code></td><td>lanceur de l'application</td></tr>
+<tr><td><code>atlas_cli.py</code>, <code>atlas/cli.py</code></td><td>version terminal : commandes, couleurs, mise en page</td></tr>
+<tr><td><code>atlas/collect.py</code></td><td>script PowerShell, appel, normalisation de l'inventaire</td></tr>
+<tr><td><code>atlas/findings.py</code></td><td>règles des constats et leurs seuils</td></tr>
+<tr><td><code>atlas/pages.py</code></td><td>contenu des pages, recherche, comparaison de rapports</td></tr>
+<tr><td><code>atlas/upgrade.py</code></td><td>conseiller d'évolution mémoire</td></tr>
+<tr><td><code>atlas/fiche.py</code></td><td>fiche d'intervention A4</td></tr>
+<tr><td><code>atlas/privacy.py</code></td><td>mode partage (masquage des identifiants)</td></tr>
+<tr><td><code>atlas/export.py</code>, <code>atlas/pdf.py</code></td><td>exports JSON, texte, HTML et PDF</td></tr>
+<tr><td><code>atlas/i18n.py</code>, <code>atlas/locale_en.py</code></td><td>choix de la langue et catalogue anglais</td></tr>
+<tr><td><code>atlas/settings.py</code>, <code>atlas/update.py</code></td><td>préférences, relance en administrateur, mises à jour</td></tr>
+<tr><td><code>atlas/gui/</code></td><td>interface PySide6 : thème, plan de carte, barrettes, écrans, fenêtre</td></tr>
+<tr><td><code>tests/</code>, <code>tools/</code>, <code>site/</code></td><td>tests, outils de construction et de vérification, ce site</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="licence">
+<h2>Licence</h2>
+<p>Le code est sous licence <a href="https://github.com/Bulls64/atlas-pc-monitor/blob/main/LICENSE">MIT</a>. Les polices embarquées (Space Grotesk, Inter, IBM Plex Mono) sont sous licence SIL Open Font License. Les exécutables et l'AppImage contiennent aussi Qt et PySide6 (LGPL-3.0) et Python (licence PSF) : voir les <a href="https://github.com/Bulls64/atlas-pc-monitor/blob/main/THIRD-PARTY-NOTICES.md">mentions tierces</a>, livrées avec chaque version.</p>
+</section>
+
+</main>
+</div>
+<footer style="border-top: 1px solid rgba(233,164,61,0.18)">
+<div style="max-width: 1200px; margin: 0 auto; padding: 32px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 14px; color: #a9bdb4">
+<p style="margin: 0">Atlas PC Monitor · © 2026 Bulls64 · licence MIT</p>
+<p style="margin: 0; display: flex; gap: 20px; flex-wrap: wrap"><a href="documentation.html">Documentation</a><a href="https://github.com/Bulls64/atlas-pc-monitor">Code source</a><a href="https://github.com/Bulls64/atlas-pc-monitor/blob/main/CHANGELOG.md">Journal des versions</a><a href="https://github.com/Bulls64/atlas-pc-monitor/blob/main/THIRD-PARTY-NOTICES.md">Mentions tierces</a></p>
+</div>
+</footer>
+</div>
+<script>
+// Sommaire replié sur petit écran, section en cours surlignée.
+// Table of contents folded on small screens, current section highlighted.
+(function () {
+  var details = document.querySelector('.toc details');
+  var narrow = window.matchMedia('(max-width: 900px)');
+  function fold() { details.open = !narrow.matches; }
+  fold();
+  if (narrow.addEventListener) narrow.addEventListener('change', fold);
+  document.querySelectorAll('.toc a').forEach(function (a) {
+    a.addEventListener('click', function () { if (narrow.matches) details.open = false; });
+  });
+  if (!('IntersectionObserver' in window)) return;
+  var links = {};
+  document.querySelectorAll('.toc a').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
+  var targets = Object.keys(links).map(function (id) { return document.getElementById(id); }).filter(Boolean);
+  var current = null;
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      if (current) current.classList.remove('active');
+      current = links[e.target.id];
+      current.classList.add('active');
+    });
+  }, { rootMargin: '-90px 0px -70% 0px' });
+  targets.forEach(function (t) { observer.observe(t); });
+})();
+// Numéro de la dernière version publiée — number of the latest published release
+(function () {
+  if (!window.fetch) return;
+  fetch('https://api.github.com/repos/Bulls64/atlas-pc-monitor/releases/latest')
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (rel) {
+      if (!rel || !rel.tag_name) return;
+      document.querySelectorAll('[data-version]').forEach(function (e) { e.textContent = rel.tag_name; });
+      document.querySelectorAll('[data-version-num]').forEach(function (e) { e.textContent = rel.tag_name.replace(/^v/, ''); });
+    })
+    .catch(function () {});
+})();
+</script>
+</body>
+</html>
