@@ -8,13 +8,14 @@ Toutes les évolutions notables d'Atlas PC Monitor sont décrites ici. Le format
 [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et les numéros de version suivent
 [le versionnage sémantique](https://semver.org/lang/fr/).
 
-## [Unreleased]
+## [1.4.0] - 2026-12-19
 
 ### English
 
 #### Added
 
 - Terminal version, `AtlasPCMonitor-CLI.exe` (or `python atlas_cli.py`): summary, findings with their advice, every detail page, search, comparison, exports and intervention sheet, in color in PowerShell or the Command Prompt. A console program without Qt, about three times lighter than the application; commands and pages in English or in French.
+- Website: https://bulls64.github.io/atlas-pc-monitor/ (published from the `site/` folder by GitHub Pages), with download links to the latest release.
 
 #### Fixed
 
@@ -25,6 +26,7 @@ Toutes les évolutions notables d'Atlas PC Monitor sont décrites ici. Le format
 #### Ajouts
 
 - Version terminal, `AtlasPCMonitor-CLI.exe` (ou `python atlas_cli.py`) : résumé, constats avec leurs conseils, toutes les pages de détail, recherche, comparaison, exports et fiche d'intervention, en couleur dans PowerShell ou l'Invite de commandes. Programme console sans Qt, environ trois fois plus léger que l'application ; commandes et pages en français ou en anglais.
+- Site web : https://bulls64.github.io/atlas-pc-monitor/ (publié depuis le dossier `site/` par GitHub Pages), avec les liens de téléchargement de la dernière version.
 
 #### Corrections
 
@@ -134,6 +136,7 @@ Première version publique. Atlas PC Monitor prend la suite d'Atlas PC, un outil
 - Exécutables Windows (fichier unique et dossier) avec leurs propriétés de fichier, et AppImage Linux, construits et vérifiés par la CI sur un vrai inventaire Windows.
 - Mentions tierces et textes de licence livrés avec chaque version (Qt et PySide6 sous LGPL-3.0).
 
+[1.4.0]: https://github.com/Bulls64/atlas-pc-monitor/releases/tag/v1.4.0
 [1.3.0]: https://github.com/Bulls64/atlas-pc-monitor/releases/tag/v1.3.0
 [1.2.0]: https://github.com/Bulls64/atlas-pc-monitor/releases/tag/v1.2.0
 [1.1.0]: https://github.com/Bulls64/atlas-pc-monitor/releases/tag/v1.1.0
