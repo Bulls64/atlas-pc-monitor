@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Construit dist/AtlasPCMonitor-<version>-x86_64.AppImage : Atlas PC Monitor en visionneuse de rapports.
 #
-#   sudo apt install squashfs-tools patchelf curl gawk
+#   sudo apt install squashfs-tools patchelf curl gawk pkg-config libfontconfig-dev
 #   pip install ziglang==0.17.1 cargo-zigbuild==0.25.1
 #   tools/build_appimage.sh
 #

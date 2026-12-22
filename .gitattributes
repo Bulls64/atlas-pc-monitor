@@ -1,0 +1,9 @@
+# Mêmes fins de ligne partout : des fichiers texte sont intégrés tels quels dans les exécutables.
+# Same line endings everywhere: text files are embedded as is in the executables.
+* text=auto eol=lf
+*.png binary
+*.webp binary
+*.jpg binary
+*.ico binary
+*.ttf binary
+*.cso binary
