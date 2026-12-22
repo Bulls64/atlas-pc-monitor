@@ -1,5 +1,0 @@
-pytest
-pytest-qt
-ruff
-pyinstaller
-PySide6>=6.5

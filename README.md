@@ -17,7 +17,7 @@ like a circuit board.
 ![Atlas PC Monitor overview in the dark theme: motherboard map, findings and memory in use](docs/captures/en/vue-ensemble.png)
 
 > All screenshots use the sample inventory from the tests, not a real machine.
-> To regenerate them: `python tools/captures.py --lang en` (French: `python tools/captures.py`).
+> To regenerate them: `tools/captures.sh en` (French: `tools/captures.sh`).
 
 ### What Atlas PC Monitor does
 
@@ -45,7 +45,7 @@ like a circuit board.
 
 Each item is rated *to fix*, *to watch*, *to note* or *OK*, with an
 explanation, a piece of advice and a link to the relevant page. Thresholds are set at the top of
-[`atlas/findings.py`](atlas/findings.py).
+[`crates/core/src/findings.rs`](crates/core/src/findings.rs).
 
 ![Findings page: counters by level, findings with status LEDs and advice, intervention sheet panel](docs/captures/en/constats.png)
 
@@ -83,26 +83,15 @@ goes through every page and ignores accents.
 
 ### Installation and launch
 
-- **Without Python**: download `AtlasPCMonitor.exe` from the
-  [Releases](https://github.com/Bulls64/atlas-pc-monitor/releases) page and run it (Windows 10 or 11).
-  `AtlasPCMonitor-windows.zip` holds the same application as a folder: it starts faster and triggers
-  fewer antivirus warnings. Changes from one version to the next are listed in [CHANGELOG.md](CHANGELOG.md).
+Download `AtlasPCMonitor.exe` from the
+[Releases](https://github.com/Bulls64/atlas-pc-monitor/releases) page and run it (Windows 10 or 11): there is
+nothing to install. `AtlasPCMonitor-windows.zip` holds the application, the terminal version and the licenses.
+Changes from one version to the next are listed in [CHANGELOG.md](CHANGELOG.md).
 
-  The executables are not code-signed: on first launch, Windows SmartScreen may show
-  “Windows protected your PC”. Click **More info**, then **Run anyway**. To make sure the file is the one
-  published here, compare its fingerprint (`Get-FileHash AtlasPCMonitor.exe` in PowerShell) with
-  `SHA256SUMS.txt`, attached to each release.
-
-With Python 3.9 or later:
-
-- **Easiest**: double-click `lancer_atlas.bat`. On first launch, it installs PySide6
-  (the graphical interface) for the current user.
-- **By hand**:
-
-  ```
-  python -m pip install -r requirements.txt
-  python atlas_pc.py
-  ```
+The executables are not code-signed: on first launch, Windows SmartScreen may show
+“Windows protected your PC”. Click **More info**, then **Run anyway**. To make sure the file is the one
+published here, compare its fingerprint (`Get-FileHash AtlasPCMonitor.exe` in PowerShell) with
+`SHA256SUMS.txt`, attached to each release.
 
 Some sources (TPM, BitLocker, Secure Boot, disk reliability counters, temperatures) require an
 administrator session: the “Restart as administrator” button appears
@@ -120,18 +109,16 @@ In **⚙ Settings**, *Check for updates* looks up the latest release on GitHub. 
 downloads the file that matches your installation, checks its SHA-256 fingerprint against `SHA256SUMS.txt`,
 replaces the application and restarts it:
 
-- single file `AtlasPCMonitor.exe`: replaced in place (the old one is kept as `.old` until the next launch);
-- folder (`AtlasPCMonitor-windows.zip`): `_internal` and the exe are swapped once the application has closed;
-  your own files in the folder are left alone;
+- `AtlasPCMonitor.exe`: replaced in place (the old one is kept as `.old` until the next launch); this also
+  works from the Python versions, 1.1.0 to 1.3.0;
 - AppImage: replaced by the new AppImage;
-- run from source (`python atlas_pc.py`): nothing is replaced, use `git pull` or download the new version.
+- `.deb` or `.rpm` package, or run from source: nothing is replaced, the settings point to the new version.
 
 At the first launch after an update, a *What's new in vX* window lists the changes of the version
 (from [CHANGELOG.md](CHANGELOG.md)); it can be reopened from the settings.
 
 In a folder you cannot write to (Program Files), restart as administrator before installing. Checking at
-startup is an option, off by default. While the repository is private, GitHub only answers with a token:
-set the `ATLAS_GITHUB_TOKEN` environment variable (a token with read access to the repository).
+startup is an option, off by default.
 
 ### Privacy
 
@@ -148,32 +135,32 @@ export, copy or print it.
 
 ### Command line
 
-Commands without the interface do not need PySide6. Option names are in French; `--lang en` gives
+These commands do not open the interface. Option names are in French; `--lang en` gives
 the help, messages and reports in English.
 
 ```
-python atlas_pc.py --json                    JSON inventory on standard output
-python atlas_pc.py --text                    text report
-python atlas_pc.py -o report.html            report to a file (.json, .pdf, .html or .txt)
-python atlas_pc.py --pdf -o report.pdf       A4 PDF report
-python atlas_pc.py --fiche -o sheet.html --client "Jane Smith" --technicien Chris
+AtlasPCMonitor.exe --json                    JSON inventory on standard output
+AtlasPCMonitor.exe --text                    text report
+AtlasPCMonitor.exe -o report.html            report to a file (.json, .pdf, .html or .txt)
+AtlasPCMonitor.exe --pdf -o report.pdf       A4 PDF report
+AtlasPCMonitor.exe --fiche -o sheet.html --client "Jane Smith" --technicien Chris
                                              intervention sheet
-python atlas_pc.py --json --anonyme          inventory without identifiers
-python atlas_pc.py report.json               opens a JSON report in the interface
-python atlas_pc.py --fiche report.json -o sheet.html
+AtlasPCMonitor.exe --json --anonyme          inventory without identifiers
+AtlasPCMonitor.exe report.json               opens a JSON report in the interface
+AtlasPCMonitor.exe --fiche report.json -o sheet.html
                                              sheet for an existing report, without scanning this PC
-python atlas_pc.py --lang en --text          report in English (--lang fr: in French)
-python atlas_pc.py --debug                   detailed log in the temporary folder
-python atlas_pc.py --help
+AtlasPCMonitor.exe --lang en --text          report in English (--lang fr: in French)
+AtlasPCMonitor.exe --debug                   detailed log in the temporary folder
+AtlasPCMonitor.exe --help
 ```
 
 The `--debug` log contains the raw inventory, **not masked**.
 
 ### Terminal version
 
-`AtlasPCMonitor-CLI.exe` (or `python atlas_cli.py`) shows the same diagnosis in a terminal (PowerShell,
-Command Prompt, Windows Terminal), in color, without the graphical interface. It is a console program,
-about three times lighter than the application, as it does not need Qt.
+`AtlasPCMonitor-CLI.exe` shows the same diagnosis in a terminal (PowerShell, Command Prompt, Windows
+Terminal), in color, without the graphical interface. On Linux, it is included in the AppImage and the
+packages: `atlas-pc-monitor --cli -r report.json`.
 
 ```
 AtlasPCMonitor-CLI.exe                       summary: computer, findings, components
@@ -182,7 +169,7 @@ AtlasPCMonitor-CLI.exe show memory           one detail page (show all: every pa
 AtlasPCMonitor-CLI.exe pages                 list of the pages: system, processor, memory, storage…
 AtlasPCMonitor-CLI.exe search ddr4           search across every page
 AtlasPCMonitor-CLI.exe compare old.json      what changed since an earlier report
-AtlasPCMonitor-CLI.exe export report.html    report as HTML, JSON or text
+AtlasPCMonitor-CLI.exe export report.html    report as HTML, PDF, JSON or text
 AtlasPCMonitor-CLI.exe sheet sheet.html --client "Jane Smith"
                                              intervention sheet
 AtlasPCMonitor-CLI.exe -r report.json        works on a report instead of scanning this computer
@@ -193,23 +180,26 @@ AtlasPCMonitor-CLI.exe findings --fail-on watch
 Commands also take their French name (`constats`, `page`, `chercher`, `comparer`, `fiche`), and pages
 their name in either language (`memoire` or `memory`, or the beginning: `mem`). `--partage` hides the
 identifiers, `--lang en` switches to English, and `--no-color` (or the `NO_COLOR` variable) removes the
-colors; they are also left out when the output goes to a file. PDF export needs the application:
-`AtlasPCMonitor.exe --pdf -o report.pdf`.
+colors; they are also left out when the output goes to a file.
 
-### Standalone executable
+### Building from source
+
+Install [Rust](https://rustup.rs/) and the Visual Studio *Build Tools* (“Desktop development with C++”, with the
+Windows SDK), then:
 
 ```
-python -m pip install -r requirements-dev.txt pillow
-set "QT_QPA_PLATFORM=offscreen" && python tools/make_icon.py build/atlas-pc-monitor.ico
-pyinstaller atlas_pc.spec --noconfirm                           → dist/AtlasPCMonitor/ folder
-set "ATLAS_ONEFILE=1" && pyinstaller atlas_pc.spec --noconfirm   → single file dist/AtlasPCMonitor.exe
-pyinstaller atlas_cli.spec --noconfirm                          → terminal version dist/AtlasPCMonitor-CLI.exe
+cargo build --release -p atlas-gui -p atlas-cli       → target\release\AtlasPCMonitor.exe and AtlasPCMonitor-CLI.exe
 ```
 
-The folder (“onedir”) is distributed whole, zipped: it starts faster and antivirus software and
-SmartScreen flag it less often. The single file is easier to carry around, but unpacks itself to the
-temporary folder on every launch. Pushing a `v*` tag makes the CI publish both, along with the AppImage,
-as a GitHub release.
+The executables need nothing else on the computer. Pushing a `v*` tag makes the CI publish them, along with
+the Linux packages, as a GitHub release.
+
+To build the Windows executables from Linux, use `mingw-w64` and the shaders already compiled in `shaders/`:
+
+```
+rustup target add x86_64-pc-windows-gnu
+GPUI_SHADERS_DIR=$PWD/shaders cargo build --release --target x86_64-pc-windows-gnu -p atlas-gui -p atlas-cli
+```
 
 ### Linux: AppImage, .deb and .rpm packages
 
@@ -240,70 +230,65 @@ atlas-pc-monitor report.json
 The packages are not signed. Installed this way, the application does not update itself: the settings
 point to the new package, to install the same way.
 
-The CI AppImage (“AppImage Linux” job) is built on Ubuntu 22.04: it runs on distributions with
-glibc 2.35 or later. To build it yourself:
+The AppImage and the packages run on distributions with glibc 2.35 or later (Ubuntu 22.04, Debian 12, Fedora 36…)
+and need an OpenGL or Vulkan driver. The “Open” and “Save” windows use the desktop portal, or `zenity` as a
+fallback. Under Wayland, the window goes through XWayland to keep its title bar (`ATLAS_WAYLAND=1` avoids it).
+To build them yourself, on any distribution (required tools are listed at the top of each script):
 
 ```
-sudo apt install libxcb-cursor0 squashfs-tools
-python -m pip install -r requirements-dev.txt
 tools/build_appimage.sh                            → dist/AtlasPCMonitor-<version>-x86_64.AppImage
-sudo apt install rpm
 tools/build_linux_packages.sh                      → dist/atlas-pc-monitor_<version>-1_amd64.deb and .x86_64.rpm
 ```
-
-The script assembles the AppImage without appimagetool: a squashfs image of the PyInstaller folder,
-preceded by the official AppImage runtime, pinned to a dated release and checked against its SHA-256 hash.
 
 ### Development
 
 ```
-python -m pip install -r requirements-dev.txt
-pytest                          tests (the interface is tested headless)
-ruff check . ; ruff format .    linting and formatting
-python tools/captures.py [--lang en]
-                                regenerates the screenshots in this README
-python tools/check_scan.py scan.json
-                                checks a real Windows inventory
+cargo test -p atlas-core -p atlas-cli         tests: every output compared with reference files, in both languages
+cargo run -p atlas-gui                        interface; ATLAS_FAKE_SCAN=tests/exemple.json shows the sample inventory
+cargo clippy --all-targets ; cargo fmt        linting and formatting
+cargo run -p atlas-core --example check_scan -- scan.json
+                                              checks a real Windows inventory
+cargo run -p atlas-core --example notices     regenerates the third-party notices
+tools/captures.sh [en]                        regenerates the screenshots in this README (Linux)
 ```
 
-The GitHub CI ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) runs the tests on Linux and
-Windows, takes a real inventory on Windows and checks it, builds and runs the Windows executable, then
-builds and tries the Linux AppImage.
+The GitHub CI ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) runs the tests on Linux and Windows, takes
+a real inventory on Windows and checks it, opens the interface, installs this version over 1.3.0, then builds,
+installs and tries the Linux packages on four distributions.
 The manual checks to run on real PCs are listed (in French) in [`docs/ESSAIS-WINDOWS.md`](docs/ESSAIS-WINDOWS.md).
 
 #### Code layout
 
 | File | Role |
 | --- | --- |
-| `atlas_pc.py` | launcher |
-| `atlas_cli.py`, `atlas/cli.py` | terminal version: commands, colors, layout |
-| `atlas/collect.py` | PowerShell script, call, inventory normalization |
-| `atlas/findings.py` | finding rules and their thresholds |
-| `atlas/pages.py` | page content, search, report comparison |
-| `atlas/upgrade.py` | memory upgrade advisor |
-| `atlas/fiche.py` | A4 intervention sheet |
-| `atlas/privacy.py` | sharing mode (identifier masking) |
-| `atlas/export.py` | JSON, text and HTML exports |
-| `atlas/pdf.py` | A4 PDF report, laid out by Qt |
-| `atlas/formatting.py` | value formatting (numbers, units and dates follow the language) |
-| `atlas/i18n.py`, `atlas/locale_en.py` | language choice and English catalog |
-| `atlas/settings.py` | preferences, restart as administrator |
-| `atlas/update.py` | updates from the GitHub releases (check, verified download, replacement) |
-| `atlas/changelog.py` | "What's new" notes of a version, read from the shipped CHANGELOG.md |
-| `atlas/gui/` | PySide6 interface: theme, board map, memory modules, screens, window |
-| `tests/` | tests (pytest, pytest-qt) |
-| `tools/` | real inventory check, screenshots, icon, AppImage, .deb and .rpm builds |
-| `packaging/linux/` | AppImage and package launchers, `.desktop` shortcut |
+| `crates/core/` | engine without interface; `src/` holds the files below |
+| `collect.rs`, `assets/inventory.ps1` | PowerShell script, call, inventory normalization |
+| `findings.rs` | finding rules and their thresholds |
+| `pages.rs` | page content, search, report comparison |
+| `upgrade.rs` | memory upgrade advisor |
+| `fiche.rs` | A4 intervention sheet |
+| `privacy.rs` | sharing mode (identifier masking) |
+| `export.rs`, `pdf.rs` | JSON, text, HTML and PDF exports |
+| `formatting.rs` | value formatting (numbers, units and dates follow the language) |
+| `i18n.rs`, `assets/locale_en.json` | language choice and English catalog |
+| `settings.rs` | preferences, restart as administrator |
+| `update.rs`, `changelog.rs` | updates from the GitHub releases, “What's new” notes |
+| `crates/gui/` | GPUI interface: theme, board map, memory modules, screens, dialogs, window |
+| `crates/cli/` | terminal version: commands, colors, layout |
+| `vendor/` | GPUI 0.3.0 components, changed by a few lines to build with stable Rust |
+| `shaders/` | compiled Direct3D shaders, for cross-building from Linux |
+| `tests/` | sample inventory and Linux package check |
+| `tools/` | AppImage, .deb and .rpm builds, screenshots |
+| `packaging/linux/` | AppImage and package launchers, icon, `.desktop` shortcut |
 | `site/` | promotional website, published on GitHub Pages by `.github/workflows/pages.yml` |
 
 ### License
 
 Code under the [MIT](LICENSE) license. The bundled fonts (Space Grotesk, Inter, IBM Plex Mono) are under
-the SIL Open Font License; their license texts are in [`atlas/gui/fonts/`](atlas/gui/fonts).
+the SIL Open Font License; their license texts are in [`crates/core/assets/fonts/`](crates/core/assets/fonts).
 
-The executables and the AppImage also contain Qt and PySide6 (LGPL-3.0) and Python (PSF License):
-see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) and the [`licenses/`](licenses) folder, which are
-shipped with each build.
+The executables also contain GPUI (Apache-2.0) and other Rust libraries: see
+[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) and the [`licenses/`](licenses) folder.
 
 ---
 
@@ -320,7 +305,7 @@ carte électronique.
 ![Vue d'ensemble d'Atlas PC Monitor en thème sombre : plan de carte mère, constats et mémoire utilisée](docs/captures/vue-ensemble.png)
 
 > Toutes les captures sont faites avec l'inventaire d'exemple des tests, et non avec un vrai poste.
-> Pour les régénérer : `python tools/captures.py` (en anglais : `python tools/captures.py --lang en`).
+> Pour les régénérer : `tools/captures.sh` (en anglais : `tools/captures.sh en`).
 
 ### Ce que fait Atlas PC Monitor
 
@@ -347,7 +332,7 @@ carte électronique.
 #### Constats : le banc de test
 
 Chaque point est classé *à corriger*, *à surveiller*, *à noter* ou *OK*, avec son explication, un conseil
-et un lien vers la page concernée. Les seuils se règlent en tête de [`atlas/findings.py`](atlas/findings.py).
+et un lien vers la page concernée. Les seuils se règlent en tête de [`crates/core/src/findings.rs`](crates/core/src/findings.rs).
 
 ![Page Constats : compteurs par niveau, constats avec LED et conseils, encart fiche d'intervention](docs/captures/constats.png)
 
@@ -386,26 +371,15 @@ parcourt toutes les pages sans tenir compte des accents.
 
 ### Installation et lancement
 
-- **Sans Python** : télécharger `AtlasPCMonitor.exe` sur la page
-  [Releases](https://github.com/Bulls64/atlas-pc-monitor/releases) et le lancer (Windows 10 ou 11).
-  `AtlasPCMonitor-windows.zip` contient la même application en dossier : elle démarre plus vite et alerte moins
-  les antivirus. Les changements d'une version à l'autre sont décrits dans [CHANGELOG.md](CHANGELOG.md).
+Télécharger `AtlasPCMonitor.exe` sur la page
+[Releases](https://github.com/Bulls64/atlas-pc-monitor/releases) et le lancer (Windows 10 ou 11) : il n'y a
+rien à installer. `AtlasPCMonitor-windows.zip` contient l'application, la version terminal et les licences.
+Les changements d'une version à l'autre sont décrits dans [CHANGELOG.md](CHANGELOG.md).
 
-  Les exécutables ne sont pas signés : au premier lancement, Windows SmartScreen peut afficher
-  « Windows a protégé votre ordinateur ». Cliquer sur **Informations complémentaires**, puis sur
-  **Exécuter quand même**. Pour s'assurer que le fichier est bien celui publié ici, comparer son empreinte
-  (`Get-FileHash AtlasPCMonitor.exe` dans PowerShell) avec `SHA256SUMS.txt`, joint à chaque release.
-
-Avec Python 3.9 ou plus récent :
-
-- **Le plus simple** : double-cliquer sur `lancer_atlas.bat`. Au premier lancement, il installe PySide6
-  (l'interface graphique) pour l'utilisateur courant.
-- **À la main** :
-
-  ```
-  python -m pip install -r requirements.txt
-  python atlas_pc.py
-  ```
+Les exécutables ne sont pas signés : au premier lancement, Windows SmartScreen peut afficher
+« Windows a protégé votre ordinateur ». Cliquer sur **Informations complémentaires**, puis sur
+**Exécuter quand même**. Pour s'assurer que le fichier est bien celui publié ici, comparer son empreinte
+(`Get-FileHash AtlasPCMonitor.exe` dans PowerShell) avec `SHA256SUMS.txt`, joint à chaque release.
 
 Certaines sources (TPM, BitLocker, démarrage sécurisé, compteurs de fiabilité des disques, températures)
 demandent une session administrateur : le bouton « Relancer en administrateur » apparaît quand c'est utile,
@@ -423,20 +397,17 @@ Dans **⚙ Paramètres**, *Rechercher une mise à jour* interroge la dernière r
 et redémarrer* télécharge le fichier qui correspond à votre installation, vérifie son empreinte SHA-256
 avec `SHA256SUMS.txt`, remplace l'application et la relance :
 
-- fichier unique `AtlasPCMonitor.exe` : remplacé sur place (l'ancien reste en `.old` jusqu'au lancement suivant) ;
-- dossier (`AtlasPCMonitor-windows.zip`) : `_internal` et l'exe sont échangés une fois l'application fermée ;
-  vos propres fichiers rangés dans le dossier ne sont pas touchés ;
+- `AtlasPCMonitor.exe` : remplacé sur place (l'ancien reste en `.old` jusqu'au lancement suivant) ; cela marche
+  aussi depuis les versions Python, de la 1.1.0 à la 1.3.0 ;
 - AppImage : remplacée par la nouvelle AppImage ;
-- lancement depuis les sources (`python atlas_pc.py`) : rien n'est remplacé, faites `git pull` ou
-  téléchargez la nouvelle version.
+- paquet `.deb` ou `.rpm`, ou lancement depuis les sources : rien n'est remplacé, les paramètres renvoient vers
+  la nouvelle version.
 
 Au premier lancement après une mise à jour, une fenêtre *Nouveautés de la vX* liste les changements de
 la version (tirés de [CHANGELOG.md](CHANGELOG.md)) ; elle se rouvre depuis les paramètres.
 
 Dans un dossier où vous n'avez pas le droit d'écrire (Program Files), relancez en administrateur avant
-d'installer. La recherche au démarrage est une option, désactivée par défaut. Tant que le dépôt est privé,
-GitHub ne répond qu'avec un jeton : définissez la variable d'environnement `ATLAS_GITHUB_TOKEN` (un jeton
-avec accès en lecture au dépôt).
+d'installer. La recherche au démarrage est une option, désactivée par défaut.
 
 ### Confidentialité
 
@@ -454,31 +425,31 @@ ne le quitte que si vous l'exportez, le copiez ou l'imprimez.
 
 ### Ligne de commande
 
-Les commandes sans interface n'ont pas besoin de PySide6.
+Ces commandes n'ouvrent pas l'interface.
 
 ```
-python atlas_pc.py --json                    inventaire JSON sur la sortie standard
-python atlas_pc.py --text                    rapport texte
-python atlas_pc.py -o rapport.html           rapport dans un fichier (.json, .pdf, .html ou .txt)
-python atlas_pc.py --pdf -o rapport.pdf      rapport PDF au format A4
-python atlas_pc.py --fiche -o fiche.html --client "Mme Dupont" --technicien Chris
+AtlasPCMonitor.exe --json                    inventaire JSON sur la sortie standard
+AtlasPCMonitor.exe --text                    rapport texte
+AtlasPCMonitor.exe -o rapport.html           rapport dans un fichier (.json, .pdf, .html ou .txt)
+AtlasPCMonitor.exe --pdf -o rapport.pdf      rapport PDF au format A4
+AtlasPCMonitor.exe --fiche -o fiche.html --client "Mme Dupont" --technicien Chris
                                              fiche d'intervention
-python atlas_pc.py --json --anonyme          inventaire sans identifiants
-python atlas_pc.py rapport.json              ouvre un rapport JSON dans l'interface
-python atlas_pc.py --fiche rapport.json -o fiche.html
+AtlasPCMonitor.exe --json --anonyme          inventaire sans identifiants
+AtlasPCMonitor.exe rapport.json              ouvre un rapport JSON dans l'interface
+AtlasPCMonitor.exe --fiche rapport.json -o fiche.html
                                              fiche d'un rapport déjà fait, sans analyser ce poste
-python atlas_pc.py --lang en --text          rapport en anglais (--lang fr : en français)
-python atlas_pc.py --debug                   journal détaillé dans le dossier temporaire
-python atlas_pc.py --help
+AtlasPCMonitor.exe --lang en --text          rapport en anglais (--lang fr : en français)
+AtlasPCMonitor.exe --debug                   journal détaillé dans le dossier temporaire
+AtlasPCMonitor.exe --help
 ```
 
 Le journal `--debug` contient l'inventaire brut, **non masqué**.
 
 ### Version terminal
 
-`AtlasPCMonitor-CLI.exe` (ou `python atlas_cli.py`) affiche le même diagnostic dans un terminal
-(PowerShell, Invite de commandes, Windows Terminal), en couleur, sans interface graphique. C'est un
-programme console, environ trois fois plus léger que l'application, car il se passe de Qt.
+`AtlasPCMonitor-CLI.exe` affiche le même diagnostic dans un terminal (PowerShell, Invite de commandes,
+Windows Terminal), en couleur, sans interface graphique. Sous Linux, elle est incluse dans l'AppImage et les
+paquets : `atlas-pc-monitor --cli -r rapport.json`.
 
 ```
 AtlasPCMonitor-CLI.exe                       résumé : poste, constats, composants
@@ -487,7 +458,7 @@ AtlasPCMonitor-CLI.exe page memoire          une page de détail (page all : tou
 AtlasPCMonitor-CLI.exe pages                 liste des pages : systeme, processeur, memoire, stockage…
 AtlasPCMonitor-CLI.exe chercher ddr4         recherche dans toutes les pages
 AtlasPCMonitor-CLI.exe comparer ancien.json  ce qui a changé depuis un rapport antérieur
-AtlasPCMonitor-CLI.exe export rapport.html   rapport en HTML, JSON ou texte
+AtlasPCMonitor-CLI.exe export rapport.html   rapport en HTML, PDF, JSON ou texte
 AtlasPCMonitor-CLI.exe fiche fiche.html --client "Mme Dupont"
                                              fiche d'intervention
 AtlasPCMonitor-CLI.exe -r rapport.json       travaille sur un rapport au lieu d'analyser ce poste
@@ -498,23 +469,26 @@ AtlasPCMonitor-CLI.exe constats --fail-on watch
 Les commandes ont aussi leur nom anglais (`findings`, `show`, `search`, `compare`, `sheet`), et les pages
 se nomment dans l'une ou l'autre langue (`memoire` ou `memory`, ou leur début : `mem`). `--partage`
 masque les identifiants, `--lang en` passe en anglais et `--no-color` (ou la variable `NO_COLOR`) retire
-les couleurs ; elles disparaissent aussi quand la sortie part dans un fichier. L'export PDF demande
-l'application : `AtlasPCMonitor.exe --pdf -o rapport.pdf`.
+les couleurs ; elles disparaissent aussi quand la sortie part dans un fichier.
 
-### Exécutable autonome
+### Compiler depuis les sources
+
+Installer [Rust](https://rustup.rs/) et les *Build Tools* de Visual Studio (« Développement Desktop en C++ », avec
+le SDK Windows), puis :
 
 ```
-python -m pip install -r requirements-dev.txt pillow
-set "QT_QPA_PLATFORM=offscreen" && python tools/make_icon.py build/atlas-pc-monitor.ico
-pyinstaller atlas_pc.spec --noconfirm                           → dossier dist/AtlasPCMonitor/
-set "ATLAS_ONEFILE=1" && pyinstaller atlas_pc.spec --noconfirm   → fichier unique dist/AtlasPCMonitor.exe
-pyinstaller atlas_cli.spec --noconfirm                          → version terminal dist/AtlasPCMonitor-CLI.exe
+cargo build --release -p atlas-gui -p atlas-cli       → target\release\AtlasPCMonitor.exe et AtlasPCMonitor-CLI.exe
 ```
 
-Le dossier (« onedir ») se distribue entier, zippé : il démarre plus vite et les antivirus comme
-SmartScreen le signalent moins souvent. Le fichier unique se transporte plus facilement, mais se
-décompresse dans le dossier temporaire à chaque lancement. Un tag `v*` poussé fait publier les deux par
-la CI, avec l'AppImage, dans une release GitHub.
+Les exécutables n'ont besoin de rien d'autre sur le poste. Un tag `v*` poussé les fait publier par la CI, avec
+les paquets Linux, dans une release GitHub.
+
+Pour compiler les exécutables Windows depuis Linux, utiliser `mingw-w64` et les shaders déjà compilés de `shaders/` :
+
+```
+rustup target add x86_64-pc-windows-gnu
+GPUI_SHADERS_DIR=$PWD/shaders cargo build --release --target x86_64-pc-windows-gnu -p atlas-gui -p atlas-cli
+```
 
 ### Linux : AppImage, paquets .deb et .rpm
 
@@ -545,67 +519,63 @@ atlas-pc-monitor rapport.json
 Les paquets ne sont pas signés. Installée ainsi, l'application ne se met pas à jour elle-même : les
 paramètres renvoient vers le nouveau paquet, à installer de la même façon.
 
-L'AppImage de la CI (job « AppImage Linux ») est construite sur Ubuntu 22.04 : elle tourne sur les
-distributions dont la glibc vaut 2.35 ou plus. Pour la construire soi-même :
+L'AppImage et les paquets tournent sur les distributions dont la glibc vaut 2.35 ou plus (Ubuntu 22.04, Debian 12,
+Fedora 36…) et demandent un pilote OpenGL ou Vulkan. Les fenêtres « Ouvrir » et « Enregistrer » passent par le
+portail du bureau, ou par `zenity` à défaut. Sous Wayland, la fenêtre passe par XWayland pour garder sa barre de
+titre (`ATLAS_WAYLAND=1` pour l'éviter). Pour les construire soi-même, sur n'importe quelle distribution (outils
+nécessaires en tête de chaque script) :
 
 ```
-sudo apt install libxcb-cursor0 squashfs-tools
-python -m pip install -r requirements-dev.txt
 tools/build_appimage.sh                            → dist/AtlasPCMonitor-<version>-x86_64.AppImage
-sudo apt install rpm
 tools/build_linux_packages.sh                      → dist/atlas-pc-monitor_<version>-1_amd64.deb et .x86_64.rpm
 ```
-
-Le script assemble l'AppImage sans appimagetool : image squashfs du dossier PyInstaller, précédée du
-runtime AppImage officiel, épinglé à une version datée et vérifié par son empreinte SHA-256.
 
 ### Développement
 
 ```
-python -m pip install -r requirements-dev.txt
-pytest                          tests (l'interface est testée sans écran)
-ruff check . ; ruff format .    contrôle et mise en forme
-python tools/captures.py [--lang en]
-                                régénère les captures de ce README
-python tools/check_scan.py scan.json
-                                vérifie un inventaire Windows réel
+cargo test -p atlas-core -p atlas-cli         tests : chaque sortie comparée à des fichiers de référence, dans les deux langues
+cargo run -p atlas-gui                        interface ; ATLAS_FAKE_SCAN=tests/exemple.json affiche l'inventaire d'exemple
+cargo clippy --all-targets ; cargo fmt        contrôle et mise en forme
+cargo run -p atlas-core --example check_scan -- scan.json
+                                              vérifie un inventaire Windows réel
+cargo run -p atlas-core --example notices     régénère les mentions tierces
+tools/captures.sh [en]                        régénère les captures de ce README (Linux)
 ```
 
-La CI GitHub ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) lance les tests sous Linux et
-Windows, fait un vrai inventaire sur Windows, le vérifie, construit et lance l'exécutable Windows, puis
-construit et essaie l'AppImage Linux.
+La CI GitHub ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) lance les tests sous Linux et Windows, fait un
+vrai inventaire sur Windows et le vérifie, ouvre l'interface, installe cette version par-dessus la 1.3.0, puis
+construit, installe et essaie les paquets Linux sur quatre distributions.
 Les essais à faire à la main sur de vrais PC sont listés dans [`docs/ESSAIS-WINDOWS.md`](docs/ESSAIS-WINDOWS.md).
 
 #### Organisation du code
 
 | Fichier | Rôle |
 | --- | --- |
-| `atlas_pc.py` | lanceur |
-| `atlas_cli.py`, `atlas/cli.py` | version terminal : commandes, couleurs, mise en page |
-| `atlas/collect.py` | script PowerShell, appel, normalisation de l'inventaire |
-| `atlas/findings.py` | règles des constats et leurs seuils |
-| `atlas/pages.py` | contenu des pages, recherche, comparaison de rapports |
-| `atlas/upgrade.py` | conseiller d'évolution mémoire |
-| `atlas/fiche.py` | fiche d'intervention A4 |
-| `atlas/privacy.py` | mode partage (masquage des identifiants) |
-| `atlas/export.py` | exports JSON, texte et HTML |
-| `atlas/pdf.py` | rapport PDF A4, mis en page par Qt |
-| `atlas/formatting.py` | mise en forme des valeurs (nombres, unités et dates suivent la langue) |
-| `atlas/i18n.py`, `atlas/locale_en.py` | choix de la langue et catalogue anglais |
-| `atlas/settings.py` | préférences, relance en administrateur |
-| `atlas/update.py` | mises à jour depuis les releases GitHub (recherche, téléchargement vérifié, remplacement) |
-| `atlas/changelog.py` | « Nouveautés » d'une version, lues dans le CHANGELOG.md livré avec l'application |
-| `atlas/gui/` | interface PySide6 : thème, plan de carte, barrettes, écrans, fenêtre |
-| `tests/` | tests (pytest, pytest-qt) |
-| `tools/` | vérification d'un inventaire réel, captures, icône, construction de l'AppImage et des paquets .deb et .rpm |
-| `packaging/linux/` | lanceurs de l'AppImage et des paquets, raccourci `.desktop` |
+| `crates/core/` | moteur sans interface ; les fichiers ci-dessous sont dans `src/` |
+| `collect.rs`, `assets/inventory.ps1` | script PowerShell, appel, normalisation de l'inventaire |
+| `findings.rs` | règles des constats et leurs seuils |
+| `pages.rs` | contenu des pages, recherche, comparaison de rapports |
+| `upgrade.rs` | conseiller d'évolution mémoire |
+| `fiche.rs` | fiche d'intervention A4 |
+| `privacy.rs` | mode partage (masquage des identifiants) |
+| `export.rs`, `pdf.rs` | exports JSON, texte, HTML et PDF |
+| `formatting.rs` | mise en forme des valeurs (nombres, unités et dates suivent la langue) |
+| `i18n.rs`, `assets/locale_en.json` | choix de la langue et catalogue anglais |
+| `settings.rs` | préférences, relance en administrateur |
+| `update.rs`, `changelog.rs` | mises à jour depuis les releases GitHub, « Nouveautés » d'une version |
+| `crates/gui/` | interface GPUI : thème, plan de carte, barrettes, écrans, boîtes de dialogue, fenêtre |
+| `crates/cli/` | version terminal : commandes, couleurs, mise en page |
+| `vendor/` | composants de GPUI 0.3.0, modifiés de quelques lignes pour compiler avec Rust stable |
+| `shaders/` | shaders Direct3D compilés, pour la compilation croisée depuis Linux |
+| `tests/` | inventaire d'exemple et essai des paquets Linux |
+| `tools/` | construction de l'AppImage et des paquets .deb et .rpm, captures |
+| `packaging/linux/` | lanceurs de l'AppImage et des paquets, icône, raccourci `.desktop` |
 | `site/` | site de présentation, publié sur GitHub Pages par `.github/workflows/pages.yml` |
 
 ### Licence
 
 Code sous licence [MIT](LICENSE). Les polices embarquées (Space Grotesk, Inter, IBM Plex Mono) sont sous
-licence SIL Open Font License ; leurs textes de licence sont dans [`atlas/gui/fonts/`](atlas/gui/fonts).
+licence SIL Open Font License ; leurs textes de licence sont dans [`crates/core/assets/fonts/`](crates/core/assets/fonts).
 
-Les exécutables et l'AppImage contiennent aussi Qt et PySide6 (LGPL-3.0) et Python (licence PSF) :
-voir [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) et le dossier [`licenses/`](licenses), livrés avec
-chaque version.
+Les exécutables contiennent aussi GPUI (Apache-2.0) et d'autres bibliothèques Rust : voir
+[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) et le dossier [`licenses/`](licenses).

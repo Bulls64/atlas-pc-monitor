@@ -13,7 +13,7 @@ ni vraies barrettes. Ces essais complètent ce qu'elle ne peut pas voir.
 
 ## Sur chaque poste
 
-1. Lancer `lancer_atlas.bat` en session normale, puis avec « Relancer en administrateur ».
+1. Lancer `AtlasPCMonitor.exe` en session normale, puis avec « Relancer en administrateur ».
 2. Noter la durée affichée sur la page Système (section Analyse) et la source la plus lente.
 3. Comparer avec Windows :
    - modèle, processeur, mémoire installée : `msinfo32` ;
@@ -29,10 +29,10 @@ ni vraies barrettes. Ces essais complètent ce qu'elle ne peut pas voir.
 
 ## Ce qu'il faut me renvoyer
 
-Dans un terminal, à côté de `atlas_pc.py` :
+Dans un terminal, à côté de `AtlasPCMonitor.exe` :
 
 ```
-python atlas_pc.py --json --anonyme -o atlas-poste.json --debug
+AtlasPCMonitor.exe --json --anonyme -o atlas-poste.json --debug
 ```
 
 Joindre `atlas-poste.json` (identifiants masqués) et une courte liste de ce qui est faux.

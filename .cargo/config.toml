@@ -1,0 +1,4 @@
+# Exécutables Windows autonomes : le runtime Visual C++ est lié dedans, rien à installer sur le poste.
+# Standalone Windows executables: the Visual C++ runtime is linked in, nothing to install on the computer.
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]

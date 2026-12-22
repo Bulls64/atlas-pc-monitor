@@ -1,0 +1,35 @@
+[workspace]
+resolver = "2"
+members = ["crates/core", "crates/cli", "crates/gui"]
+
+[workspace.package]
+version = "1.4.0"
+edition = "2021"
+license = "MIT"
+
+[workspace.lints.clippy]
+cloned_ref_to_slice_refs = "allow" # vient de la macro tr! — comes from the tr! macro
+type_complexity = "allow"
+
+[profile.dev]
+debug = "line-tables-only"
+[profile.dev.package."*"]
+debug = false
+opt-level = 1
+
+[profile.release]
+strip = true
+lto = "thin"
+codegen-units = 4
+opt-level = "s"
+panic = "unwind"
+
+# GPUI 0.3.0 utilise trois fonctions encore instables dans Rust 1.97 (DropGuard, trim_prefix) : copies corrigées de
+# quelques lignes, sans autre changement. À retirer quand la version stable de Rust les acceptera.
+# GPUI 0.3.0 uses three functions that are still unstable in Rust 1.97 (DropGuard, trim_prefix): copies fixed on a few
+# lines, with no other change. To be removed once stable Rust accepts them.
+[patch.crates-io]
+gpui = { path = "vendor/gpui" }
+gpui-macros = { path = "vendor/gpui-macros" }
+gpui-pre-macros = { path = "vendor/gpui-pre-macros" }
+gpui_platform_linux = { path = "vendor/gpui_platform_linux" }

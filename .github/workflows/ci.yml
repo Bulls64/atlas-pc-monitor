@@ -9,7 +9,7 @@ permissions:
   contents: read
 
 env:
-  PYTHONUTF8: "1"
+  CARGO_TERM_COLOR: always
 
 jobs:
   linux:
@@ -17,219 +17,193 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
-        with:
-          python-version: "3.12"
-      - run: sudo apt-get update -q && sudo apt-get install -y -q xvfb libegl1 libgl1 libxkbcommon0 libfontconfig1 libdbus-1-3
-      - run: python -m pip install -r requirements-dev.txt
-      - run: ruff check .
-      - run: ruff format --check .
-      - run: xvfb-run -a python -m pytest -q
+      - run: sudo apt-get update -q && sudo apt-get install -y -q libxcb1-dev libxkbcommon-dev libxkbcommon-x11-dev
+      # La version de Rust vient de rust-toolchain.toml. — The Rust version comes from rust-toolchain.toml.
+      - run: cargo fmt -p atlas-core -p atlas-cli -p atlas-gui --check
+      - run: cargo clippy --locked --all-targets -p atlas-core -p atlas-cli -p atlas-gui -- -D warnings
+      - run: cargo test --locked -p atlas-core -p atlas-cli
+      - name: Mentions tierces à jour
+        run: cargo run -q --locked -p atlas-core --example notices && git diff --exit-code --stat THIRD-PARTY-NOTICES.md
 
-  windows-tests:
-    name: Tests Windows (Python ${{ matrix.python }})
-    runs-on: windows-latest
-    strategy:
-      fail-fast: false
-      matrix:
-        python: ["3.9", "3.13"]
-    steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
-        with:
-          python-version: ${{ matrix.python }}
-      - run: python -m pip install pytest pytest-qt -r requirements.txt
-      - run: python -m pytest -q -rs
-
-  windows-scan:
-    name: Inventaire réel sur Windows
+  windows:
+    name: Windows (tests, inventaire réel, exécutables)
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
-        with:
-          python-version: "3.12"
-      - name: Inventaire JSON (journal de débogage)
+      - run: cargo test --locked --release -p atlas-core -p atlas-cli
+      - run: cargo build --locked --release -p atlas-gui -p atlas-cli
+      - name: Préparer les fichiers
         shell: pwsh
         run: |
-          python atlas_pc.py --json -o scan.json --debug
-          Copy-Item (Join-Path $env:TEMP "atlas-debug.log") atlas-debug.log
-      - name: Vérification de l'inventaire
-        shell: pwsh
-        run: |
-          python tools/check_scan.py scan.json | Tee-Object -FilePath check.md
-          $code = $LASTEXITCODE
-          Get-Content check.md | Add-Content $env:GITHUB_STEP_SUMMARY
-          exit $code
-      - name: Exports, fiche et mode partage
-        shell: pwsh
-        run: |
-          python atlas_pc.py --text -o rapport.txt
-          python atlas_pc.py --html -o rapport.html
-          python atlas_pc.py --fiche -o fiche.html --client "CI" --technicien "GitHub Actions"
-          python atlas_pc.py --json --anonyme -o scan-anonyme.json
-          Get-Content rapport.txt -TotalCount 40
-      - uses: actions/upload-artifact@v7
-        if: always()
-        with:
-          name: inventaire-windows
-          path: |
-            scan.json
-            scan-anonyme.json
-            atlas-debug.log
-            check.md
-            rapport.txt
-            rapport.html
-            fiche.html
-
-  windows-build:
-    name: Exécutables Windows
-    runs-on: windows-latest
-    steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
-        with:
-          python-version: "3.12"
-      - run: python -m pip install pyinstaller pillow -r requirements.txt
-      - name: Icône
-        env:
-          QT_QPA_PLATFORM: offscreen
-        run: python tools/make_icon.py build/atlas-pc-monitor.ico
-      - name: Dossier (onedir)
-        run: pyinstaller atlas_pc.spec --noconfirm
-      - name: Lancer le dossier construit
-        shell: pwsh
-        run: |
-          # Exécutable fenêtré : on attend explicitement la fin du processus.
-          # Windowed executable: the end of the process is awaited explicitly.
-          $p = Start-Process -FilePath dist\AtlasPCMonitor\AtlasPCMonitor.exe -ArgumentList "--json", "-o", "built.json" -Wait -PassThru
-          if ($p.ExitCode -ne 0) { throw "AtlasPCMonitor.exe (dossier) a renvoyé $($p.ExitCode)" }
-          python tools/check_scan.py built.json
-          # Export PDF par l'exe (mise en page Qt) à partir du rapport qu'il vient d'écrire.
-          # PDF export by the exe (Qt layout) from the report it has just written.
-          $p = Start-Process -FilePath dist\AtlasPCMonitor\AtlasPCMonitor.exe -ArgumentList "built.json", "--pdf", "-o", "built.pdf" -Wait -PassThru
-          if ($p.ExitCode -ne 0) { throw "Export PDF (dossier) : code $($p.ExitCode)" }
-          $head = [System.Text.Encoding]::ASCII.GetString((Get-Content built.pdf -AsByteStream -TotalCount 4))
-          if ($head -ne "%PDF" -or (Get-Item built.pdf).Length -lt 10000) { throw "built.pdf invalide" }
+          New-Item -ItemType Directory -Force dist | Out-Null
+          Copy-Item target\release\AtlasPCMonitor.exe, target\release\AtlasPCMonitor-CLI.exe dist\
+          # Aucune bibliothèque Visual C++ à installer sur le poste.
+          # No Visual C++ library to install on the computer.
+          foreach ($exe in "AtlasPCMonitor.exe", "AtlasPCMonitor-CLI.exe") {
+            $text = [System.Text.Encoding]::ASCII.GetString([System.IO.File]::ReadAllBytes("$pwd\dist\$exe"))
+            if ($text -match "(?i)vcruntime140|msvcp140") { throw "$exe dépend du runtime Visual C++" }
+          }
           # Propriétés de l'exe (onglet « Détails ») : même version que le code.
           # Exe properties ("Details" tab): same version as the code.
-          $version = python -c "import atlas; print(atlas.__version__)"
-          $info = (Get-Item dist\AtlasPCMonitor\AtlasPCMonitor.exe).VersionInfo
-          if ($info.ProductVersion -ne $version -or $info.ProductName -ne "Atlas PC Monitor") { throw "Propriétés de l'exe : $($info.ProductName) $($info.ProductVersion)" }
-          # Licences à côté de l'exécutable, en plus de celles du dossier _internal.
-          # Licenses next to the executable, in addition to those in the _internal folder.
-          Copy-Item LICENSE, THIRD-PARTY-NOTICES.md dist\AtlasPCMonitor\
-          Compress-Archive -Path dist\AtlasPCMonitor -DestinationPath AtlasPCMonitor-windows.zip
-      - name: Fichier unique (onefile)
-        env:
-          ATLAS_ONEFILE: "1"
-        run: pyinstaller atlas_pc.spec --noconfirm
-      - name: Lancer le fichier unique
+          $version = (Select-String -Path Cargo.toml -Pattern '^version = "(.+)"').Matches[0].Groups[1].Value
+          foreach ($exe in "AtlasPCMonitor.exe", "AtlasPCMonitor-CLI.exe") {
+            $info = (Get-Item dist\$exe).VersionInfo
+            if ($info.ProductVersion -ne $version -or $info.ProductName -ne "Atlas PC Monitor") { throw "Propriétés de $exe : $($info.ProductName) $($info.ProductVersion)" }
+          }
+          # Zip : l'exécutable, la version terminal et les licences. Le dossier _internal est attendu par la mise à jour
+          # intégrée des versions 1.x en Python.
+          # Zip: the executable, the terminal version and the licenses. The _internal folder is expected by the built-in
+          # update of the 1.x versions in Python.
+          $folder = "target\zip\AtlasPCMonitor"
+          New-Item -ItemType Directory -Force "$folder\_internal" | Out-Null
+          Copy-Item dist\*.exe, LICENSE, THIRD-PARTY-NOTICES.md $folder
+          Copy-Item licenses\THIRD-PARTY-LICENSES.txt, crates\core\assets\fonts\OFL-*.txt "$folder\_internal"
+          Compress-Archive -Path $folder -DestinationPath dist\AtlasPCMonitor-windows.zip
+          Get-Item dist\* | Format-Table Name, @{n="Mo"; e={[math]::Round($_.Length / 1MB, 1)}}
+      - name: Inventaire réel par l'application
         shell: pwsh
         run: |
-          $p = Start-Process -FilePath dist\AtlasPCMonitor.exe -ArgumentList "--json", "-o", "onefile.json" -Wait -PassThru
-          if ($p.ExitCode -ne 0) { throw "AtlasPCMonitor.exe (fichier unique) a renvoyé $($p.ExitCode)" }
-          python tools/check_scan.py onefile.json
-          $p = Start-Process -FilePath dist\AtlasPCMonitor.exe -ArgumentList "onefile.json", "--pdf", "-o", "onefile.pdf" -Wait -PassThru
-          if ($p.ExitCode -ne 0) { throw "Export PDF (fichier unique) : code $($p.ExitCode)" }
-          if ((Get-Item onefile.pdf).Length -lt 10000) { throw "onefile.pdf invalide" }
-      - name: Version terminal (console, sans Qt)
-        run: pyinstaller atlas_cli.spec --noconfirm
-      - name: Lancer la version terminal
+          New-Item -ItemType Directory -Force essai | Out-Null
+          # Exécutable fenêtré : on attend explicitement la fin du processus.
+          # Windowed executable: the end of the process is awaited explicitly.
+          function Atlas {
+            $p = Start-Process -FilePath dist\AtlasPCMonitor.exe -ArgumentList $args -Wait -PassThru
+            if ($p.ExitCode -ne 0) { throw "AtlasPCMonitor.exe $args : code $($p.ExitCode)" }
+          }
+          Atlas --json -o essai\scan.json --debug
+          Copy-Item (Join-Path $env:TEMP "atlas-debug.log") essai\
+          cargo run -q --locked --release -p atlas-core --example check_scan -- essai\scan.json | Tee-Object -FilePath essai\check.md
+          $code = $LASTEXITCODE
+          Get-Content essai\check.md | Add-Content $env:GITHUB_STEP_SUMMARY
+          if ($code -ne 0) { exit $code }
+          Atlas essai\scan.json --lang fr --text -o essai\rapport.txt
+          Atlas essai\scan.json --html -o essai\rapport.html
+          Atlas essai\scan.json --pdf -o essai\rapport.pdf
+          Atlas essai\scan.json --fiche -o essai\fiche.html --client CI --technicien Actions
+          Atlas essai\scan.json --json --anonyme -o essai\scan-anonyme.json
+          $head = [System.Text.Encoding]::ASCII.GetString((Get-Content essai\rapport.pdf -AsByteStream -TotalCount 4))
+          if ($head -ne "%PDF" -or (Get-Item essai\rapport.pdf).Length -lt 10000) { throw "rapport.pdf invalide" }
+          Get-Content essai\rapport.txt -TotalCount 40
+      - name: Version terminal
         shell: pwsh
         run: |
           # Exécutable console : sa sortie arrive directement dans le journal, sur un vrai inventaire.
           # Console executable: its output goes straight into the log, on a real inventory.
-          $cli = "dist\AtlasPCMonitor-CLI.exe"
-          & $cli --no-color
-          if ($LASTEXITCODE -ne 0) { throw "résumé : code $LASTEXITCODE" }
-          & $cli --no-color constats
-          if ($LASTEXITCODE -ne 0) { throw "constats : code $LASTEXITCODE" }
-          & $cli --no-color --lang en show all | Out-Null
-          if ($LASTEXITCODE -ne 0) { throw "pages : code $LASTEXITCODE" }
-          & $cli export cli.json
-          if ($LASTEXITCODE -ne 0) { throw "export JSON : code $LASTEXITCODE" }
-          python tools/check_scan.py cli.json
-          & $cli -r cli.json export cli.html
-          if ($LASTEXITCODE -ne 0 -or (Get-Item cli.html).Length -lt 2000) { throw "export HTML : code $LASTEXITCODE" }
-          # Sans Qt, le PDF est refusé proprement (code 2), pas par un plantage.
-          # Without Qt, the PDF is refused cleanly (exit code 2), not by a crash.
-          & $cli -r cli.json export cli.pdf
-          if ($LASTEXITCODE -ne 2) { throw "export PDF sans Qt : code $LASTEXITCODE au lieu de 2" }
-          $global:LASTEXITCODE = 0
-          $version = python -c "import atlas; print(atlas.__version__)"
-          $info = (Get-Item $cli).VersionInfo
-          if ($info.ProductVersion -ne $version -or $info.FileDescription -ne "Atlas PC Monitor (terminal)") { throw "Propriétés : $($info.FileDescription) $($info.ProductVersion)" }
-          Get-Item dist\AtlasPCMonitor.exe, $cli, AtlasPCMonitor-windows.zip | Format-Table Name, @{n="Mo"; e={[math]::Round($_.Length / 1MB, 1)}}
+          function Cli {
+            & dist\AtlasPCMonitor-CLI.exe @args
+            if ($LASTEXITCODE -ne 0) { throw "AtlasPCMonitor-CLI.exe $args : code $LASTEXITCODE" }
+          }
+          Cli --no-color
+          Cli --no-color constats
+          Cli --no-color --lang en show all | Out-Null
+          Cli export essai\cli.json
+          Cli -r essai\cli.json export essai\cli.html
+          Cli -r essai\cli.json export essai\cli.pdf
+          cargo run -q --locked --release -p atlas-core --example check_scan -- essai\cli.json | Select-Object -Last 3
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Ouvrir l'interface
+        shell: pwsh
+        run: |
+          # Elle doit s'ouvrir, analyser le poste et rester ouverte ; la capture est jointe aux résultats.
+          # It must open, scan the computer and stay open; the screenshot is attached to the results.
+          $p = Start-Process -FilePath dist\AtlasPCMonitor.exe -PassThru -RedirectStandardError essai\interface.log
+          Start-Sleep -Seconds 40
+          Add-Type -AssemblyName System.Windows.Forms, System.Drawing
+          $screen = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds
+          $image = New-Object System.Drawing.Bitmap $screen.Width, $screen.Height
+          [System.Drawing.Graphics]::FromImage($image).CopyFromScreen(0, 0, 0, 0, $image.Size)
+          $image.Save("$pwd\essai\interface.png")
+          Get-Content essai\interface.log
+          $p.Refresh()
+          if ($p.HasExited) { throw "L'interface s'est fermée (code $($p.ExitCode))" }
+          if ($p.MainWindowTitle -notlike "Atlas PC Monitor*") { throw "Aucune fenêtre : « $($p.MainWindowTitle) »" }
+          Stop-Process -Id $p.Id
+      - name: Mise à jour depuis la 1.3.0 (Python)
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Le code de mise à jour de la 1.3.0 installe cette version par-dessus la vraie 1.3.0 publiée.
+          # The 1.3.0 update code installs this version over the real published 1.3.0.
+          git fetch -q --depth 1 origin tag v1.3.0
+          git worktree add -q target\v130 v1.3.0
+          gh release download v1.3.0 --repo Bulls64/atlas-pc-monitor -p AtlasPCMonitor-windows.zip -D target\old
+          Expand-Archive target\old\AtlasPCMonitor-windows.zip target\old
+          @'
+          import pathlib, shutil, subprocess, sys
+          sys.path.insert(0, r"target\v130")
+          from atlas import update
+          new = pathlib.Path("dist").resolve()
+          # dossier — folder
+          app = pathlib.Path(r"target\old\AtlasPCMonitor").resolve()
+          command = update.prepare_folder(new / update.ZIP_NAME, app, 999999, relaunch=False)
+          subprocess.run(command, check=True, timeout=120)
+          assert (app / update.EXE_NAME).read_bytes() == (new / update.EXE_NAME).read_bytes()
+          assert not (app / "_internal" / "PySide6").exists() and not (app / "_internal.old").exists()
+          # fichier unique — single file
+          single = pathlib.Path(r"target\old\AtlasPCMonitor.exe").resolve()
+          single.write_bytes(b"1.3.0")
+          fresh = pathlib.Path(shutil.copy(new / update.EXE_NAME, r"target\old\download"))
+          assert update.replace_exe(fresh, single) == [str(single)]
+          assert single.read_bytes() == (new / update.EXE_NAME).read_bytes()
+          print("Mise à jour depuis la 1.3.0 : OK")
+          '@ | python -X utf8 -
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $p = Start-Process -FilePath target\old\AtlasPCMonitor\AtlasPCMonitor.exe -ArgumentList "essai\scan.json", "--text", "-o", "essai\apres-maj.txt" -Wait -PassThru
+          if ($p.ExitCode -ne 0) { throw "Après mise à jour : code $($p.ExitCode)" }
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: essai-windows
+          path: essai
       - uses: actions/upload-artifact@v7
         with:
           name: AtlasPCMonitor-windows
-          path: |
-            AtlasPCMonitor-windows.zip
-            dist/AtlasPCMonitor.exe
-            dist/AtlasPCMonitor-CLI.exe
+          path: dist
 
-  linux-appimage:
+  linux-packages:
     name: Paquets Linux (AppImage, .deb, .rpm)
-    # Ubuntu 22.04 (glibc 2.35) : l'AppImage tourne sur toutes les distributions au moins aussi récentes.
-    # Ubuntu 22.04 (glibc 2.35): the AppImage runs on every distribution at least as recent.
+    # Compilés pour glibc 2.35, quelle que soit la machine (voir tools/build_appimage.sh).
+    # Built for glibc 2.35, whatever the machine (see tools/build_appimage.sh).
     runs-on: ubuntu-22.04
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
-        with:
-          python-version: "3.12"
-      - name: Bibliothèques X11 de Qt (embarquées) et outils
+      - name: Outils
         run: |
           sudo apt-get update -q
-          sudo apt-get install -y -q squashfs-tools rpm xvfb libxcb-cursor0 libxkbcommon-x11-0 libxcb-icccm4 \
-            libxcb-image0 libxcb-keysyms1 libxcb-randr0 libxcb-render-util0 libxcb-shape0 libxcb-xinerama0 libxcb-xkb1 libegl1
-      - run: python -m pip install pyinstaller pytest -r requirements.txt
+          sudo apt-get install -y -q squashfs-tools patchelf gawk rpm xvfb libxkbcommon-x11-0 libegl1 libgl1-mesa-dri
+          python3 -m pip install -q $(sed -n 's/^#   pip install //p' tools/build_appimage.sh)
       - run: tools/build_appimage.sh
       - run: tools/build_linux_packages.sh
       - name: Essayer l'AppImage
         env:
           APPIMAGE_EXTRACT_AND_RUN: "1"  # les machines de la CI n'ont pas FUSE — the CI machines have no FUSE
         run: |
-          python - <<'PY'
-          import json, sys
-          sys.path.insert(0, "tests")
-          from conftest import PAYLOAD
-          from atlas import collect, export
-          collect.is_windows = lambda: True
-          data = collect.scan(runner=lambda: (0, json.dumps(PAYLOAD), ""))
-          open("exemple.json", "w", encoding="utf-8").write(export.to_json(data))
-          PY
           app=$(ls dist/AtlasPCMonitor-*-x86_64.AppImage)
           "$app" --version
-          "$app" --text exemple.json | grep -q "CONSTATS"
-          "$app" --fiche exemple.json -o fiche.html && grep -q "Fiche d'intervention" fiche.html
-          # PDF sans serveur graphique : Qt passe seul en mode « offscreen ».
-          # PDF without a display server: Qt switches to "offscreen" on its own.
-          env -u DISPLAY -u WAYLAND_DISPLAY "$app" exemple.json --pdf -o rapport.pdf && head -c 4 rapport.pdf | grep -q "%PDF"
+          "$app" --lang fr --text tests/exemple.json | grep -q "CONSTATS"
+          "$app" --lang fr --fiche tests/exemple.json -o fiche.html && grep -q "Fiche d'intervention" fiche.html
+          "$app" --cli --no-color -r tests/exemple.json
+          env -u DISPLAY -u WAYLAND_DISPLAY "$app" tests/exemple.json --pdf -o rapport.pdf && head -c 4 rapport.pdf | grep -q "%PDF"
           # Interface sur un vrai serveur X : elle doit s'ouvrir et rester ouverte.
           # Interface on a real X server: it must open and stay open.
-          xvfb-run -a sh -c "\"$app\" exemple.json & pid=\$!; sleep 10; kill -0 \$pid && kill \$pid"
-          ls -la "$app"
+          xvfb-run -a sh -c "\"$app\" tests/exemple.json & pid=\$!; sleep 10; kill -0 \$pid && kill \$pid"
       - name: Installer le paquet .deb sur Ubuntu 22.04
         run: |
           sudo apt-get install -y -q ./dist/atlas-pc-monitor_*_amd64.deb
-          sh tests/check_linux_package.sh exemple.json
+          sh tests/check_linux_package.sh tests/exemple.json
           sudo apt-get remove -y -q atlas-pc-monitor
           test ! -e /opt/atlas-pc-monitor
-          ls -la dist/*.deb dist/*.rpm
+          ls -la dist
       - uses: actions/upload-artifact@v7
         with:
           name: AtlasPCMonitor-linux
-          path: |
-            dist/AtlasPCMonitor-*-x86_64.AppImage
-            dist/atlas-pc-monitor_*_amd64.deb
-            dist/atlas-pc-monitor-*.x86_64.rpm
+          path: dist
       - uses: actions/upload-artifact@v7
         with:
           name: essai-paquets
           path: |
-            exemple.json
+            tests/exemple.json
             tests/check_linux_package.sh
 
   linux-install:
@@ -238,7 +212,7 @@ jobs:
     # déclarées doivent se résoudre, l'interface s'ouvrir et le PDF s'écrire sans écran.
     # Real installation with each distribution's package manager: the declared dependencies must
     # resolve, the interface must open and the PDF must be written without a display.
-    needs: linux-appimage
+    needs: linux-packages
     runs-on: ubuntu-latest
     container: ${{ matrix.image }}
     strategy:
@@ -249,10 +223,10 @@ jobs:
             install: apt-get update -q && apt-get install -y -q ./atlas-pc-monitor_*_amd64.deb xvfb xauth
             remove: apt-get remove -y -q atlas-pc-monitor
           - image: fedora:latest
-            install: dnf install -y -q ./atlas-pc-monitor-*.x86_64.rpm xorg-x11-server-Xvfb xorg-x11-xauth
+            install: dnf install -y -q ./atlas-pc-monitor-*.x86_64.rpm xorg-x11-server-Xvfb xorg-x11-xauth mesa-dri-drivers
             remove: dnf remove -y -q atlas-pc-monitor
           - image: opensuse/leap:15.6
-            install: zypper --non-interactive install --allow-unsigned-rpm ./atlas-pc-monitor-*.x86_64.rpm xvfb-run
+            install: zypper --non-interactive install --allow-unsigned-rpm ./atlas-pc-monitor-*.x86_64.rpm xvfb-run Mesa-dri
             remove: zypper --non-interactive remove atlas-pc-monitor
     steps:
       # Sans checkout : les images minimales n'ont pas toujours git ni tar.
@@ -268,17 +242,16 @@ jobs:
       - name: Installer
         run: cp artefacts/*.deb artefacts/*.rpm . && sh -c "${{ matrix.install }}"
       - name: Essayer
-        run: sh essai/tests/check_linux_package.sh essai/exemple.json
+        run: sh essai/check_linux_package.sh essai/exemple.json
       - name: Désinstaller
         run: sh -c "${{ matrix.remove }}" && test ! -e /opt/atlas-pc-monitor && test ! -e /usr/bin/atlas-pc-monitor
-
 
   release:
     name: Publication (tag v*)
     # Un tag « v1.0.0 » poussé publie une release GitHub avec les exécutables vérifiés plus haut.
     # Pushing a "v1.0.0" tag publishes a GitHub release with the executables checked above.
     if: startsWith(github.ref, 'refs/tags/v')
-    needs: [linux, windows-tests, windows-scan, windows-build, linux-appimage, linux-install]
+    needs: [linux, windows, linux-packages, linux-install]
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -287,6 +260,7 @@ jobs:
       - uses: actions/download-artifact@v8
         with:
           path: artefacts
+          pattern: AtlasPCMonitor-*
           merge-multiple: true
       - name: Créer la release
         env:
@@ -295,7 +269,7 @@ jobs:
           version="${GITHUB_REF_NAME#v}"
           # Le tag doit correspondre à la version du code.
           # The tag must match the version in the code.
-          code=$(python3 -c "import atlas; print(atlas.__version__)")
+          code=$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -1)
           [ "$code" = "$version" ] || { echo "Tag $GITHUB_REF_NAME, mais le code est en version $code" >&2; exit 1; }
           # Notes de la release : la section de cette version dans CHANGELOG.md, puis les fichiers.
           # Release notes: this version's section in CHANGELOG.md, then the files.
@@ -306,7 +280,7 @@ jobs:
           ### Downloads · Téléchargements
 
           - `AtlasPCMonitor.exe`: single file for Windows 10/11, run it directly · fichier unique pour Windows 10/11, à lancer directement.
-          - `AtlasPCMonitor-windows.zip`: the same application as a folder, faster start and fewer antivirus warnings · la même application en dossier, démarrage plus rapide et moins d'alertes antivirus.
+          - `AtlasPCMonitor-windows.zip`: the application, the terminal version and the licenses in one folder · l'application, la version terminal et les licences dans un dossier.
           - `AtlasPCMonitor-CLI.exe`: terminal version for PowerShell or the Command Prompt, no graphical interface · version terminal pour PowerShell ou l'Invite de commandes, sans interface graphique.
           - `AtlasPCMonitor-*-x86_64.AppImage`: report viewer for Linux (glibc 2.35 or later) · visionneuse de rapports pour Linux (glibc 2.35 ou plus).
           - `atlas-pc-monitor_*_amd64.deb`: the same viewer as a package for Debian, Ubuntu, Linux Mint · la même visionneuse en paquet pour Debian, Ubuntu, Linux Mint.
@@ -315,8 +289,7 @@ jobs:
 
           The executables are not code-signed: SmartScreen may ask for confirmation (More info → Run anyway). · Les exécutables ne sont pas signés : SmartScreen peut demander une confirmation (Informations complémentaires → Exécuter quand même).
           NOTES
-          cp artefacts/dist/AtlasPCMonitor.exe artefacts/dist/AtlasPCMonitor-CLI.exe artefacts/AtlasPCMonitor-windows.zip artefacts/AtlasPCMonitor-*-x86_64.AppImage .
-          cp artefacts/atlas-pc-monitor_*_amd64.deb artefacts/atlas-pc-monitor-*.x86_64.rpm .
+          cp artefacts/* .
           files="AtlasPCMonitor.exe AtlasPCMonitor-CLI.exe AtlasPCMonitor-windows.zip $(ls AtlasPCMonitor-*-x86_64.AppImage atlas-pc-monitor_*_amd64.deb atlas-pc-monitor-*.x86_64.rpm)"
           sha256sum $files > SHA256SUMS.txt
           cat SHA256SUMS.txt

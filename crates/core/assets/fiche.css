@@ -1,0 +1,38 @@
+
+@page { size: A4; margin: 14mm 14mm 16mm; }
+* { box-sizing: border-box; }
+body { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 10pt; color: #172333; margin: 0; background: #e9eef4; }
+.sheet { background: #fff; max-width: 210mm; margin: 12px auto; padding: 12mm 14mm; box-shadow: 0 2px 10px rgba(0,0,0,.12); }
+header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid #13865f; padding-bottom: 6px; }
+h1 { font-size: 17pt; margin: 0; }
+.meta { text-align: right; color: #637386; font-size: 9pt; line-height: 1.5; }
+.meta strong { color: #172333; }
+h2 { font-size: 9.5pt; text-transform: uppercase; letter-spacing: .04em; color: #13865f; margin: 10px 0 4px; }
+.parties { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 8px; }
+.box { border: 1px solid #d5dee8; border-radius: 4px; padding: 5px 9px; min-height: 40px; }
+.parties .box { min-height: 13mm; }
+.box .label { font-size: 8pt; text-transform: uppercase; color: #637386; display: block; margin-bottom: 2px; }
+table { width: 100%; border-collapse: collapse; }
+td { padding: 1.5px 6px; border-bottom: 1px solid #e5ebf2; vertical-align: top; font-size: 9pt; }
+td:first-child { width: 26%; color: #637386; }
+.finding { border-left: 4px solid #13865f; padding: 2px 0 2px 8px; margin: 3px 0; break-inside: avoid; }
+.finding .chip { font-size: 7.5pt; font-weight: 700; text-transform: uppercase; margin-right: 6px; }
+.finding .detail, .finding .advice { color: #4a5a6c; font-size: 9pt; }
+.finding.fix { border-color: #c0392b; } .finding.fix .chip { color: #c0392b; }
+.finding.watch { border-color: #b87410; } .finding.watch .chip { color: #98620a; }
+.finding.info { border-color: #2766b2; } .finding.info .chip { color: #2766b2; }
+.ok-line { color: #13865f; font-size: 9pt; margin: 4px 0 0; }
+.notes { color: #2766b2; font-size: 9pt; margin: 4px 0 0; }
+.free { border: 1px solid #d5dee8; border-radius: 4px; padding: 5px 9px; white-space: pre-wrap; min-height: 10mm; }
+.free.blank { background: repeating-linear-gradient(#fff 0 6.5mm, #dfe5ec 6.5mm calc(6.5mm + 1px)); min-height: 19.5mm; }
+.signatures { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; break-inside: avoid; }
+.signatures .box { min-height: 22mm; }
+footer { margin-top: 8px; color: #8c9bad; font-size: 7.5pt; text-align: center; }
+.toolbar { max-width: 210mm; margin: 12px auto 0; text-align: right; }
+.toolbar button { font: inherit; font-weight: 600; padding: 7px 14px; border: 0; border-radius: 4px;
+  background: #13865f; color: #fff; cursor: pointer; }
+@media print {
+  body { background: #fff; }
+  .sheet { box-shadow: none; margin: 0; padding: 0; max-width: none; }
+  .toolbar { display: none; }
+}

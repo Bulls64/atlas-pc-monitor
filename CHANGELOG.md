@@ -8,29 +8,33 @@ Toutes les évolutions notables d'Atlas PC Monitor sont décrites ici. Le format
 [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et les numéros de version suivent
 [le versionnage sémantique](https://semver.org/lang/fr/).
 
-## [1.4.0] - 2026-12-19
+## [1.4.0] - 2026-12-23
 
 ### English
 
+#### Changed
+
+- The application is rewritten in Rust, with a GPUI interface: same screens, same texts, same reports. Python and Qt are no longer needed or embedded; the Windows executable goes from 39 MB to about 23 MB and the AppImage from 63 MB to about 17 MB.
+- `AtlasPCMonitor-windows.zip` now holds the application, the terminal version and the licenses. The executable starts directly, without unpacking itself to the temporary folder.
+- Updating from 1.1.0 to 1.3.0 works as usual, from the settings. Preferences are kept.
+
 #### Added
 
-- Terminal version, `AtlasPCMonitor-CLI.exe` (or `python atlas_cli.py`): summary, findings with their advice, every detail page, search, comparison, exports and intervention sheet, in color in PowerShell or the Command Prompt. A console program without Qt, about three times lighter than the application; commands and pages in English or in French.
+- Terminal version, `AtlasPCMonitor-CLI.exe`: summary, findings with their advice, every detail page, search, comparison, exports and intervention sheet, in color in PowerShell or the Command Prompt; commands and pages in English or in French. On Linux: `--cli` as the first argument.
 - Website: https://bulls64.github.io/atlas-pc-monitor/ (published from the `site/` folder by GitHub Pages), with download links to the latest release.
-
-#### Fixed
-
-- Tests: the sample inventory of the window tests is dated, so time-dependent findings (restart, drivers) no longer change with the day the tests run.
 
 ### Français
 
+#### Changements
+
+- L'application est réécrite en Rust, avec une interface GPUI : mêmes écrans, mêmes textes, mêmes rapports. Python et Qt ne sont plus ni nécessaires ni embarqués ; l'exécutable Windows passe de 39 Mo à environ 23 Mo et l'AppImage de 63 Mo à environ 17 Mo.
+- `AtlasPCMonitor-windows.zip` contient maintenant l'application, la version terminal et les licences. L'exécutable démarre directement, sans se décompresser dans le dossier temporaire.
+- La mise à jour depuis les versions 1.1.0 à 1.3.0 se fait comme d'habitude, depuis les paramètres. Les préférences sont conservées.
+
 #### Ajouts
 
-- Version terminal, `AtlasPCMonitor-CLI.exe` (ou `python atlas_cli.py`) : résumé, constats avec leurs conseils, toutes les pages de détail, recherche, comparaison, exports et fiche d'intervention, en couleur dans PowerShell ou l'Invite de commandes. Programme console sans Qt, environ trois fois plus léger que l'application ; commandes et pages en français ou en anglais.
+- Version terminal, `AtlasPCMonitor-CLI.exe` : résumé, constats avec leurs conseils, toutes les pages de détail, recherche, comparaison, exports et fiche d'intervention, en couleur dans PowerShell ou l'Invite de commandes ; commandes et pages en français ou en anglais. Sous Linux : `--cli` en premier argument.
 - Site web : https://bulls64.github.io/atlas-pc-monitor/ (publié depuis le dossier `site/` par GitHub Pages), avec les liens de téléchargement de la dernière version.
-
-#### Corrections
-
-- Tests : l'inventaire d'exemple des tests de la fenêtre est daté, pour que les constats qui dépendent du temps (redémarrage, pilotes) ne changent plus selon le jour où les tests tournent.
 
 ## [1.3.0] - 2026-11-16
 

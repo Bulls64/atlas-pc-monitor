@@ -12,4 +12,4 @@ Categories=Utility;System;
 MimeType=application/json;
 Keywords=inventory;hardware;diagnostics;sheet;report;
 Keywords[fr]=inventaire;matériel;diagnostic;fiche;rapport;
-StartupWMClass=AtlasPCMonitor
+StartupWMClass=Bulls64.AtlasPCMonitor

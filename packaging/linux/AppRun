@@ -1,13 +1,15 @@
 #!/bin/sh
-# Lanceur de l'AppImage : démarre l'exécutable PyInstaller embarqué.
-# AppImage launcher: starts the embedded PyInstaller executable.
+# Lanceur de l'AppImage ; « --cli » en premier argument démarre la version terminal.
+# AppImage launcher; "--cli" as the first argument starts the terminal version.
 HERE="$(dirname "$(readlink -f "$0")")"
+if [ "${1:-}" = "--cli" ]; then
+    shift
+    exec "$HERE/usr/bin/AtlasPCMonitor-CLI" "$@"
+fi
 
-# Seul le greffon X11 (xcb) est embarqué : sous Wayland, Qt passe par XWayland.
-# Only the X11 (xcb) plugin is embedded: under Wayland, Qt goes through XWayland.
-case "${QT_QPA_PLATFORM:-}" in
-    xcb | offscreen | minimal | vnc*) ;;
-    *) export QT_QPA_PLATFORM=xcb ;;
-esac
-
-exec "$HERE/usr/lib/atlas-pc-monitor/AtlasPCMonitor" "$@"
+# Sous Wayland, GPUI ne dessine pas de barre de titre (GNOME n'en fournit pas) : on passe par XWayland quand il est là.
+# Under Wayland, GPUI draws no title bar (GNOME provides none): go through XWayland when it is available.
+if [ -n "${DISPLAY:-}" ] && [ -z "${ATLAS_WAYLAND:-}" ]; then
+    unset WAYLAND_DISPLAY
+fi
+exec "$HERE/usr/bin/AtlasPCMonitor" "$@"
