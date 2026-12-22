@@ -63,6 +63,9 @@ jobs:
       - name: Inventaire réel par l'application
         shell: pwsh
         run: |
+          # Premier appel à PowerShell et CIM : très lent sur une machine neuve, hors du délai de l'application (60 s).
+          # First call to PowerShell and CIM: very slow on a fresh machine, kept out of the application's time limit (60 s).
+          powershell -NoProfile -Command "Get-CimInstance Win32_OperatingSystem | Out-Null; try { Confirm-SecureBootUEFI | Out-Null } catch { }; Get-NetAdapter | Out-Null; Get-PhysicalDisk | Out-Null"
           New-Item -ItemType Directory -Force essai | Out-Null
           # Exécutable fenêtré : on attend explicitement la fin du processus.
           # Windowed executable: the end of the process is awaited explicitly.
@@ -89,16 +92,16 @@ jobs:
         run: |
           # Exécutable console : sa sortie arrive directement dans le journal, sur un vrai inventaire.
           # Console executable: its output goes straight into the log, on a real inventory.
-          function Cli {
+          function Invoke-Terminal {
             & dist\AtlasPCMonitor-CLI.exe @args
             if ($LASTEXITCODE -ne 0) { throw "AtlasPCMonitor-CLI.exe $args : code $LASTEXITCODE" }
           }
-          Cli --no-color
-          Cli --no-color constats
-          Cli --no-color --lang en show all | Out-Null
-          Cli export essai\cli.json
-          Cli -r essai\cli.json export essai\cli.html
-          Cli -r essai\cli.json export essai\cli.pdf
+          Invoke-Terminal --no-color
+          Invoke-Terminal --no-color constats
+          Invoke-Terminal --no-color --lang en show all | Out-Null
+          Invoke-Terminal export essai\cli.json
+          Invoke-Terminal -r essai\cli.json export essai\cli.html
+          Invoke-Terminal -r essai\cli.json export essai\cli.pdf
           cargo run -q --locked --release -p atlas-core --example check_scan -- essai\cli.json | Select-Object -Last 3
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
       - name: Ouvrir l'interface
