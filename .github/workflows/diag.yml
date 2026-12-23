@@ -1,0 +1,25 @@
+name: Diagnostic openSUSE
+on: push
+permissions: {contents: read, actions: read}
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    container: opensuse/leap:15.6
+    steps:
+      - uses: actions/download-artifact@v8
+        with: {name: AtlasPCMonitor-linux, path: a, run-id: "51207871177", github-token: "${{ github.token }}"}
+      - uses: actions/download-artifact@v8
+        with: {name: essai-paquets, path: e, run-id: "51207871177", github-token: "${{ github.token }}"}
+      - run: zypper --non-interactive install --allow-unsigned-rpm ./a/atlas-pc-monitor-*.x86_64.rpm xvfb-run libvulkan_lvp vulkan-tools xdpyinfo Mesa-dri Mesa-demo-x >/dev/null 2>&1; rpm -qa | grep -i "mesa\|vulkan\|xvfb"; ls /usr/share/vulkan/icd.d
+      - run: cat $(command -v xvfb-run) | head -200
+      - run: |
+          cat > t.sh <<'X'
+          xdpyinfo | grep -i "depth of root\|DRI3\|SHM\|GLX\|dimensions"
+          vulkaninfo --summary 2>&1 | tail -30
+          vulkaninfo 2>&1 | grep -A25 "Presentable Surfaces" | head -50
+          for v in "A=1" "LIBGL_ALWAYS_SOFTWARE=1" "GALLIUM_DRIVER=llvmpipe" "XDG_RUNTIME_DIR=/tmp"; do
+            echo "== $v"; env $v atlas-pc-monitor e/exemple.json & p=$!; sleep 8; pgrep AtlasPC && echo OUVERTE; pkill AtlasPC; done
+          X
+          xvfb-run -a -s "-screen 0 1280x1024x24" sh t.sh
+          echo "==== Xvfb direct"
+          Xvfb :55 -screen 0 1280x1024x24 & sleep 3; DISPLAY=:55 sh t.sh
