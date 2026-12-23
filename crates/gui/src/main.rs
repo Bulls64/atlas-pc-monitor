@@ -30,9 +30,10 @@ fn main() {
 fn run(report: Option<PathBuf>) {
     update::cleanup();
     gpui_platform::application().with_assets(widgets::Assets).run(move |cx| {
+        // Avant tout le reste : un Linux minimal peut n'avoir aucune police. — First of all: a minimal Linux may have no font.
+        theme::load_fonts(cx);
         gpui_component::init(cx);
         gpui_component::set_locale(i18n::language());
-        theme::load_fonts(cx);
         theme::set(settings::load_config()["theme"].as_str().unwrap_or("dark"), cx);
         window::open_main(report, cx);
         cx.activate(true);
