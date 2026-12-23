@@ -14,7 +14,7 @@ Toutes les évolutions notables d'Atlas PC Monitor sont décrites ici. Le format
 
 #### Changed
 
-- The application is rewritten in Rust, with a GPUI interface: same screens, same texts, same reports. Python and Qt are no longer needed or embedded; the Windows executable goes from 39 MB to about 23 MB and the AppImage from 63 MB to about 17 MB.
+- The application is rewritten in Rust, with a GPUI interface: same screens, same texts, same reports. Python and Qt are no longer needed or embedded; the Windows executable goes from 39 MB to about 25 MB and the AppImage from 63 MB to about 17 MB.
 - `AtlasPCMonitor-windows.zip` now holds the application, the terminal version and the licenses. The executable starts directly, without unpacking itself to the temporary folder.
 - Updating from 1.1.0 to 1.3.0 works as usual, from the settings. Preferences are kept.
 
@@ -27,7 +27,7 @@ Toutes les évolutions notables d'Atlas PC Monitor sont décrites ici. Le format
 
 #### Changements
 
-- L'application est réécrite en Rust, avec une interface GPUI : mêmes écrans, mêmes textes, mêmes rapports. Python et Qt ne sont plus ni nécessaires ni embarqués ; l'exécutable Windows passe de 39 Mo à environ 23 Mo et l'AppImage de 63 Mo à environ 17 Mo.
+- L'application est réécrite en Rust, avec une interface GPUI : mêmes écrans, mêmes textes, mêmes rapports. Python et Qt ne sont plus ni nécessaires ni embarqués ; l'exécutable Windows passe de 39 Mo à environ 25 Mo et l'AppImage de 63 Mo à environ 17 Mo.
 - `AtlasPCMonitor-windows.zip` contient maintenant l'application, la version terminal et les licences. L'exécutable démarre directement, sans se décompresser dans le dossier temporaire.
 - La mise à jour depuis les versions 1.1.0 à 1.3.0 se fait comme d'habitude, depuis les paramètres. Les préférences sont conservées.
 
