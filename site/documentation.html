@@ -435,6 +435,8 @@ atlas-pc-monitor rapport.json</pre>
 <dd>Utilisez Windows Terminal ou PowerShell récent. <code>--sans-couleur</code> retire les couleurs.</dd>
 <dt>L'AppImage ne démarre pas</dt>
 <dd>Installez <code>libfuse2</code>, ou lancez-la avec <code>--appimage-extract-and-run</code>. Elle demande une glibc 2.35 ou plus.</dd>
+<dt>Sous Linux, l'interface ne s'ouvre pas (« Failed to create surface »)</dt>
+<dd>Aucun pilote graphique n'est utilisable, ce qui arrive surtout dans une machine virtuelle. Installez le rendu logiciel de Mesa : <code>mesa-vulkan-drivers</code> (Debian, Ubuntu, Fedora) ou <code>libvulkan_lvp</code> (openSUSE).</dd>
 <dt>Sous Linux, « Ouvrir » ou « Exporter » n'affiche rien</dt>
 <dd>Ces fenêtres passent par le portail du bureau (<code>xdg-desktop-portal</code>). Installez-le, ou installez <code>zenity</code>.</dd>
 <dt>Signaler un problème</dt>

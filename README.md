@@ -231,7 +231,7 @@ The packages are not signed. Installed this way, the application does not update
 point to the new package, to install the same way.
 
 The AppImage and the packages run on distributions with glibc 2.35 or later (Ubuntu 22.04, Debian 12, Fedora 36…)
-and need an OpenGL or Vulkan driver. The “Open” and “Save” windows use the desktop portal, or `zenity` as a
+and need an OpenGL or Vulkan driver (in a virtual machine: `mesa-vulkan-drivers`, or `libvulkan_lvp` on openSUSE). The “Open” and “Save” windows use the desktop portal, or `zenity` as a
 fallback. Under Wayland, the window goes through XWayland to keep its title bar (`ATLAS_WAYLAND=1` avoids it).
 To build them yourself, on any distribution (required tools are listed at the top of each script):
 
@@ -520,7 +520,8 @@ Les paquets ne sont pas signés. Installée ainsi, l'application ne se met pas �
 paramètres renvoient vers le nouveau paquet, à installer de la même façon.
 
 L'AppImage et les paquets tournent sur les distributions dont la glibc vaut 2.35 ou plus (Ubuntu 22.04, Debian 12,
-Fedora 36…) et demandent un pilote OpenGL ou Vulkan. Les fenêtres « Ouvrir » et « Enregistrer » passent par le
+Fedora 36…) et demandent un pilote OpenGL ou Vulkan (dans une machine virtuelle :
+`mesa-vulkan-drivers`, ou `libvulkan_lvp` sur openSUSE). Les fenêtres « Ouvrir » et « Enregistrer » passent par le
 portail du bureau, ou par `zenity` à défaut. Sous Wayland, la fenêtre passe par XWayland pour garder sa barre de
 titre (`ATLAS_WAYLAND=1` pour l'éviter). Pour les construire soi-même, sur n'importe quelle distribution (outils
 nécessaires en tête de chaque script) :

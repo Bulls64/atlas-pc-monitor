@@ -90,7 +90,8 @@ BuildArch:      x86_64
 # Dépendances déclarées à la main, les mêmes que pour le .deb. — Dependencies declared by hand, the same as for the .deb.
 AutoReqProv:    no
 Requires:       $rpmreqs
-Recommends:     mesa-dri-drivers
+# Rendu logiciel si le poste n'a pas de pilote graphique (Fedora, openSUSE). — Software rendering without a graphics driver.
+Recommends:     (mesa-vulkan-drivers or libvulkan_lvp)
 %global debug_package %{nil}
 %global __os_install_post %{nil}
 %global _build_id_links none

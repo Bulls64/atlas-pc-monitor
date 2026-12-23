@@ -229,7 +229,7 @@ jobs:
             install: dnf install -y -q ./atlas-pc-monitor-*.x86_64.rpm xorg-x11-server-Xvfb xorg-x11-xauth mesa-dri-drivers
             remove: dnf remove -y -q atlas-pc-monitor
           - image: opensuse/leap:15.6
-            install: zypper --non-interactive install --allow-unsigned-rpm ./atlas-pc-monitor-*.x86_64.rpm xvfb-run Mesa-dri
+            install: zypper --non-interactive install --allow-unsigned-rpm ./atlas-pc-monitor-*.x86_64.rpm xvfb-run libvulkan_lvp
             remove: zypper --non-interactive remove atlas-pc-monitor
     steps:
       # Sans checkout : les images minimales n'ont pas toujours git ni tar.
