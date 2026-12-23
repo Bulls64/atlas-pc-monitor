@@ -19,7 +19,7 @@ gpui = "=0.3.0"
 gpui_platform = { version = "=0.3.0", features = ["font-kit", "x11", "wayland"] }
 gpui-component = "=1.1.0"
 gpui-base = "=1.1.0"
-rfd = "0.17"
+rfd = "0.18"
 open = "5"
 
 [build-dependencies]
