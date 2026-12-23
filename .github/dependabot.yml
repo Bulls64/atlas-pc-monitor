@@ -1,15 +1,19 @@
-# Mises à jour proposées chaque mois : actions de la CI et dépendances Python.
-# Monthly update proposals: CI actions and Python dependencies.
+# Mises à jour proposées chaque mois : actions de la CI et bibliothèques Rust.
+# Monthly update proposals: CI actions and Rust libraries.
 version: 2
 updates:
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: monthly
-  - package-ecosystem: pip
+  - package-ecosystem: cargo
     directory: /
-    # Ne relève pas les minimums (PySide6>=6.5) : Python 3.9 doit rester pris en charge.
-    # Does not raise the minimums (PySide6>=6.5): Python 3.9 must stay supported.
-    versioning-strategy: increase-if-necessary
+    # GPUI se met à jour à la main : ses quatre composants copiés dans vendor/ doivent suivre la même version.
+    # GPUI is updated by hand: its four components copied into vendor/ must follow the same version.
+    ignore:
+      - dependency-name: "gpui*"
+    groups:
+      rust:
+        update-types: [minor, patch]
     schedule:
       interval: monthly

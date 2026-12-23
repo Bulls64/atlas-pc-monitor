@@ -1,0 +1,23 @@
+[package]
+name = "atlas-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+[[bin]]
+name = "AtlasPCMonitor-CLI"
+path = "src/main.rs"
+
+[dependencies]
+atlas-core = { path = "../core" }
+serde_json = { version = "1", features = ["preserve_order"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_System_Console"] }
+
+[build-dependencies]
+winresource = "0.1"

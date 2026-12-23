@@ -1,14 +1,6 @@
-__pycache__/
-*.py[cod]
-.pytest_cache/
-.ruff_cache/
-build/
-dist/
+/target
+/dist
 *.log
 atlas-pc-monitor-*.json
 atlas-pc-monitor-*.txt
 atlas-pc-monitor-*.html
-atlas-pc-*.json
-atlas-pc-*.txt
-atlas-pc-*.html
-.coverage

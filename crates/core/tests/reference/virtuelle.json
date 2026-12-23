@@ -1,0 +1,2712 @@
+{
+  "payload": {
+    "admin": false,
+    "machine": {
+      "Manufacturer": "Microsoft Corporation",
+      "Model": "Virtual Machine",
+      "SystemFamily": "Legion 5 15ACH6H",
+      "SystemType": "x64-based PC",
+      "TotalPhysicalMemory": 17089869184,
+      "HypervisorPresent": true,
+      "PartOfDomain": false,
+      "Domain": "WORKGROUP"
+    },
+    "bios": {
+      "Manufacturer": "LENOVO",
+      "Version": "GKCN59WW",
+      "ReleaseDate": "2023-08-14",
+      "SerialNumber": "PF3ABCDE"
+    },
+    "secureboot": [],
+    "os": {
+      "Caption": "Microsoft Windows 11 Famille",
+      "Version": "10.0.26100",
+      "BuildNumber": "26100",
+      "DisplayVersion": "24H2",
+      "OSArchitecture": "64 bits",
+      "TotalVisibleMemorySize": 16689325,
+      "FreePhysicalMemory": 6291456,
+      "InstallDate": "2025-01-12T09:30:00",
+      "LastBootUpTime": "2026-11-09T08:00:00",
+      "FirmwareType": "UEFI"
+    },
+    "cpu": {
+      "Name": "AMD Ryzen 7 5800H with Radeon Graphics",
+      "Manufacturer": "AuthenticAMD",
+      "NumberOfCores": 8,
+      "NumberOfLogicalProcessors": 16,
+      "MaxClockSpeed": 3201,
+      "CurrentClockSpeed": 3201,
+      "SocketDesignation": "FP6",
+      "L2CacheSize": 4096,
+      "L3CacheSize": 16384,
+      "VirtualizationFirmwareEnabled": true,
+      "LoadPercentage": 7
+    },
+    "board": {
+      "Manufacturer": "LENOVO",
+      "Product": "LNVNB161216",
+      "Version": "SDK0T76463 WIN",
+      "SerialNumber": "PF3ABCDE"
+    },
+    "ram": [
+      {
+        "Capacity": 4294967296,
+        "SMBIOSMemoryType": 0,
+        "FormFactor": 0,
+        "DeviceLocator": "M0001"
+      }
+    ],
+    "memoryarray": {
+      "MemoryDevices": 2,
+      "MaxCapacity": 67108864
+    },
+    "gpu": [
+      {
+        "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "VRAM": 6442450944,
+        "VRAMSource": "registre",
+        "DriverVersion": "32.0.15.6094",
+        "DriverDate": "2026-08-01",
+        "VideoModeDescription": "1920 x 1080 x 4294967296 couleurs",
+        "RefreshRate": 165
+      },
+      {
+        "Name": "Carte capée",
+        "VRAM": 4293918720,
+        "VRAMSource": "AdapterRAM",
+        "DriverVersion": "1.0"
+      }
+    ],
+    "disks": [
+      {
+        "Model": "SAMSUNG MZVLB512HBJQ",
+        "MediaType": "SSD",
+        "BusType": "NVMe",
+        "Size": 512110190592,
+        "Health": "Healthy",
+        "Status": "OK",
+        "SerialNumber": "S4EWNX0R",
+        "Firmware": "EXF7201Q",
+        "Temperature": 41,
+        "PowerOnHours": 5120,
+        "Wear": 3,
+        "ReadErrors": 0
+      },
+      {
+        "Model": "ST1000LM035",
+        "MediaType": "3",
+        "BusType": "11",
+        "Size": 1000204886016,
+        "Health": "Warning",
+        "Status": "OK",
+        "SerialNumber": "WL1ABCDE",
+        "Firmware": "LCM2",
+        "Temperature": null,
+        "PowerOnHours": null,
+        "Wear": null,
+        "ReadErrors": null
+      }
+    ],
+    "volumes": [
+      {
+        "DeviceID": "C:",
+        "VolumeName": "Système",
+        "FileSystem": "NTFS",
+        "Size": 511000000000,
+        "FreeSpace": 120000000000
+      }
+    ],
+    "bitlocker": [],
+    "adapters": [],
+    "network": {
+      "Name": "Wi-Fi",
+      "IPv4": "192.168.1.42",
+      "IPv6": "fe80::1",
+      "Gateway": "192.168.1.1",
+      "DNS": "192.168.1.1, 1.1.1.1"
+    },
+    "temperatures": [],
+    "battery": [],
+    "monitors": [],
+    "audio": [],
+    "tpm": [],
+    "license": {
+      "Name": "Windows(R), Core edition",
+      "Description": "Windows(R) Operating System, OEM_DM channel",
+      "LicenseStatus": 1
+    },
+    "errors": {
+      "temperatures": "Non pris en charge",
+      "audio": "x",
+      "monitors": "Non pris en charge"
+    },
+    "timings": {
+      "machine": 120,
+      "os": 210,
+      "disks": 900,
+      "license": 2300,
+      "cpu": 80
+    },
+    "total_ms": 4100
+  },
+  "data": {
+    "atlas_version": "1.4.0",
+    "captured_at": "2026-11-11T10:30:00+01:00",
+    "system": {
+      "computer": "POSTE-01",
+      "platform": "Windows-11",
+      "architecture": "AMD64"
+    },
+    "admin": false,
+    "machine": {
+      "Manufacturer": "Microsoft Corporation",
+      "Model": "Virtual Machine",
+      "SystemFamily": "Legion 5 15ACH6H",
+      "SystemType": "x64-based PC",
+      "TotalPhysicalMemory": 17089869184,
+      "HypervisorPresent": true,
+      "PartOfDomain": false,
+      "Domain": "WORKGROUP"
+    },
+    "bios": {
+      "Manufacturer": "LENOVO",
+      "Version": "GKCN59WW",
+      "ReleaseDate": "2023-08-14",
+      "SerialNumber": "PF3ABCDE"
+    },
+    "secureboot": {},
+    "os": {
+      "Caption": "Microsoft Windows 11 Famille",
+      "Version": "10.0.26100",
+      "BuildNumber": "26100",
+      "DisplayVersion": "24H2",
+      "OSArchitecture": "64 bits",
+      "TotalVisibleMemorySize": 16689325,
+      "FreePhysicalMemory": 6291456,
+      "InstallDate": "2025-01-12T09:30:00",
+      "LastBootUpTime": "2026-11-09T08:00:00",
+      "FirmwareType": "UEFI"
+    },
+    "board": {
+      "Manufacturer": "LENOVO",
+      "Product": "LNVNB161216",
+      "Version": "SDK0T76463 WIN",
+      "SerialNumber": "PF3ABCDE"
+    },
+    "memoryarray": {
+      "MemoryDevices": 2,
+      "MaxCapacity": 67108864
+    },
+    "tpm": {},
+    "cpu": [
+      {
+        "Name": "AMD Ryzen 7 5800H with Radeon Graphics",
+        "Manufacturer": "AuthenticAMD",
+        "NumberOfCores": 8,
+        "NumberOfLogicalProcessors": 16,
+        "MaxClockSpeed": 3201,
+        "CurrentClockSpeed": 3201,
+        "SocketDesignation": "FP6",
+        "L2CacheSize": 4096,
+        "L3CacheSize": 16384,
+        "VirtualizationFirmwareEnabled": true,
+        "LoadPercentage": 7
+      }
+    ],
+    "ram": [
+      {
+        "Capacity": 4294967296,
+        "SMBIOSMemoryType": 0,
+        "FormFactor": 0,
+        "DeviceLocator": "M0001"
+      }
+    ],
+    "gpu": [
+      {
+        "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "VRAM": 6442450944,
+        "VRAMSource": "registre",
+        "DriverVersion": "32.0.15.6094",
+        "DriverDate": "2026-08-01",
+        "VideoModeDescription": "1920 x 1080 x 4294967296 couleurs",
+        "RefreshRate": 165
+      },
+      {
+        "Name": "Carte capée",
+        "VRAM": 4293918720,
+        "VRAMSource": "AdapterRAM",
+        "DriverVersion": "1.0"
+      }
+    ],
+    "disks": [
+      {
+        "Model": "SAMSUNG MZVLB512HBJQ",
+        "MediaType": "SSD",
+        "BusType": "NVMe",
+        "Size": 512110190592,
+        "Health": "Healthy",
+        "Status": "OK",
+        "SerialNumber": "S4EWNX0R",
+        "Firmware": "EXF7201Q",
+        "Temperature": 41,
+        "PowerOnHours": 5120,
+        "Wear": 3,
+        "ReadErrors": 0
+      },
+      {
+        "Model": "ST1000LM035",
+        "MediaType": "3",
+        "BusType": "11",
+        "Size": 1000204886016,
+        "Health": "Warning",
+        "Status": "OK",
+        "SerialNumber": "WL1ABCDE",
+        "Firmware": "LCM2",
+        "Temperature": null,
+        "PowerOnHours": null,
+        "Wear": null,
+        "ReadErrors": null
+      }
+    ],
+    "volumes": [
+      {
+        "DeviceID": "C:",
+        "VolumeName": "Système",
+        "FileSystem": "NTFS",
+        "Size": 511000000000,
+        "FreeSpace": 120000000000
+      }
+    ],
+    "bitlocker": [],
+    "adapters": [],
+    "network": [
+      {
+        "Name": "Wi-Fi",
+        "IPv4": "192.168.1.42",
+        "IPv6": "fe80::1",
+        "Gateway": "192.168.1.1",
+        "DNS": "192.168.1.1, 1.1.1.1"
+      }
+    ],
+    "temperatures": [],
+    "battery": [],
+    "monitors": [],
+    "audio": [],
+    "license": [
+      {
+        "Name": "Windows(R), Core edition",
+        "Description": "Windows(R) Operating System, OEM_DM channel",
+        "LicenseStatus": 1
+      }
+    ],
+    "pnp": [],
+    "errors": {
+      "temperatures": "Non pris en charge",
+      "audio": "x",
+      "monitors": "Non pris en charge"
+    },
+    "memory": {
+      "installed": 4294967296,
+      "total": 17089868800,
+      "free": 6442450944,
+      "used": 10647417856,
+      "percent": 62
+    },
+    "scan_seconds": 4.12,
+    "timings": {
+      "machine": 120,
+      "os": 210,
+      "disks": 900,
+      "license": 2300,
+      "cpu": 80
+    },
+    "powershell_ms": 4100
+  },
+  "fr": {
+    "findings": [
+      [
+        "watch",
+        "Stockage",
+        "Disque en alerte : ST1000LM035",
+        "État de santé « Avertissement » selon Windows.",
+        "Faire une sauvegarde et contrôler les attributs SMART avec l'outil du fabricant.",
+        "Stockage"
+      ],
+      [
+        "info",
+        "Analyse",
+        "Analyse partielle sans droits administrateur",
+        "TPM, démarrage sécurisé, BitLocker et compteurs de fiabilité des disques ne sont pas lus.",
+        "Relancer en administrateur pour des constats complets.",
+        "Système"
+      ],
+      [
+        "ok",
+        "Mémoire",
+        "Mémoire : rien à signaler",
+        "4 Go · 1 barrette(s)",
+        "",
+        "Mémoire"
+      ],
+      [
+        "ok",
+        "Windows",
+        "Windows : rien à signaler",
+        "Microsoft Windows 11 Famille",
+        "",
+        "Système"
+      ],
+      [
+        "ok",
+        "Pilotes",
+        "Aucun périphérique en erreur",
+        "Gestionnaire de périphériques sans point jaune.",
+        "",
+        "Système"
+      ]
+    ],
+    "summary": "1 à surveiller",
+    "pages": {
+      "Système": [
+        [
+          "Ordinateur",
+          "",
+          "",
+          [
+            [
+              "Nom de l'ordinateur",
+              "POSTE-01",
+              false
+            ],
+            [
+              "Fabricant",
+              "Microsoft Corporation",
+              false
+            ],
+            [
+              "Modèle",
+              "Virtual Machine",
+              false
+            ],
+            [
+              "Famille",
+              "Legion 5 15ACH6H",
+              false
+            ],
+            [
+              "Type de système",
+              "x64-based PC",
+              false
+            ],
+            [
+              "Hyperviseur détecté",
+              "Oui",
+              false
+            ]
+          ]
+        ],
+        [
+          "Windows",
+          "",
+          "",
+          [
+            [
+              "Édition",
+              "Microsoft Windows 11 Famille",
+              false
+            ],
+            [
+              "Version",
+              "24H2",
+              false
+            ],
+            [
+              "Numéro de version",
+              "10.0.26100",
+              false
+            ],
+            [
+              "Build",
+              "26100",
+              false
+            ],
+            [
+              "Architecture",
+              "64 bits",
+              false
+            ],
+            [
+              "Installé le",
+              "12/01/2025 09:30",
+              false
+            ],
+            [
+              "Dernier démarrage",
+              "09/11/2026 08:00",
+              true
+            ],
+            [
+              "Allumé depuis",
+              "2 j 2 h",
+              true
+            ],
+            [
+              "Activation",
+              "Activé",
+              false
+            ],
+            [
+              "Licence",
+              "Windows(R) Operating System, OEM_DM channel",
+              false
+            ]
+          ]
+        ],
+        [
+          "Sécurité",
+          "",
+          "",
+          [
+            [
+              "Mode de démarrage",
+              "UEFI",
+              false
+            ],
+            [
+              "Session administrateur",
+              "Non",
+              false
+            ]
+          ]
+        ],
+        [
+          "Analyse",
+          "",
+          "",
+          [
+            [
+              "Durée de l'analyse",
+              "4,1 s",
+              true
+            ],
+            [
+              "Source la plus lente",
+              "activation Windows (2,3 s)",
+              true
+            ]
+          ]
+        ]
+      ],
+      "Processeur": [
+        [
+          "Processeur",
+          "",
+          "",
+          [
+            [
+              "Modèle",
+              "AMD Ryzen 7 5800H with Radeon Graphics",
+              false
+            ],
+            [
+              "Fabricant",
+              "AuthenticAMD",
+              false
+            ],
+            [
+              "Socket",
+              "FP6",
+              false
+            ],
+            [
+              "Cœurs",
+              "8",
+              false
+            ],
+            [
+              "Threads",
+              "16",
+              false
+            ],
+            [
+              "Fréquence maximale",
+              "3,2 GHz",
+              false
+            ],
+            [
+              "Fréquence actuelle",
+              "3,2 GHz",
+              true
+            ],
+            [
+              "Cache L2",
+              "4 Mo",
+              false
+            ],
+            [
+              "Cache L3",
+              "16 Mo",
+              false
+            ],
+            [
+              "Virtualisation activée dans le firmware",
+              "Oui",
+              false
+            ],
+            [
+              "Charge",
+              "7 %",
+              true
+            ]
+          ]
+        ]
+      ],
+      "Mémoire": [
+        [
+          "Synthèse",
+          "",
+          "",
+          [
+            [
+              "Mémoire installée",
+              "4 Go",
+              false
+            ],
+            [
+              "Mémoire utilisable par Windows",
+              "15,9 Go",
+              false
+            ],
+            [
+              "Utilisée",
+              "9,9 Go",
+              true
+            ],
+            [
+              "Disponible",
+              "6 Go",
+              true
+            ],
+            [
+              "Emplacements occupés",
+              "1 sur 2",
+              false
+            ],
+            [
+              "Capacité maximale de la carte mère",
+              "64 Go",
+              false
+            ]
+          ]
+        ],
+        [
+          "Évolution possible",
+          "",
+          "Machine virtuelle : la mémoire se règle dans l'hyperviseur, pas en achetant des barrettes.",
+          [
+            [
+              "Configuration actuelle",
+              "4 Go installés : 1 × 4 Go ; emplacements occupés : 1 sur 2.",
+              false
+            ]
+          ]
+        ],
+        [
+          "Barrette 1 — M0001",
+          "",
+          "",
+          [
+            [
+              "Emplacement",
+              "M0001",
+              false
+            ],
+            [
+              "Capacité",
+              "4 Go",
+              false
+            ]
+          ]
+        ]
+      ],
+      "Carte mère": [
+        [
+          "Carte mère",
+          "",
+          "",
+          [
+            [
+              "Fabricant",
+              "LENOVO",
+              false
+            ],
+            [
+              "Modèle",
+              "LNVNB161216",
+              false
+            ],
+            [
+              "Révision",
+              "SDK0T76463 WIN",
+              false
+            ],
+            [
+              "Numéro de série",
+              "PF3ABCDE",
+              false
+            ]
+          ]
+        ],
+        [
+          "BIOS / UEFI",
+          "",
+          "",
+          [
+            [
+              "Fabricant",
+              "LENOVO",
+              false
+            ],
+            [
+              "Version",
+              "GKCN59WW",
+              false
+            ],
+            [
+              "Date",
+              "14/08/2023",
+              false
+            ],
+            [
+              "Numéro de série de la machine",
+              "PF3ABCDE",
+              false
+            ]
+          ]
+        ],
+        [
+          "Zones thermiques ACPI",
+          "Source indisponible sans droits administrateur (Non pris en charge)",
+          "",
+          []
+        ]
+      ],
+      "Graphiques": [
+        [
+          "Carte graphique 1",
+          "",
+          "",
+          [
+            [
+              "Modèle",
+              "NVIDIA GeForce RTX 3060 Laptop GPU",
+              false
+            ],
+            [
+              "Mémoire dédiée",
+              "6 Go",
+              false
+            ],
+            [
+              "Version du pilote",
+              "32.0.15.6094",
+              false
+            ],
+            [
+              "Date du pilote",
+              "01/08/2026",
+              false
+            ],
+            [
+              "Mode vidéo",
+              "1920 x 1080 x 4294967296 couleurs",
+              true
+            ],
+            [
+              "Fréquence de rafraîchissement",
+              "165 Hz",
+              true
+            ]
+          ]
+        ],
+        [
+          "Carte graphique 2",
+          "",
+          "",
+          [
+            [
+              "Modèle",
+              "Carte capée",
+              false
+            ],
+            [
+              "Mémoire dédiée",
+              "4 Go ou plus (valeur plafonnée par Windows)",
+              false
+            ],
+            [
+              "Version du pilote",
+              "1.0",
+              false
+            ]
+          ]
+        ],
+        [
+          "Écrans",
+          "Source indisponible : Non pris en charge",
+          "",
+          []
+        ]
+      ],
+      "Stockage": [
+        [
+          "Disque 1 — SAMSUNG MZVLB512HBJQ",
+          "",
+          "",
+          [
+            [
+              "Modèle",
+              "SAMSUNG MZVLB512HBJQ",
+              false
+            ],
+            [
+              "Type",
+              "SSD",
+              false
+            ],
+            [
+              "Interface",
+              "NVMe",
+              false
+            ],
+            [
+              "Capacité",
+              "512,1 Go",
+              false
+            ],
+            [
+              "État de santé",
+              "Sain",
+              false
+            ],
+            [
+              "État opérationnel",
+              "OK",
+              false
+            ],
+            [
+              "Température",
+              "41 °C",
+              true
+            ],
+            [
+              "Heures de fonctionnement",
+              "5120 h",
+              true
+            ],
+            [
+              "Usure",
+              "3 %",
+              true
+            ],
+            [
+              "Erreurs de lecture",
+              "0",
+              true
+            ],
+            [
+              "Firmware",
+              "EXF7201Q",
+              false
+            ],
+            [
+              "Numéro de série",
+              "S4EWNX0R",
+              false
+            ]
+          ]
+        ],
+        [
+          "Disque 2 — ST1000LM035",
+          "Compteurs de fiabilité (heures, usure, température) disponibles en session administrateur.",
+          "",
+          [
+            [
+              "Modèle",
+              "ST1000LM035",
+              false
+            ],
+            [
+              "Type",
+              "Disque dur (HDD)",
+              false
+            ],
+            [
+              "Interface",
+              "SATA",
+              false
+            ],
+            [
+              "Capacité",
+              "1 To",
+              false
+            ],
+            [
+              "État de santé",
+              "Avertissement",
+              false
+            ],
+            [
+              "État opérationnel",
+              "OK",
+              false
+            ],
+            [
+              "Firmware",
+              "LCM2",
+              false
+            ],
+            [
+              "Numéro de série",
+              "WL1ABCDE",
+              false
+            ]
+          ]
+        ],
+        [
+          "Volumes",
+          "",
+          "",
+          [
+            [
+              "Volume C:",
+              "Système · 511 Go · 120 Go libres · NTFS",
+              true
+            ]
+          ]
+        ]
+      ],
+      "Réseau": [
+        [
+          "Wi-Fi (interface virtuelle)",
+          "",
+          "",
+          [
+            [
+              "Adresse IPv4",
+              "192.168.1.42",
+              true
+            ],
+            [
+              "Adresse IPv6",
+              "fe80::1",
+              true
+            ],
+            [
+              "Passerelle",
+              "192.168.1.1",
+              true
+            ],
+            [
+              "Serveurs DNS",
+              "192.168.1.1, 1.1.1.1",
+              true
+            ]
+          ]
+        ]
+      ],
+      "Audio": [
+        [
+          "Périphériques audio",
+          "Source indisponible : x",
+          "",
+          []
+        ]
+      ],
+      "Batterie": [
+        [
+          "Batterie",
+          "Aucune batterie détectée.",
+          "",
+          []
+        ]
+      ]
+    },
+    "headings": {
+      "Système": [
+        "Microsoft Corporation Virtual Machine",
+        "Microsoft Windows 11 Famille · 24H2"
+      ],
+      "Processeur": [
+        "AMD Ryzen 7 5800H with Radeon Graphics",
+        "8 cœurs · 16 threads"
+      ],
+      "Mémoire": [
+        "4 Go",
+        "1 emplacement(s) sur 2 occupé(s)"
+      ],
+      "Carte mère": [
+        "LENOVO LNVNB161216",
+        "BIOS GKCN59WW"
+      ],
+      "Graphiques": [
+        "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "2 adaptateur(s) · 0 écran(s)"
+      ],
+      "Stockage": [
+        "1,5 To de stockage",
+        "2 disque(s) · 1 volume(s)"
+      ],
+      "Réseau": [
+        "Non détecté",
+        "0 carte(s) réseau"
+      ],
+      "Audio": [
+        "Audio",
+        ""
+      ],
+      "Batterie": [
+        "Sur secteur",
+        ""
+      ]
+    },
+    "chips": {
+      "ram": [
+        "J1 · MÉMOIRE",
+        "4 Go",
+        [
+          "1 × 4 Go"
+        ],
+        "",
+        "ok",
+        "Mémoire"
+      ],
+      "disks": [
+        "J2 · STOCKAGE",
+        "1,5 To",
+        [
+          "SSD 512,1 Go + HDD 1 To"
+        ],
+        "Disque en alerte : ST1000LM035",
+        "watch",
+        "Stockage"
+      ],
+      "gpu": [
+        "U2 · GRAPHIQUES",
+        "RTX 3060 Laptop",
+        [
+          "6 Go · pilote du 01/08/2026"
+        ],
+        "",
+        "ok",
+        "Graphiques"
+      ],
+      "net": [
+        "J3 · RÉSEAU",
+        "Non détecté",
+        [],
+        "",
+        null,
+        "Réseau"
+      ],
+      "battery": [
+        "BT1 · BATTERIE",
+        "Sur secteur",
+        [],
+        "",
+        null,
+        "Batterie"
+      ],
+      "bios": [
+        "U3 · BIOS",
+        "GKCN59WW",
+        [],
+        "",
+        "ok",
+        "Carte mère"
+      ],
+      "cpu": [
+        "U1 · PROCESSEUR",
+        "AMD Ryzen 7 5800H",
+        [
+          "8 cœurs · 16 threads",
+          "3,2 GHz max."
+        ],
+        "",
+        "ok",
+        "Processeur"
+      ]
+    },
+    "labels": [
+      "PCB · LENOVO LNVNB161216",
+      "REV SDK0T76463 WIN"
+    ],
+    "sticks": [
+      [
+        "M0001",
+        "—",
+        "4 Go",
+        false
+      ]
+    ],
+    "table": [
+      [
+        "Propriété",
+        "M0001"
+      ],
+      [
+        [
+          "Capacité",
+          "4 Go"
+        ]
+      ]
+    ],
+    "routes": [],
+    "text": "ATLAS PC MONITOR — RAPPORT SYSTÈME DE POSTE-01\nGénéré le 11/11/2026 10:30 · Atlas PC Monitor 1.4.0\n\n============================================================\nCONSTATS — 1 À SURVEILLER\n============================================================\n\n[À surveiller] Disque en alerte : ST1000LM035\n    État de santé « Avertissement » selon Windows.\n    → Faire une sauvegarde et contrôler les attributs SMART avec l'outil du fabricant.\n\n[À noter] Analyse partielle sans droits administrateur\n    TPM, démarrage sécurisé, BitLocker et compteurs de fiabilité des disques ne sont pas lus.\n    → Relancer en administrateur pour des constats complets.\n\n[OK] Mémoire : rien à signaler\n    4 Go · 1 barrette(s)\n\n[OK] Windows : rien à signaler\n    Microsoft Windows 11 Famille\n\n[OK] Aucun périphérique en erreur\n    Gestionnaire de périphériques sans point jaune.\n\n============================================================\nSYSTÈME\n============================================================\n\nOrdinateur\n----------\nNom de l'ordinateur : POSTE-01\nFabricant           : Microsoft Corporation\nModèle              : Virtual Machine\nFamille             : Legion 5 15ACH6H\nType de système     : x64-based PC\nHyperviseur détecté : Oui\n\nWindows\n-------\nÉdition           : Microsoft Windows 11 Famille\nVersion           : 24H2\nNuméro de version : 10.0.26100\nBuild             : 26100\nArchitecture      : 64 bits\nInstallé le       : 12/01/2025 09:30\nDernier démarrage : 09/11/2026 08:00\nAllumé depuis     : 2 j 2 h\nActivation        : Activé\nLicence           : Windows(R) Operating System, OEM_DM channel\n\nSécurité\n--------\nMode de démarrage      : UEFI\nSession administrateur : Non\n\nAnalyse\n-------\nDurée de l'analyse   : 4,1 s\nSource la plus lente : activation Windows (2,3 s)\n\n============================================================\nPROCESSEUR\n============================================================\n\nProcesseur\n----------\nModèle                                  : AMD Ryzen 7 5800H with Radeon Graphics\nFabricant                               : AuthenticAMD\nSocket                                  : FP6\nCœurs                                   : 8\nThreads                                 : 16\nFréquence maximale                      : 3,2 GHz\nFréquence actuelle                      : 3,2 GHz\nCache L2                                : 4 Mo\nCache L3                                : 16 Mo\nVirtualisation activée dans le firmware : Oui\nCharge                                  : 7 %\n\n============================================================\nMÉMOIRE\n============================================================\n\nSynthèse\n--------\nMémoire installée                  : 4 Go\nMémoire utilisable par Windows     : 15,9 Go\nUtilisée                           : 9,9 Go\nDisponible                         : 6 Go\nEmplacements occupés               : 1 sur 2\nCapacité maximale de la carte mère : 64 Go\n\nÉvolution possible\n------------------\nConfiguration actuelle : 4 Go installés : 1 × 4 Go ; emplacements occupés : 1 sur 2.\nMachine virtuelle : la mémoire se règle dans l'hyperviseur, pas en achetant des barrettes.\n\nBarrette 1 — M0001\n------------------\nEmplacement : M0001\nCapacité    : 4 Go\n\n============================================================\nCARTE MÈRE\n============================================================\n\nCarte mère\n----------\nFabricant       : LENOVO\nModèle          : LNVNB161216\nRévision        : SDK0T76463 WIN\nNuméro de série : PF3ABCDE\n\nBIOS / UEFI\n-----------\nFabricant                     : LENOVO\nVersion                       : GKCN59WW\nDate                          : 14/08/2023\nNuméro de série de la machine : PF3ABCDE\n\nZones thermiques ACPI\n---------------------\n(Source indisponible sans droits administrateur (Non pris en charge))\n\n============================================================\nGRAPHIQUES\n============================================================\n\nCarte graphique 1\n-----------------\nModèle                        : NVIDIA GeForce RTX 3060 Laptop GPU\nMémoire dédiée                : 6 Go\nVersion du pilote             : 32.0.15.6094\nDate du pilote                : 01/08/2026\nMode vidéo                    : 1920 x 1080 x 4294967296 couleurs\nFréquence de rafraîchissement : 165 Hz\n\nCarte graphique 2\n-----------------\nModèle            : Carte capée\nMémoire dédiée    : 4 Go ou plus (valeur plafonnée par Windows)\nVersion du pilote : 1.0\n\nÉcrans\n------\n(Source indisponible : Non pris en charge)\n\n============================================================\nSTOCKAGE\n============================================================\n\nDisque 1 — SAMSUNG MZVLB512HBJQ\n-------------------------------\nModèle                   : SAMSUNG MZVLB512HBJQ\nType                     : SSD\nInterface                : NVMe\nCapacité                 : 512,1 Go\nÉtat de santé            : Sain\nÉtat opérationnel        : OK\nTempérature              : 41 °C\nHeures de fonctionnement : 5120 h\nUsure                    : 3 %\nErreurs de lecture       : 0\nFirmware                 : EXF7201Q\nNuméro de série          : S4EWNX0R\n\nDisque 2 — ST1000LM035\n----------------------\nModèle            : ST1000LM035\nType              : Disque dur (HDD)\nInterface         : SATA\nCapacité          : 1 To\nÉtat de santé     : Avertissement\nÉtat opérationnel : OK\nFirmware          : LCM2\nNuméro de série   : WL1ABCDE\n(Compteurs de fiabilité (heures, usure, température) disponibles en session administrateur.)\n\nVolumes\n-------\nVolume C: : Système · 511 Go · 120 Go libres · NTFS\n\n============================================================\nRÉSEAU\n============================================================\n\nWi-Fi (interface virtuelle)\n---------------------------\nAdresse IPv4 : 192.168.1.42\nAdresse IPv6 : fe80::1\nPasserelle   : 192.168.1.1\nServeurs DNS : 192.168.1.1, 1.1.1.1\n\n============================================================\nAUDIO\n============================================================\n\nPériphériques audio\n-------------------\n(Source indisponible : x)\n\n============================================================\nBATTERIE\n============================================================\n\nBatterie\n--------\n(Aucune batterie détectée.)\n",
+    "html": "<!DOCTYPE html>\n<html lang=\"fr\"><head><meta charset=\"utf-8\"><title>Atlas PC Monitor — rapport système de POSTE-01</title><style>body{font-family:'Segoe UI',system-ui,sans-serif;margin:2rem auto;max-width:60rem;padding:0 1rem;color:#172333;background:#f3f6fa}h1{font-size:1.5rem;margin-bottom:.2rem}h2{margin-top:2rem;border-bottom:2px solid #13865f;padding-bottom:.3rem}h3{margin:1.2rem 0 .4rem;font-size:1rem}p.meta,p.note{color:#637386}table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #d5dee8}td{padding:.45rem .8rem;border-top:1px solid #e5ebf2;vertical-align:top}td:first-child{width:38%;color:#637386}.finding{background:#fff;border:1px solid #d5dee8;border-left:5px solid #13865f;padding:.6rem .9rem;margin:.5rem 0;break-inside:avoid}.finding p{margin:.3rem 0}.finding .advice{color:#637386}.chip{font-size:.75rem;font-weight:700;text-transform:uppercase;margin-right:.6rem}.finding.fix{border-left-color:#c0392b}.finding.fix .chip{color:#c0392b}.finding.watch{border-left-color:#b87410}.finding.watch .chip{color:#98620a}.finding.info{border-left-color:#2766b2}.finding.info .chip{color:#2766b2}.finding.ok{border-left-color:#13865f}.finding.ok .chip{color:#13865f}@media print{body{background:#fff;margin:0}}</style></head><body>\n<h1>Atlas PC Monitor — rapport système de POSTE-01</h1><p class=\"meta\">Généré le 11/11/2026 10:30 · Atlas PC Monitor 1.4.0</p>\n<h2>Constats — 1 à surveiller</h2><div class=\"findings\">\n<div class=\"finding watch\"><span class=\"chip\">À surveiller</span><strong>Disque en alerte : ST1000LM035</strong><p>État de santé « Avertissement » selon Windows.</p><p class=\"advice\">→ Faire une sauvegarde et contrôler les attributs SMART avec l&#x27;outil du fabricant.</p></div>\n<div class=\"finding info\"><span class=\"chip\">À noter</span><strong>Analyse partielle sans droits administrateur</strong><p>TPM, démarrage sécurisé, BitLocker et compteurs de fiabilité des disques ne sont pas lus.</p><p class=\"advice\">→ Relancer en administrateur pour des constats complets.</p></div>\n<div class=\"finding ok\"><span class=\"chip\">OK</span><strong>Mémoire : rien à signaler</strong><p>4 Go · 1 barrette(s)</p></div>\n<div class=\"finding ok\"><span class=\"chip\">OK</span><strong>Windows : rien à signaler</strong><p>Microsoft Windows 11 Famille</p></div>\n<div class=\"finding ok\"><span class=\"chip\">OK</span><strong>Aucun périphérique en erreur</strong><p>Gestionnaire de périphériques sans point jaune.</p></div>\n</div>\n<h2>Système</h2>\n<h3>Ordinateur</h3>\n<table><tr><td>Nom de l&#x27;ordinateur</td><td>POSTE-01</td></tr><tr><td>Fabricant</td><td>Microsoft Corporation</td></tr><tr><td>Modèle</td><td>Virtual Machine</td></tr><tr><td>Famille</td><td>Legion 5 15ACH6H</td></tr><tr><td>Type de système</td><td>x64-based PC</td></tr><tr><td>Hyperviseur détecté</td><td>Oui</td></tr></table>\n<h3>Windows</h3>\n<table><tr><td>Édition</td><td>Microsoft Windows 11 Famille</td></tr><tr><td>Version</td><td>24H2</td></tr><tr><td>Numéro de version</td><td>10.0.26100</td></tr><tr><td>Build</td><td>26100</td></tr><tr><td>Architecture</td><td>64 bits</td></tr><tr><td>Installé le</td><td>12/01/2025 09:30</td></tr><tr><td>Dernier démarrage</td><td>09/11/2026 08:00</td></tr><tr><td>Allumé depuis</td><td>2 j 2 h</td></tr><tr><td>Activation</td><td>Activé</td></tr><tr><td>Licence</td><td>Windows(R) Operating System, OEM_DM channel</td></tr></table>\n<h3>Sécurité</h3>\n<table><tr><td>Mode de démarrage</td><td>UEFI</td></tr><tr><td>Session administrateur</td><td>Non</td></tr></table>\n<h3>Analyse</h3>\n<table><tr><td>Durée de l&#x27;analyse</td><td>4,1 s</td></tr><tr><td>Source la plus lente</td><td>activation Windows (2,3 s)</td></tr></table>\n<h2>Processeur</h2>\n<h3>Processeur</h3>\n<table><tr><td>Modèle</td><td>AMD Ryzen 7 5800H with Radeon Graphics</td></tr><tr><td>Fabricant</td><td>AuthenticAMD</td></tr><tr><td>Socket</td><td>FP6</td></tr><tr><td>Cœurs</td><td>8</td></tr><tr><td>Threads</td><td>16</td></tr><tr><td>Fréquence maximale</td><td>3,2 GHz</td></tr><tr><td>Fréquence actuelle</td><td>3,2 GHz</td></tr><tr><td>Cache L2</td><td>4 Mo</td></tr><tr><td>Cache L3</td><td>16 Mo</td></tr><tr><td>Virtualisation activée dans le firmware</td><td>Oui</td></tr><tr><td>Charge</td><td>7 %</td></tr></table>\n<h2>Mémoire</h2>\n<h3>Synthèse</h3>\n<table><tr><td>Mémoire installée</td><td>4 Go</td></tr><tr><td>Mémoire utilisable par Windows</td><td>15,9 Go</td></tr><tr><td>Utilisée</td><td>9,9 Go</td></tr><tr><td>Disponible</td><td>6 Go</td></tr><tr><td>Emplacements occupés</td><td>1 sur 2</td></tr><tr><td>Capacité maximale de la carte mère</td><td>64 Go</td></tr></table>\n<h3>Évolution possible</h3>\n<table><tr><td>Configuration actuelle</td><td>4 Go installés : 1 × 4 Go ; emplacements occupés : 1 sur 2.</td></tr></table>\n<p class=\"meta\">Machine virtuelle : la mémoire se règle dans l&#x27;hyperviseur, pas en achetant des barrettes.</p>\n<h3>Barrette 1 — M0001</h3>\n<table><tr><td>Emplacement</td><td>M0001</td></tr><tr><td>Capacité</td><td>4 Go</td></tr></table>\n<h2>Carte mère</h2>\n<h3>Carte mère</h3>\n<table><tr><td>Fabricant</td><td>LENOVO</td></tr><tr><td>Modèle</td><td>LNVNB161216</td></tr><tr><td>Révision</td><td>SDK0T76463 WIN</td></tr><tr><td>Numéro de série</td><td>PF3ABCDE</td></tr></table>\n<h3>BIOS / UEFI</h3>\n<table><tr><td>Fabricant</td><td>LENOVO</td></tr><tr><td>Version</td><td>GKCN59WW</td></tr><tr><td>Date</td><td>14/08/2023</td></tr><tr><td>Numéro de série de la machine</td><td>PF3ABCDE</td></tr></table>\n<h3>Zones thermiques ACPI</h3>\n<p class=\"note\">Source indisponible sans droits administrateur (Non pris en charge)</p>\n<h2>Graphiques</h2>\n<h3>Carte graphique 1</h3>\n<table><tr><td>Modèle</td><td>NVIDIA GeForce RTX 3060 Laptop GPU</td></tr><tr><td>Mémoire dédiée</td><td>6 Go</td></tr><tr><td>Version du pilote</td><td>32.0.15.6094</td></tr><tr><td>Date du pilote</td><td>01/08/2026</td></tr><tr><td>Mode vidéo</td><td>1920 x 1080 x 4294967296 couleurs</td></tr><tr><td>Fréquence de rafraîchissement</td><td>165 Hz</td></tr></table>\n<h3>Carte graphique 2</h3>\n<table><tr><td>Modèle</td><td>Carte capée</td></tr><tr><td>Mémoire dédiée</td><td>4 Go ou plus (valeur plafonnée par Windows)</td></tr><tr><td>Version du pilote</td><td>1.0</td></tr></table>\n<h3>Écrans</h3>\n<p class=\"note\">Source indisponible : Non pris en charge</p>\n<h2>Stockage</h2>\n<h3>Disque 1 — SAMSUNG MZVLB512HBJQ</h3>\n<table><tr><td>Modèle</td><td>SAMSUNG MZVLB512HBJQ</td></tr><tr><td>Type</td><td>SSD</td></tr><tr><td>Interface</td><td>NVMe</td></tr><tr><td>Capacité</td><td>512,1 Go</td></tr><tr><td>État de santé</td><td>Sain</td></tr><tr><td>État opérationnel</td><td>OK</td></tr><tr><td>Température</td><td>41 °C</td></tr><tr><td>Heures de fonctionnement</td><td>5120 h</td></tr><tr><td>Usure</td><td>3 %</td></tr><tr><td>Erreurs de lecture</td><td>0</td></tr><tr><td>Firmware</td><td>EXF7201Q</td></tr><tr><td>Numéro de série</td><td>S4EWNX0R</td></tr></table>\n<h3>Disque 2 — ST1000LM035</h3>\n<table><tr><td>Modèle</td><td>ST1000LM035</td></tr><tr><td>Type</td><td>Disque dur (HDD)</td></tr><tr><td>Interface</td><td>SATA</td></tr><tr><td>Capacité</td><td>1 To</td></tr><tr><td>État de santé</td><td>Avertissement</td></tr><tr><td>État opérationnel</td><td>OK</td></tr><tr><td>Firmware</td><td>LCM2</td></tr><tr><td>Numéro de série</td><td>WL1ABCDE</td></tr></table>\n<p class=\"note\">Compteurs de fiabilité (heures, usure, température) disponibles en session administrateur.</p>\n<h3>Volumes</h3>\n<table><tr><td>Volume C:</td><td>Système · 511 Go · 120 Go libres · NTFS</td></tr></table>\n<h2>Réseau</h2>\n<h3>Wi-Fi (interface virtuelle)</h3>\n<table><tr><td>Adresse IPv4</td><td>192.168.1.42</td></tr><tr><td>Adresse IPv6</td><td>fe80::1</td></tr><tr><td>Passerelle</td><td>192.168.1.1</td></tr><tr><td>Serveurs DNS</td><td>192.168.1.1, 1.1.1.1</td></tr></table>\n<h2>Audio</h2>\n<h3>Périphériques audio</h3>\n<p class=\"note\">Source indisponible : x</p>\n<h2>Batterie</h2>\n<h3>Batterie</h3>\n<p class=\"note\">Aucune batterie détectée.</p>\n</body></html>\n",
+    "json": "{\n  \"atlas_version\": \"1.4.0\",\n  \"captured_at\": \"2026-11-11T10:30:00+01:00\",\n  \"system\": {\n    \"computer\": \"POSTE-01\",\n    \"platform\": \"Windows-11\",\n    \"architecture\": \"AMD64\"\n  },\n  \"admin\": false,\n  \"machine\": {\n    \"Manufacturer\": \"Microsoft Corporation\",\n    \"Model\": \"Virtual Machine\",\n    \"SystemFamily\": \"Legion 5 15ACH6H\",\n    \"SystemType\": \"x64-based PC\",\n    \"TotalPhysicalMemory\": 17089869184,\n    \"HypervisorPresent\": true,\n    \"PartOfDomain\": false,\n    \"Domain\": \"WORKGROUP\"\n  },\n  \"bios\": {\n    \"Manufacturer\": \"LENOVO\",\n    \"Version\": \"GKCN59WW\",\n    \"ReleaseDate\": \"2023-08-14\",\n    \"SerialNumber\": \"PF3ABCDE\"\n  },\n  \"secureboot\": {},\n  \"os\": {\n    \"Caption\": \"Microsoft Windows 11 Famille\",\n    \"Version\": \"10.0.26100\",\n    \"BuildNumber\": \"26100\",\n    \"DisplayVersion\": \"24H2\",\n    \"OSArchitecture\": \"64 bits\",\n    \"TotalVisibleMemorySize\": 16689325,\n    \"FreePhysicalMemory\": 6291456,\n    \"InstallDate\": \"2025-01-12T09:30:00\",\n    \"LastBootUpTime\": \"2026-11-09T08:00:00\",\n    \"FirmwareType\": \"UEFI\"\n  },\n  \"board\": {\n    \"Manufacturer\": \"LENOVO\",\n    \"Product\": \"LNVNB161216\",\n    \"Version\": \"SDK0T76463 WIN\",\n    \"SerialNumber\": \"PF3ABCDE\"\n  },\n  \"memoryarray\": {\n    \"MemoryDevices\": 2,\n    \"MaxCapacity\": 67108864\n  },\n  \"tpm\": {},\n  \"cpu\": [\n    {\n      \"Name\": \"AMD Ryzen 7 5800H with Radeon Graphics\",\n      \"Manufacturer\": \"AuthenticAMD\",\n      \"NumberOfCores\": 8,\n      \"NumberOfLogicalProcessors\": 16,\n      \"MaxClockSpeed\": 3201,\n      \"CurrentClockSpeed\": 3201,\n      \"SocketDesignation\": \"FP6\",\n      \"L2CacheSize\": 4096,\n      \"L3CacheSize\": 16384,\n      \"VirtualizationFirmwareEnabled\": true,\n      \"LoadPercentage\": 7\n    }\n  ],\n  \"ram\": [\n    {\n      \"Capacity\": 4294967296,\n      \"SMBIOSMemoryType\": 0,\n      \"FormFactor\": 0,\n      \"DeviceLocator\": \"M0001\"\n    }\n  ],\n  \"gpu\": [\n    {\n      \"Name\": \"NVIDIA GeForce RTX 3060 Laptop GPU\",\n      \"VRAM\": 6442450944,\n      \"VRAMSource\": \"registre\",\n      \"DriverVersion\": \"32.0.15.6094\",\n      \"DriverDate\": \"2026-08-01\",\n      \"VideoModeDescription\": \"1920 x 1080 x 4294967296 couleurs\",\n      \"RefreshRate\": 165\n    },\n    {\n      \"Name\": \"Carte capée\",\n      \"VRAM\": 4293918720,\n      \"VRAMSource\": \"AdapterRAM\",\n      \"DriverVersion\": \"1.0\"\n    }\n  ],\n  \"disks\": [\n    {\n      \"Model\": \"SAMSUNG MZVLB512HBJQ\",\n      \"MediaType\": \"SSD\",\n      \"BusType\": \"NVMe\",\n      \"Size\": 512110190592,\n      \"Health\": \"Healthy\",\n      \"Status\": \"OK\",\n      \"SerialNumber\": \"S4EWNX0R\",\n      \"Firmware\": \"EXF7201Q\",\n      \"Temperature\": 41,\n      \"PowerOnHours\": 5120,\n      \"Wear\": 3,\n      \"ReadErrors\": 0\n    },\n    {\n      \"Model\": \"ST1000LM035\",\n      \"MediaType\": \"3\",\n      \"BusType\": \"11\",\n      \"Size\": 1000204886016,\n      \"Health\": \"Warning\",\n      \"Status\": \"OK\",\n      \"SerialNumber\": \"WL1ABCDE\",\n      \"Firmware\": \"LCM2\",\n      \"Temperature\": null,\n      \"PowerOnHours\": null,\n      \"Wear\": null,\n      \"ReadErrors\": null\n    }\n  ],\n  \"volumes\": [\n    {\n      \"DeviceID\": \"C:\",\n      \"VolumeName\": \"Système\",\n      \"FileSystem\": \"NTFS\",\n      \"Size\": 511000000000,\n      \"FreeSpace\": 120000000000\n    }\n  ],\n  \"bitlocker\": [],\n  \"adapters\": [],\n  \"network\": [\n    {\n      \"Name\": \"Wi-Fi\",\n      \"IPv4\": \"192.168.1.42\",\n      \"IPv6\": \"fe80::1\",\n      \"Gateway\": \"192.168.1.1\",\n      \"DNS\": \"192.168.1.1, 1.1.1.1\"\n    }\n  ],\n  \"temperatures\": [],\n  \"battery\": [],\n  \"monitors\": [],\n  \"audio\": [],\n  \"license\": [\n    {\n      \"Name\": \"Windows(R), Core edition\",\n      \"Description\": \"Windows(R) Operating System, OEM_DM channel\",\n      \"LicenseStatus\": 1\n    }\n  ],\n  \"pnp\": [],\n  \"errors\": {\n    \"temperatures\": \"Non pris en charge\",\n    \"audio\": \"x\",\n    \"monitors\": \"Non pris en charge\"\n  },\n  \"memory\": {\n    \"installed\": 4294967296,\n    \"total\": 17089868800,\n    \"free\": 6442450944,\n    \"used\": 10647417856,\n    \"percent\": 62\n  },\n  \"scan_seconds\": 4.12,\n  \"timings\": {\n    \"machine\": 120,\n    \"os\": 210,\n    \"disks\": 900,\n    \"license\": 2300,\n    \"cpu\": 80\n  },\n  \"powershell_ms\": 4100\n}",
+    "shared": {
+      "atlas_version": "1.4.0",
+      "captured_at": "2026-11-11T10:30:00+01:00",
+      "system": {
+        "computer": "POSTE-MASQUÉ",
+        "platform": "Windows-11",
+        "architecture": "AMD64"
+      },
+      "admin": false,
+      "machine": {
+        "Manufacturer": "Microsoft Corporation",
+        "Model": "Virtual Machine",
+        "SystemFamily": "Legion 5 15ACH6H",
+        "SystemType": "x64-based PC",
+        "TotalPhysicalMemory": 17089869184,
+        "HypervisorPresent": true,
+        "PartOfDomain": false,
+        "Domain": "WORKGROUP"
+      },
+      "bios": {
+        "Manufacturer": "LENOVO",
+        "Version": "GKCN59WW",
+        "ReleaseDate": "2023-08-14",
+        "SerialNumber": "[masqué]"
+      },
+      "secureboot": {},
+      "os": {
+        "Caption": "Microsoft Windows 11 Famille",
+        "Version": "10.0.26100",
+        "BuildNumber": "26100",
+        "DisplayVersion": "24H2",
+        "OSArchitecture": "64 bits",
+        "TotalVisibleMemorySize": 16689325,
+        "FreePhysicalMemory": 6291456,
+        "InstallDate": "2025-01-12T09:30:00",
+        "LastBootUpTime": "2026-11-09T08:00:00",
+        "FirmwareType": "UEFI"
+      },
+      "board": {
+        "Manufacturer": "LENOVO",
+        "Product": "LNVNB161216",
+        "Version": "SDK0T76463 WIN",
+        "SerialNumber": "[masqué]"
+      },
+      "memoryarray": {
+        "MemoryDevices": 2,
+        "MaxCapacity": 67108864
+      },
+      "tpm": {},
+      "cpu": [
+        {
+          "Name": "AMD Ryzen 7 5800H with Radeon Graphics",
+          "Manufacturer": "AuthenticAMD",
+          "NumberOfCores": 8,
+          "NumberOfLogicalProcessors": 16,
+          "MaxClockSpeed": 3201,
+          "CurrentClockSpeed": 3201,
+          "SocketDesignation": "FP6",
+          "L2CacheSize": 4096,
+          "L3CacheSize": 16384,
+          "VirtualizationFirmwareEnabled": true,
+          "LoadPercentage": 7
+        }
+      ],
+      "ram": [
+        {
+          "Capacity": 4294967296,
+          "SMBIOSMemoryType": 0,
+          "FormFactor": 0,
+          "DeviceLocator": "M0001"
+        }
+      ],
+      "gpu": [
+        {
+          "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+          "VRAM": 6442450944,
+          "VRAMSource": "registre",
+          "DriverVersion": "32.0.15.6094",
+          "DriverDate": "2026-08-01",
+          "VideoModeDescription": "1920 x 1080 x 4294967296 couleurs",
+          "RefreshRate": 165
+        },
+        {
+          "Name": "Carte capée",
+          "VRAM": 4293918720,
+          "VRAMSource": "AdapterRAM",
+          "DriverVersion": "1.0"
+        }
+      ],
+      "disks": [
+        {
+          "Model": "SAMSUNG MZVLB512HBJQ",
+          "MediaType": "SSD",
+          "BusType": "NVMe",
+          "Size": 512110190592,
+          "Health": "Healthy",
+          "Status": "OK",
+          "SerialNumber": "[masqué]",
+          "Firmware": "EXF7201Q",
+          "Temperature": 41,
+          "PowerOnHours": 5120,
+          "Wear": 3,
+          "ReadErrors": 0
+        },
+        {
+          "Model": "ST1000LM035",
+          "MediaType": "3",
+          "BusType": "11",
+          "Size": 1000204886016,
+          "Health": "Warning",
+          "Status": "OK",
+          "SerialNumber": "[masqué]",
+          "Firmware": "LCM2",
+          "Temperature": null,
+          "PowerOnHours": null,
+          "Wear": null,
+          "ReadErrors": null
+        }
+      ],
+      "volumes": [
+        {
+          "DeviceID": "C:",
+          "VolumeName": "Système",
+          "FileSystem": "NTFS",
+          "Size": 511000000000,
+          "FreeSpace": 120000000000
+        }
+      ],
+      "bitlocker": [],
+      "adapters": [],
+      "network": [
+        {
+          "Name": "Wi-Fi",
+          "IPv4": "192.168.1.x",
+          "IPv6": "fe80::[masqué]",
+          "Gateway": "192.168.1.x",
+          "DNS": "192.168.1.x, 1.1.1.x"
+        }
+      ],
+      "temperatures": [],
+      "battery": [],
+      "monitors": [],
+      "audio": [],
+      "license": [
+        {
+          "Name": "Windows(R), Core edition",
+          "Description": "Windows(R) Operating System, OEM_DM channel",
+          "LicenseStatus": 1
+        }
+      ],
+      "pnp": [],
+      "errors": {
+        "temperatures": "Non pris en charge",
+        "audio": "x",
+        "monitors": "Non pris en charge"
+      },
+      "memory": {
+        "installed": 4294967296,
+        "total": 17089868800,
+        "free": 6442450944,
+        "used": 10647417856,
+        "percent": 62
+      },
+      "scan_seconds": 4.12,
+      "timings": {
+        "machine": 120,
+        "os": 210,
+        "disks": 900,
+        "license": 2300,
+        "cpu": 80
+      },
+      "powershell_ms": 4100,
+      "anonymized": true
+    },
+    "shared_text": "ATLAS PC MONITOR — RAPPORT SYSTÈME DE POSTE-MASQUÉ\nGénéré le 11/11/2026 10:30 · Atlas PC Monitor 1.4.0 · identifiants masqués (mode partage)\n\n============================================================\nCONSTATS — 1 À SURVEILLER\n============================================================\n\n[À surveiller] Disque en alerte : ST1000LM035\n    État de santé « Avertissement » selon Windows.\n    → Faire une sauvegarde et contrôler les attributs SMART avec l'outil du fabricant.\n\n[À noter] Analyse partielle sans droits administrateur\n    TPM, démarrage sécurisé, BitLocker et compteurs de fiabilité des disques ne sont pas lus.\n    → Relancer en administrateur pour des constats complets.\n\n[OK] Mémoire : rien à signaler\n    4 Go · 1 barrette(s)\n\n[OK] Windows : rien à signaler\n    Microsoft Windows 11 Famille\n\n[OK] Aucun périphérique en erreur\n    Gestionnaire de périphériques sans point jaune.\n\n============================================================\nSYSTÈME\n============================================================\n\nOrdinateur\n----------\nNom de l'ordinateur : POSTE-MASQUÉ\nFabricant           : Microsoft Corporation\nModèle              : Virtual Machine\nFamille             : Legion 5 15ACH6H\nType de système     : x64-based PC\nHyperviseur détecté : Oui\n\nWindows\n-------\nÉdition           : Microsoft Windows 11 Famille\nVersion           : 24H2\nNuméro de version : 10.0.26100\nBuild             : 26100\nArchitecture      : 64 bits\nInstallé le       : 12/01/2025 09:30\nDernier démarrage : 09/11/2026 08:00\nAllumé depuis     : 2 j 2 h\nActivation        : Activé\nLicence           : Windows(R) Operating System, OEM_DM channel\n\nSécurité\n--------\nMode de démarrage      : UEFI\nSession administrateur : Non\n\nAnalyse\n-------\nDurée de l'analyse   : 4,1 s\nSource la plus lente : activation Windows (2,3 s)\n\n============================================================\nPROCESSEUR\n============================================================\n\nProcesseur\n----------\nModèle                                  : AMD Ryzen 7 5800H with Radeon Graphics\nFabricant                               : AuthenticAMD\nSocket                                  : FP6\nCœurs                                   : 8\nThreads                                 : 16\nFréquence maximale                      : 3,2 GHz\nFréquence actuelle                      : 3,2 GHz\nCache L2                                : 4 Mo\nCache L3                                : 16 Mo\nVirtualisation activée dans le firmware : Oui\nCharge                                  : 7 %\n\n============================================================\nMÉMOIRE\n============================================================\n\nSynthèse\n--------\nMémoire installée                  : 4 Go\nMémoire utilisable par Windows     : 15,9 Go\nUtilisée                           : 9,9 Go\nDisponible                         : 6 Go\nEmplacements occupés               : 1 sur 2\nCapacité maximale de la carte mère : 64 Go\n\nÉvolution possible\n------------------\nConfiguration actuelle : 4 Go installés : 1 × 4 Go ; emplacements occupés : 1 sur 2.\nMachine virtuelle : la mémoire se règle dans l'hyperviseur, pas en achetant des barrettes.\n\nBarrette 1 — M0001\n------------------\nEmplacement : M0001\nCapacité    : 4 Go\n\n============================================================\nCARTE MÈRE\n============================================================\n\nCarte mère\n----------\nFabricant       : LENOVO\nModèle          : LNVNB161216\nRévision        : SDK0T76463 WIN\nNuméro de série : [masqué]\n\nBIOS / UEFI\n-----------\nFabricant                     : LENOVO\nVersion                       : GKCN59WW\nDate                          : 14/08/2023\nNuméro de série de la machine : [masqué]\n\nZones thermiques ACPI\n---------------------\n(Source indisponible sans droits administrateur (Non pris en charge))\n\n============================================================\nGRAPHIQUES\n============================================================\n\nCarte graphique 1\n-----------------\nModèle                        : NVIDIA GeForce RTX 3060 Laptop GPU\nMémoire dédiée                : 6 Go\nVersion du pilote             : 32.0.15.6094\nDate du pilote                : 01/08/2026\nMode vidéo                    : 1920 x 1080 x 4294967296 couleurs\nFréquence de rafraîchissement : 165 Hz\n\nCarte graphique 2\n-----------------\nModèle            : Carte capée\nMémoire dédiée    : 4 Go ou plus (valeur plafonnée par Windows)\nVersion du pilote : 1.0\n\nÉcrans\n------\n(Source indisponible : Non pris en charge)\n\n============================================================\nSTOCKAGE\n============================================================\n\nDisque 1 — SAMSUNG MZVLB512HBJQ\n-------------------------------\nModèle                   : SAMSUNG MZVLB512HBJQ\nType                     : SSD\nInterface                : NVMe\nCapacité                 : 512,1 Go\nÉtat de santé            : Sain\nÉtat opérationnel        : OK\nTempérature              : 41 °C\nHeures de fonctionnement : 5120 h\nUsure                    : 3 %\nErreurs de lecture       : 0\nFirmware                 : EXF7201Q\nNuméro de série          : [masqué]\n\nDisque 2 — ST1000LM035\n----------------------\nModèle            : ST1000LM035\nType              : Disque dur (HDD)\nInterface         : SATA\nCapacité          : 1 To\nÉtat de santé     : Avertissement\nÉtat opérationnel : OK\nFirmware          : LCM2\nNuméro de série   : [masqué]\n(Compteurs de fiabilité (heures, usure, température) disponibles en session administrateur.)\n\nVolumes\n-------\nVolume C: : Système · 511 Go · 120 Go libres · NTFS\n\n============================================================\nRÉSEAU\n============================================================\n\nWi-Fi (interface virtuelle)\n---------------------------\nAdresse IPv4 : 192.168.1.x\nAdresse IPv6 : fe80::[masqué]\nPasserelle   : 192.168.1.x\nServeurs DNS : 192.168.1.x, 1.1.1.x\n\n============================================================\nAUDIO\n============================================================\n\nPériphériques audio\n-------------------\n(Source indisponible : x)\n\n============================================================\nBATTERIE\n============================================================\n\nBatterie\n--------\n(Aucune batterie détectée.)\n",
+    "fiche": "<!DOCTYPE html>\n<html lang=\"fr\"><head><meta charset=\"utf-8\"><title>Fiche d&#x27;intervention INT-20261111-1030 — POSTE-01</title><style>\n@page { size: A4; margin: 14mm 14mm 16mm; }\n* { box-sizing: border-box; }\nbody { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 10pt; color: #172333; margin: 0; background: #e9eef4; }\n.sheet { background: #fff; max-width: 210mm; margin: 12px auto; padding: 12mm 14mm; box-shadow: 0 2px 10px rgba(0,0,0,.12); }\nheader { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid #13865f; padding-bottom: 6px; }\nh1 { font-size: 17pt; margin: 0; }\n.meta { text-align: right; color: #637386; font-size: 9pt; line-height: 1.5; }\n.meta strong { color: #172333; }\nh2 { font-size: 9.5pt; text-transform: uppercase; letter-spacing: .04em; color: #13865f; margin: 10px 0 4px; }\n.parties { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 8px; }\n.box { border: 1px solid #d5dee8; border-radius: 4px; padding: 5px 9px; min-height: 40px; }\n.parties .box { min-height: 13mm; }\n.box .label { font-size: 8pt; text-transform: uppercase; color: #637386; display: block; margin-bottom: 2px; }\ntable { width: 100%; border-collapse: collapse; }\ntd { padding: 1.5px 6px; border-bottom: 1px solid #e5ebf2; vertical-align: top; font-size: 9pt; }\ntd:first-child { width: 26%; color: #637386; }\n.finding { border-left: 4px solid #13865f; padding: 2px 0 2px 8px; margin: 3px 0; break-inside: avoid; }\n.finding .chip { font-size: 7.5pt; font-weight: 700; text-transform: uppercase; margin-right: 6px; }\n.finding .detail, .finding .advice { color: #4a5a6c; font-size: 9pt; }\n.finding.fix { border-color: #c0392b; } .finding.fix .chip { color: #c0392b; }\n.finding.watch { border-color: #b87410; } .finding.watch .chip { color: #98620a; }\n.finding.info { border-color: #2766b2; } .finding.info .chip { color: #2766b2; }\n.ok-line { color: #13865f; font-size: 9pt; margin: 4px 0 0; }\n.notes { color: #2766b2; font-size: 9pt; margin: 4px 0 0; }\n.free { border: 1px solid #d5dee8; border-radius: 4px; padding: 5px 9px; white-space: pre-wrap; min-height: 10mm; }\n.free.blank { background: repeating-linear-gradient(#fff 0 6.5mm, #dfe5ec 6.5mm calc(6.5mm + 1px)); min-height: 19.5mm; }\n.signatures { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; break-inside: avoid; }\n.signatures .box { min-height: 22mm; }\nfooter { margin-top: 8px; color: #8c9bad; font-size: 7.5pt; text-align: center; }\n.toolbar { max-width: 210mm; margin: 12px auto 0; text-align: right; }\n.toolbar button { font: inherit; font-weight: 600; padding: 7px 14px; border: 0; border-radius: 4px;\n  background: #13865f; color: #fff; cursor: pointer; }\n@media print {\n  body { background: #fff; }\n  .sheet { box-shadow: none; margin: 0; padding: 0; max-width: none; }\n  .toolbar { display: none; }\n}\n</style></head>\n<body>\n<div class=\"toolbar\"><button onclick=\"window.print()\">Imprimer ou enregistrer en PDF</button></div>\n<div class=\"sheet\">\n<header>\n  <h1>Fiche d'intervention</h1>\n  <div class=\"meta\">Référence <strong>INT-20261111-1030</strong><br>Diagnostic du <strong>11/11/2026 10:30</strong></div>\n</header>\n<div class=\"parties\">\n  <div class=\"box\"><span class=\"label\">Client</span>Mme &lt;Dupont&gt;<br>06</div>\n  <div class=\"box\"><span class=\"label\">Technicien</span>Chris</div>\n</div>\n<h2>Demande du client</h2>\n<div class=\"free\">PC lent\n&amp; bruyant</div>\n<h2>Poste diagnostiqué</h2>\n<table><tr><td>Nom du poste</td><td>POSTE-01</td></tr><tr><td>Fabricant et modèle</td><td>Microsoft Corporation · Virtual Machine · Legion 5 15ACH6H</td></tr><tr><td>Numéro de série</td><td>PF3ABCDE</td></tr><tr><td>Windows</td><td>Microsoft Windows 11 Famille · 24H2 · build 26100 · Activé</td></tr><tr><td>Processeur</td><td>AMD Ryzen 7 5800H with Radeon Graphics · 8 cœurs</td></tr><tr><td>Mémoire</td><td>4 Go · 1 barrette(s)</td></tr><tr><td>Disque</td><td>SAMSUNG MZVLB512HBJQ · 512,1 Go · SSD · sain</td></tr><tr><td>Disque</td><td>ST1000LM035 · 1 To · Disque dur (HDD) · en alerte</td></tr><tr><td>Cartes graphiques</td><td>NVIDIA GeForce RTX 3060 Laptop GPU + Carte capée</td></tr><tr><td>BIOS / UEFI</td><td>GKCN59WW · 14/08/2023</td></tr></table>\n<h2>Diagnostic automatique — 1 à surveiller</h2>\n<div class=\"finding watch\"><span class=\"chip\">À surveiller</span><strong>Disque en alerte : ST1000LM035</strong><div class=\"detail\">État de santé « Avertissement » selon Windows.</div><div class=\"advice\">→ Faire une sauvegarde et contrôler les attributs SMART avec l&#x27;outil du fabricant.</div></div><p class=\"notes\">À noter : Analyse partielle sans droits administrateur</p><p class=\"ok-line\">✓ Mémoire : rien à signaler · Windows : rien à signaler · Aucun périphérique en erreur</p>\n<h2>Travaux réalisés</h2>\n<div class=\"free blank\"></div>\n<h2>Recommandations</h2>\n<div class=\"free\">- a : b</div>\n<div class=\"signatures\">\n  <div class=\"box\"><span class=\"label\">Signature du technicien</span></div>\n  <div class=\"box\"><span class=\"label\">Signature du client</span></div>\n</div>\n",
+    "diff": [
+      [
+        "Système › Ordinateur",
+        "Fabricant",
+        "LENOVO",
+        "Microsoft Corporation"
+      ],
+      [
+        "Système › Ordinateur",
+        "Modèle",
+        "82JU",
+        "Virtual Machine"
+      ],
+      [
+        "Mémoire › Synthèse",
+        "Mémoire installée",
+        "16 Go",
+        "4 Go"
+      ],
+      [
+        "Mémoire › Synthèse",
+        "Emplacements occupés",
+        "2 sur 2",
+        "1 sur 2"
+      ],
+      [
+        "Mémoire › Évolution possible",
+        "Configuration actuelle",
+        "16 Go installés : 2 × 8 Go DDR4 SO-DIMM ; emplacements occupés : 2 sur 2.",
+        "4 Go installés : 1 × 4 Go ; emplacements occupés : 1 sur 2."
+      ],
+      [
+        "Mémoire › Évolution possible",
+        "Barrettes à acheter",
+        "DDR4 SO-DIMM 3200 MT/s",
+        "—"
+      ],
+      [
+        "Mémoire › Évolution possible",
+        "Passer à 32 Go",
+        "Remplacer par 2 × 16 Go",
+        "—"
+      ],
+      [
+        "Mémoire › Évolution possible",
+        "Passer à 64 Go",
+        "Remplacer par 2 × 32 Go",
+        "—"
+      ],
+      [
+        "Mémoire › Barrette 1 — DIMM 0",
+        "Emplacement",
+        "DIMM 0",
+        "—"
+      ],
+      [
+        "Mémoire › Barrette 1 — DIMM 0",
+        "Banque",
+        "P0 CHANNEL A",
+        "—"
+      ],
+      [
+        "Mémoire › Barrette 1 — DIMM 0",
+        "Type",
+        "DDR4",
+        "—"
+      ],
+      [
+        "Mémoire › Barrette 1 — DIMM 0",
+        "Format",
+        "SO-DIMM",
+        "—"
+      ],
+      [
+        "Mémoire › Barrette 1 — DIMM 0",
+        "Capacité",
+        "8 Go",
+        "—"
+      ],
+      [
+        "Mémoire › Barrette 1 — DIMM 0",
+        "Vitesse nominale",
+        "3200 MT/s",
+        "—"
+      ],
+      [
+        "Mémoire › Barrette 1 — DIMM 0",
+        "Vitesse configurée",
+        "3200 MT/s",
+        "—"
+      ],
+      [
+        "Mémoire › Barrette 1 — DIMM 0",
+        "Fabricant",
+        "Samsung",
+        "—"
+      ],
+      [
+        "Mémoire › Barrette 1 — DIMM 0",
+        "Référence",
+        "M471A1K43DB1-CWE",
+        "—"
+      ],
+      [
+        "Mémoire › Barrette 1 — DIMM 0",
+        "Numéro de série",
+        "1234ABCD",
+        "—"
+      ],
+      [
+        "Mémoire › Barrette 2 — DIMM 1",
+        "Emplacement",
+        "DIMM 1",
+        "—"
+      ],
+      [
+        "Mémoire › Barrette 2 — DIMM 1",
+        "Banque",
+        "P0 CHANNEL B",
+        "—"
+      ],
+      [
+        "Mémoire › Barrette 2 — DIMM 1",
+        "Type",
+        "DDR4",
+        "—"
+      ],
+      [
+        "Mémoire › Barrette 2 — DIMM 1",
+        "Format",
+        "SO-DIMM",
+        "—"
+      ],
+      [
+        "Mémoire › Barrette 2 — DIMM 1",
+        "Capacité",
+        "8 Go",
+        "—"
+      ],
+      [
+        "Mémoire › Barrette 2 — DIMM 1",
+        "Vitesse nominale",
+        "3200 MT/s",
+        "—"
+      ],
+      [
+        "Mémoire › Barrette 2 — DIMM 1",
+        "Vitesse configurée",
+        "2933 MT/s",
+        "—"
+      ],
+      [
+        "Mémoire › Barrette 2 — DIMM 1",
+        "Fabricant",
+        "Mémoire Générique",
+        "—"
+      ],
+      [
+        "Mémoire › Barrette 2 — DIMM 1",
+        "Référence",
+        "X",
+        "—"
+      ],
+      [
+        "Mémoire › Barrette 2 — DIMM 1",
+        "Numéro de série",
+        "5678EFGH",
+        "—"
+      ],
+      [
+        "Graphiques › Écran",
+        "Nom",
+        "LEN156FHD",
+        "—"
+      ],
+      [
+        "Graphiques › Écran",
+        "Code fabricant",
+        "BOE",
+        "—"
+      ],
+      [
+        "Graphiques › Écran",
+        "Diagonale",
+        "15,3 pouces (34 × 19 cm)",
+        "—"
+      ],
+      [
+        "Graphiques › Écran",
+        "Année de fabrication",
+        "2020",
+        "—"
+      ],
+      [
+        "Graphiques › Écran",
+        "Numéro de série",
+        "0",
+        "—"
+      ],
+      [
+        "Réseau › Wi-Fi",
+        "Description",
+        "Intel(R) Wi-Fi 6 AX200",
+        "—"
+      ],
+      [
+        "Réseau › Wi-Fi",
+        "Adresse MAC",
+        "AA-BB-CC-DD-EE-FF",
+        "—"
+      ],
+      [
+        "Audio › Périphériques audio",
+        "Realtek(R) Audio",
+        "Realtek · OK",
+        "—"
+      ],
+      [
+        "Batterie › Batterie",
+        "Nom",
+        "L20C4PC0",
+        "—"
+      ],
+      [
+        "Batterie › Batterie",
+        "Capacité d'origine",
+        "80000 mWh",
+        "—"
+      ],
+      [
+        "Système › Sécurité",
+        "Mode de démarrage",
+        "—",
+        "UEFI"
+      ],
+      [
+        "Mémoire › Barrette 1 — M0001",
+        "Emplacement",
+        "—",
+        "M0001"
+      ],
+      [
+        "Mémoire › Barrette 1 — M0001",
+        "Capacité",
+        "—",
+        "4 Go"
+      ]
+    ],
+    "search": [
+      [
+        "Mémoire",
+        "Synthèse",
+        "Mémoire installée"
+      ],
+      [
+        "Mémoire",
+        "Synthèse",
+        "Mémoire utilisable par Windows"
+      ],
+      [
+        "Mémoire",
+        "Synthèse",
+        "Utilisée"
+      ],
+      [
+        "Mémoire",
+        "Synthèse",
+        "Disponible"
+      ],
+      [
+        "Mémoire",
+        "Synthèse",
+        "Capacité maximale de la carte mère"
+      ],
+      [
+        "Mémoire",
+        "Évolution possible",
+        "Configuration actuelle"
+      ],
+      [
+        "Mémoire",
+        "Barrette 1 — M0001",
+        "Capacité"
+      ],
+      [
+        "Graphiques",
+        "Carte graphique 1",
+        "Mémoire dédiée"
+      ],
+      [
+        "Graphiques",
+        "Carte graphique 2",
+        "Mémoire dédiée"
+      ]
+    ],
+    "reference": "INT-20261111-1030"
+  },
+  "en": {
+    "findings": [
+      [
+        "watch",
+        "Stockage",
+        "Disk warning: ST1000LM035",
+        "Health status “Warning” according to Windows.",
+        "Make a backup and check the SMART attributes with the manufacturer's tool.",
+        "Stockage"
+      ],
+      [
+        "info",
+        "Analyse",
+        "Partial scan without administrator rights",
+        "TPM, Secure Boot, BitLocker and disk reliability counters are not read.",
+        "Restart as administrator for complete findings.",
+        "Système"
+      ],
+      [
+        "ok",
+        "Mémoire",
+        "Memory: nothing to report",
+        "4 GB · 1 module(s)",
+        "",
+        "Mémoire"
+      ],
+      [
+        "ok",
+        "Windows",
+        "Windows: nothing to report",
+        "Microsoft Windows 11 Famille",
+        "",
+        "Système"
+      ],
+      [
+        "ok",
+        "Pilotes",
+        "No device in error",
+        "No yellow warning sign in Device Manager.",
+        "",
+        "Système"
+      ]
+    ],
+    "summary": "1 to watch",
+    "pages": {
+      "Système": [
+        [
+          "Computer",
+          "",
+          "",
+          [
+            [
+              "Computer name",
+              "POSTE-01",
+              false
+            ],
+            [
+              "Manufacturer",
+              "Microsoft Corporation",
+              false
+            ],
+            [
+              "Model",
+              "Virtual Machine",
+              false
+            ],
+            [
+              "Family",
+              "Legion 5 15ACH6H",
+              false
+            ],
+            [
+              "System type",
+              "x64-based PC",
+              false
+            ],
+            [
+              "Hypervisor detected",
+              "Yes",
+              false
+            ]
+          ]
+        ],
+        [
+          "Windows",
+          "",
+          "",
+          [
+            [
+              "Edition",
+              "Microsoft Windows 11 Famille",
+              false
+            ],
+            [
+              "Version",
+              "24H2",
+              false
+            ],
+            [
+              "Version number",
+              "10.0.26100",
+              false
+            ],
+            [
+              "Build",
+              "26100",
+              false
+            ],
+            [
+              "Architecture",
+              "64 bits",
+              false
+            ],
+            [
+              "Installed on",
+              "2025-01-12 09:30",
+              false
+            ],
+            [
+              "Last boot",
+              "2026-11-09 08:00",
+              true
+            ],
+            [
+              "Up for",
+              "2 d 2 h",
+              true
+            ],
+            [
+              "Activation",
+              "Activated",
+              false
+            ],
+            [
+              "License",
+              "Windows(R) Operating System, OEM_DM channel",
+              false
+            ]
+          ]
+        ],
+        [
+          "Security",
+          "",
+          "",
+          [
+            [
+              "Boot mode",
+              "UEFI",
+              false
+            ],
+            [
+              "Administrator session",
+              "No",
+              false
+            ]
+          ]
+        ],
+        [
+          "Scan",
+          "",
+          "",
+          [
+            [
+              "Scan duration",
+              "4.1 s",
+              true
+            ],
+            [
+              "Slowest source",
+              "Windows activation (2.3 s)",
+              true
+            ]
+          ]
+        ]
+      ],
+      "Processeur": [
+        [
+          "Processor",
+          "",
+          "",
+          [
+            [
+              "Model",
+              "AMD Ryzen 7 5800H with Radeon Graphics",
+              false
+            ],
+            [
+              "Manufacturer",
+              "AuthenticAMD",
+              false
+            ],
+            [
+              "Socket",
+              "FP6",
+              false
+            ],
+            [
+              "Cores",
+              "8",
+              false
+            ],
+            [
+              "Threads",
+              "16",
+              false
+            ],
+            [
+              "Maximum frequency",
+              "3.2 GHz",
+              false
+            ],
+            [
+              "Current frequency",
+              "3.2 GHz",
+              true
+            ],
+            [
+              "L2 cache",
+              "4 MB",
+              false
+            ],
+            [
+              "L3 cache",
+              "16 MB",
+              false
+            ],
+            [
+              "Virtualization enabled in firmware",
+              "Yes",
+              false
+            ],
+            [
+              "Load",
+              "7%",
+              true
+            ]
+          ]
+        ]
+      ],
+      "Mémoire": [
+        [
+          "Summary",
+          "",
+          "",
+          [
+            [
+              "Installed memory",
+              "4 GB",
+              false
+            ],
+            [
+              "Memory usable by Windows",
+              "15.9 GB",
+              false
+            ],
+            [
+              "In use",
+              "9.9 GB",
+              true
+            ],
+            [
+              "Available",
+              "6 GB",
+              true
+            ],
+            [
+              "Slots used",
+              "1 of 2",
+              false
+            ],
+            [
+              "Motherboard maximum capacity",
+              "64 GB",
+              false
+            ]
+          ]
+        ],
+        [
+          "Possible upgrade",
+          "",
+          "Virtual machine: memory is set in the hypervisor, not by buying modules.",
+          [
+            [
+              "Current configuration",
+              "4 GB installed: 1 × 4 GB; slots used: 1 of 2.",
+              false
+            ]
+          ]
+        ],
+        [
+          "Module 1 — M0001",
+          "",
+          "",
+          [
+            [
+              "Location",
+              "M0001",
+              false
+            ],
+            [
+              "Capacity",
+              "4 GB",
+              false
+            ]
+          ]
+        ]
+      ],
+      "Carte mère": [
+        [
+          "Motherboard",
+          "",
+          "",
+          [
+            [
+              "Manufacturer",
+              "LENOVO",
+              false
+            ],
+            [
+              "Model",
+              "LNVNB161216",
+              false
+            ],
+            [
+              "Revision",
+              "SDK0T76463 WIN",
+              false
+            ],
+            [
+              "Serial number",
+              "PF3ABCDE",
+              false
+            ]
+          ]
+        ],
+        [
+          "BIOS / UEFI",
+          "",
+          "",
+          [
+            [
+              "Manufacturer",
+              "LENOVO",
+              false
+            ],
+            [
+              "Version",
+              "GKCN59WW",
+              false
+            ],
+            [
+              "Date",
+              "2023-08-14",
+              false
+            ],
+            [
+              "Machine serial number",
+              "PF3ABCDE",
+              false
+            ]
+          ]
+        ],
+        [
+          "ACPI thermal zones",
+          "Source unavailable without administrator rights (Non pris en charge)",
+          "",
+          []
+        ]
+      ],
+      "Graphiques": [
+        [
+          "Graphics card 1",
+          "",
+          "",
+          [
+            [
+              "Model",
+              "NVIDIA GeForce RTX 3060 Laptop GPU",
+              false
+            ],
+            [
+              "Dedicated memory",
+              "6 GB",
+              false
+            ],
+            [
+              "Driver version",
+              "32.0.15.6094",
+              false
+            ],
+            [
+              "Driver date",
+              "2026-08-01",
+              false
+            ],
+            [
+              "Video mode",
+              "1920 x 1080 x 4294967296 couleurs",
+              true
+            ],
+            [
+              "Refresh rate",
+              "165 Hz",
+              true
+            ]
+          ]
+        ],
+        [
+          "Graphics card 2",
+          "",
+          "",
+          [
+            [
+              "Model",
+              "Carte capée",
+              false
+            ],
+            [
+              "Dedicated memory",
+              "4 GB or more (value capped by Windows)",
+              false
+            ],
+            [
+              "Driver version",
+              "1.0",
+              false
+            ]
+          ]
+        ],
+        [
+          "Displays",
+          "Source unavailable: Non pris en charge",
+          "",
+          []
+        ]
+      ],
+      "Stockage": [
+        [
+          "Disk 1 — SAMSUNG MZVLB512HBJQ",
+          "",
+          "",
+          [
+            [
+              "Model",
+              "SAMSUNG MZVLB512HBJQ",
+              false
+            ],
+            [
+              "Type",
+              "SSD",
+              false
+            ],
+            [
+              "Interface",
+              "NVMe",
+              false
+            ],
+            [
+              "Capacity",
+              "512.1 GB",
+              false
+            ],
+            [
+              "Health status",
+              "Healthy",
+              false
+            ],
+            [
+              "Operational status",
+              "OK",
+              false
+            ],
+            [
+              "Temperature",
+              "41 °C",
+              true
+            ],
+            [
+              "Power-on hours",
+              "5120 h",
+              true
+            ],
+            [
+              "Wear",
+              "3%",
+              true
+            ],
+            [
+              "Read errors",
+              "0",
+              true
+            ],
+            [
+              "Firmware",
+              "EXF7201Q",
+              false
+            ],
+            [
+              "Serial number",
+              "S4EWNX0R",
+              false
+            ]
+          ]
+        ],
+        [
+          "Disk 2 — ST1000LM035",
+          "Reliability counters (hours, wear, temperature) are available in an administrator session.",
+          "",
+          [
+            [
+              "Model",
+              "ST1000LM035",
+              false
+            ],
+            [
+              "Type",
+              "Hard disk (HDD)",
+              false
+            ],
+            [
+              "Interface",
+              "SATA",
+              false
+            ],
+            [
+              "Capacity",
+              "1 TB",
+              false
+            ],
+            [
+              "Health status",
+              "Warning",
+              false
+            ],
+            [
+              "Operational status",
+              "OK",
+              false
+            ],
+            [
+              "Firmware",
+              "LCM2",
+              false
+            ],
+            [
+              "Serial number",
+              "WL1ABCDE",
+              false
+            ]
+          ]
+        ],
+        [
+          "Volumes",
+          "",
+          "",
+          [
+            [
+              "Volume C:",
+              "Système · 511 GB · 120 GB free · NTFS",
+              true
+            ]
+          ]
+        ]
+      ],
+      "Réseau": [
+        [
+          "Wi-Fi (virtual interface)",
+          "",
+          "",
+          [
+            [
+              "IPv4 address",
+              "192.168.1.42",
+              true
+            ],
+            [
+              "IPv6 address",
+              "fe80::1",
+              true
+            ],
+            [
+              "Gateway",
+              "192.168.1.1",
+              true
+            ],
+            [
+              "DNS servers",
+              "192.168.1.1, 1.1.1.1",
+              true
+            ]
+          ]
+        ]
+      ],
+      "Audio": [
+        [
+          "Audio devices",
+          "Source unavailable: x",
+          "",
+          []
+        ]
+      ],
+      "Batterie": [
+        [
+          "Battery",
+          "No battery detected.",
+          "",
+          []
+        ]
+      ]
+    },
+    "headings": {
+      "Système": [
+        "Microsoft Corporation Virtual Machine",
+        "Microsoft Windows 11 Famille · 24H2"
+      ],
+      "Processeur": [
+        "AMD Ryzen 7 5800H with Radeon Graphics",
+        "8 cores · 16 threads"
+      ],
+      "Mémoire": [
+        "4 GB",
+        "1 of 2 slot(s) used"
+      ],
+      "Carte mère": [
+        "LENOVO LNVNB161216",
+        "BIOS GKCN59WW"
+      ],
+      "Graphiques": [
+        "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "2 adapter(s) · 0 display(s)"
+      ],
+      "Stockage": [
+        "1.5 TB of storage",
+        "2 disk(s) · 1 volume(s)"
+      ],
+      "Réseau": [
+        "Not detected",
+        "0 network adapter(s)"
+      ],
+      "Audio": [
+        "Audio",
+        ""
+      ],
+      "Batterie": [
+        "On AC power",
+        ""
+      ]
+    },
+    "chips": {
+      "ram": [
+        "J1 · MEMORY",
+        "4 GB",
+        [
+          "1 × 4 GB"
+        ],
+        "",
+        "ok",
+        "Mémoire"
+      ],
+      "disks": [
+        "J2 · STORAGE",
+        "1.5 TB",
+        [
+          "SSD 512.1 GB + HDD 1 TB"
+        ],
+        "Disk warning: ST1000LM035",
+        "watch",
+        "Stockage"
+      ],
+      "gpu": [
+        "U2 · GRAPHICS",
+        "RTX 3060 Laptop",
+        [
+          "6 GB · driver dated 2026-08-01"
+        ],
+        "",
+        "ok",
+        "Graphiques"
+      ],
+      "net": [
+        "J3 · NETWORK",
+        "Not detected",
+        [],
+        "",
+        null,
+        "Réseau"
+      ],
+      "battery": [
+        "BT1 · BATTERY",
+        "On AC power",
+        [],
+        "",
+        null,
+        "Batterie"
+      ],
+      "bios": [
+        "U3 · BIOS",
+        "GKCN59WW",
+        [],
+        "",
+        "ok",
+        "Carte mère"
+      ],
+      "cpu": [
+        "U1 · PROCESSOR",
+        "AMD Ryzen 7 5800H",
+        [
+          "8 cores · 16 threads",
+          "3.2 GHz max."
+        ],
+        "",
+        "ok",
+        "Processeur"
+      ]
+    },
+    "labels": [
+      "PCB · LENOVO LNVNB161216",
+      "REV SDK0T76463 WIN"
+    ],
+    "sticks": [
+      [
+        "M0001",
+        "—",
+        "4 GB",
+        false
+      ]
+    ],
+    "table": [
+      [
+        "Property",
+        "M0001"
+      ],
+      [
+        [
+          "Capacity",
+          "4 GB"
+        ]
+      ]
+    ],
+    "routes": [],
+    "text": "ATLAS PC MONITOR — SYSTEM REPORT FOR POSTE-01\nGenerated on 2026-11-11 10:30 · Atlas PC Monitor 1.4.0\n\n============================================================\nFINDINGS — 1 TO WATCH\n============================================================\n\n[To watch] Disk warning: ST1000LM035\n    Health status “Warning” according to Windows.\n    → Make a backup and check the SMART attributes with the manufacturer's tool.\n\n[To note] Partial scan without administrator rights\n    TPM, Secure Boot, BitLocker and disk reliability counters are not read.\n    → Restart as administrator for complete findings.\n\n[OK] Memory: nothing to report\n    4 GB · 1 module(s)\n\n[OK] Windows: nothing to report\n    Microsoft Windows 11 Famille\n\n[OK] No device in error\n    No yellow warning sign in Device Manager.\n\n============================================================\nSYSTEM\n============================================================\n\nComputer\n--------\nComputer name       : POSTE-01\nManufacturer        : Microsoft Corporation\nModel               : Virtual Machine\nFamily              : Legion 5 15ACH6H\nSystem type         : x64-based PC\nHypervisor detected : Yes\n\nWindows\n-------\nEdition        : Microsoft Windows 11 Famille\nVersion        : 24H2\nVersion number : 10.0.26100\nBuild          : 26100\nArchitecture   : 64 bits\nInstalled on   : 2025-01-12 09:30\nLast boot      : 2026-11-09 08:00\nUp for         : 2 d 2 h\nActivation     : Activated\nLicense        : Windows(R) Operating System, OEM_DM channel\n\nSecurity\n--------\nBoot mode             : UEFI\nAdministrator session : No\n\nScan\n----\nScan duration  : 4.1 s\nSlowest source : Windows activation (2.3 s)\n\n============================================================\nPROCESSOR\n============================================================\n\nProcessor\n---------\nModel                              : AMD Ryzen 7 5800H with Radeon Graphics\nManufacturer                       : AuthenticAMD\nSocket                             : FP6\nCores                              : 8\nThreads                            : 16\nMaximum frequency                  : 3.2 GHz\nCurrent frequency                  : 3.2 GHz\nL2 cache                           : 4 MB\nL3 cache                           : 16 MB\nVirtualization enabled in firmware : Yes\nLoad                               : 7%\n\n============================================================\nMEMORY\n============================================================\n\nSummary\n-------\nInstalled memory             : 4 GB\nMemory usable by Windows     : 15.9 GB\nIn use                       : 9.9 GB\nAvailable                    : 6 GB\nSlots used                   : 1 of 2\nMotherboard maximum capacity : 64 GB\n\nPossible upgrade\n----------------\nCurrent configuration : 4 GB installed: 1 × 4 GB; slots used: 1 of 2.\nVirtual machine: memory is set in the hypervisor, not by buying modules.\n\nModule 1 — M0001\n----------------\nLocation : M0001\nCapacity : 4 GB\n\n============================================================\nMOTHERBOARD\n============================================================\n\nMotherboard\n-----------\nManufacturer  : LENOVO\nModel         : LNVNB161216\nRevision      : SDK0T76463 WIN\nSerial number : PF3ABCDE\n\nBIOS / UEFI\n-----------\nManufacturer          : LENOVO\nVersion               : GKCN59WW\nDate                  : 2023-08-14\nMachine serial number : PF3ABCDE\n\nACPI thermal zones\n------------------\n(Source unavailable without administrator rights (Non pris en charge))\n\n============================================================\nGRAPHICS\n============================================================\n\nGraphics card 1\n---------------\nModel            : NVIDIA GeForce RTX 3060 Laptop GPU\nDedicated memory : 6 GB\nDriver version   : 32.0.15.6094\nDriver date      : 2026-08-01\nVideo mode       : 1920 x 1080 x 4294967296 couleurs\nRefresh rate     : 165 Hz\n\nGraphics card 2\n---------------\nModel            : Carte capée\nDedicated memory : 4 GB or more (value capped by Windows)\nDriver version   : 1.0\n\nDisplays\n--------\n(Source unavailable: Non pris en charge)\n\n============================================================\nSTORAGE\n============================================================\n\nDisk 1 — SAMSUNG MZVLB512HBJQ\n-----------------------------\nModel              : SAMSUNG MZVLB512HBJQ\nType               : SSD\nInterface          : NVMe\nCapacity           : 512.1 GB\nHealth status      : Healthy\nOperational status : OK\nTemperature        : 41 °C\nPower-on hours     : 5120 h\nWear               : 3%\nRead errors        : 0\nFirmware           : EXF7201Q\nSerial number      : S4EWNX0R\n\nDisk 2 — ST1000LM035\n--------------------\nModel              : ST1000LM035\nType               : Hard disk (HDD)\nInterface          : SATA\nCapacity           : 1 TB\nHealth status      : Warning\nOperational status : OK\nFirmware           : LCM2\nSerial number      : WL1ABCDE\n(Reliability counters (hours, wear, temperature) are available in an administrator session.)\n\nVolumes\n-------\nVolume C: : Système · 511 GB · 120 GB free · NTFS\n\n============================================================\nNETWORK\n============================================================\n\nWi-Fi (virtual interface)\n-------------------------\nIPv4 address : 192.168.1.42\nIPv6 address : fe80::1\nGateway      : 192.168.1.1\nDNS servers  : 192.168.1.1, 1.1.1.1\n\n============================================================\nAUDIO\n============================================================\n\nAudio devices\n-------------\n(Source unavailable: x)\n\n============================================================\nBATTERY\n============================================================\n\nBattery\n-------\n(No battery detected.)\n",
+    "html": "<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><title>Atlas PC Monitor — system report for POSTE-01</title><style>body{font-family:'Segoe UI',system-ui,sans-serif;margin:2rem auto;max-width:60rem;padding:0 1rem;color:#172333;background:#f3f6fa}h1{font-size:1.5rem;margin-bottom:.2rem}h2{margin-top:2rem;border-bottom:2px solid #13865f;padding-bottom:.3rem}h3{margin:1.2rem 0 .4rem;font-size:1rem}p.meta,p.note{color:#637386}table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #d5dee8}td{padding:.45rem .8rem;border-top:1px solid #e5ebf2;vertical-align:top}td:first-child{width:38%;color:#637386}.finding{background:#fff;border:1px solid #d5dee8;border-left:5px solid #13865f;padding:.6rem .9rem;margin:.5rem 0;break-inside:avoid}.finding p{margin:.3rem 0}.finding .advice{color:#637386}.chip{font-size:.75rem;font-weight:700;text-transform:uppercase;margin-right:.6rem}.finding.fix{border-left-color:#c0392b}.finding.fix .chip{color:#c0392b}.finding.watch{border-left-color:#b87410}.finding.watch .chip{color:#98620a}.finding.info{border-left-color:#2766b2}.finding.info .chip{color:#2766b2}.finding.ok{border-left-color:#13865f}.finding.ok .chip{color:#13865f}@media print{body{background:#fff;margin:0}}</style></head><body>\n<h1>Atlas PC Monitor — system report for POSTE-01</h1><p class=\"meta\">Generated on 2026-11-11 10:30 · Atlas PC Monitor 1.4.0</p>\n<h2>Findings — 1 to watch</h2><div class=\"findings\">\n<div class=\"finding watch\"><span class=\"chip\">To watch</span><strong>Disk warning: ST1000LM035</strong><p>Health status “Warning” according to Windows.</p><p class=\"advice\">→ Make a backup and check the SMART attributes with the manufacturer&#x27;s tool.</p></div>\n<div class=\"finding info\"><span class=\"chip\">To note</span><strong>Partial scan without administrator rights</strong><p>TPM, Secure Boot, BitLocker and disk reliability counters are not read.</p><p class=\"advice\">→ Restart as administrator for complete findings.</p></div>\n<div class=\"finding ok\"><span class=\"chip\">OK</span><strong>Memory: nothing to report</strong><p>4 GB · 1 module(s)</p></div>\n<div class=\"finding ok\"><span class=\"chip\">OK</span><strong>Windows: nothing to report</strong><p>Microsoft Windows 11 Famille</p></div>\n<div class=\"finding ok\"><span class=\"chip\">OK</span><strong>No device in error</strong><p>No yellow warning sign in Device Manager.</p></div>\n</div>\n<h2>System</h2>\n<h3>Computer</h3>\n<table><tr><td>Computer name</td><td>POSTE-01</td></tr><tr><td>Manufacturer</td><td>Microsoft Corporation</td></tr><tr><td>Model</td><td>Virtual Machine</td></tr><tr><td>Family</td><td>Legion 5 15ACH6H</td></tr><tr><td>System type</td><td>x64-based PC</td></tr><tr><td>Hypervisor detected</td><td>Yes</td></tr></table>\n<h3>Windows</h3>\n<table><tr><td>Edition</td><td>Microsoft Windows 11 Famille</td></tr><tr><td>Version</td><td>24H2</td></tr><tr><td>Version number</td><td>10.0.26100</td></tr><tr><td>Build</td><td>26100</td></tr><tr><td>Architecture</td><td>64 bits</td></tr><tr><td>Installed on</td><td>2025-01-12 09:30</td></tr><tr><td>Last boot</td><td>2026-11-09 08:00</td></tr><tr><td>Up for</td><td>2 d 2 h</td></tr><tr><td>Activation</td><td>Activated</td></tr><tr><td>License</td><td>Windows(R) Operating System, OEM_DM channel</td></tr></table>\n<h3>Security</h3>\n<table><tr><td>Boot mode</td><td>UEFI</td></tr><tr><td>Administrator session</td><td>No</td></tr></table>\n<h3>Scan</h3>\n<table><tr><td>Scan duration</td><td>4.1 s</td></tr><tr><td>Slowest source</td><td>Windows activation (2.3 s)</td></tr></table>\n<h2>Processor</h2>\n<h3>Processor</h3>\n<table><tr><td>Model</td><td>AMD Ryzen 7 5800H with Radeon Graphics</td></tr><tr><td>Manufacturer</td><td>AuthenticAMD</td></tr><tr><td>Socket</td><td>FP6</td></tr><tr><td>Cores</td><td>8</td></tr><tr><td>Threads</td><td>16</td></tr><tr><td>Maximum frequency</td><td>3.2 GHz</td></tr><tr><td>Current frequency</td><td>3.2 GHz</td></tr><tr><td>L2 cache</td><td>4 MB</td></tr><tr><td>L3 cache</td><td>16 MB</td></tr><tr><td>Virtualization enabled in firmware</td><td>Yes</td></tr><tr><td>Load</td><td>7%</td></tr></table>\n<h2>Memory</h2>\n<h3>Summary</h3>\n<table><tr><td>Installed memory</td><td>4 GB</td></tr><tr><td>Memory usable by Windows</td><td>15.9 GB</td></tr><tr><td>In use</td><td>9.9 GB</td></tr><tr><td>Available</td><td>6 GB</td></tr><tr><td>Slots used</td><td>1 of 2</td></tr><tr><td>Motherboard maximum capacity</td><td>64 GB</td></tr></table>\n<h3>Possible upgrade</h3>\n<table><tr><td>Current configuration</td><td>4 GB installed: 1 × 4 GB; slots used: 1 of 2.</td></tr></table>\n<p class=\"meta\">Virtual machine: memory is set in the hypervisor, not by buying modules.</p>\n<h3>Module 1 — M0001</h3>\n<table><tr><td>Location</td><td>M0001</td></tr><tr><td>Capacity</td><td>4 GB</td></tr></table>\n<h2>Motherboard</h2>\n<h3>Motherboard</h3>\n<table><tr><td>Manufacturer</td><td>LENOVO</td></tr><tr><td>Model</td><td>LNVNB161216</td></tr><tr><td>Revision</td><td>SDK0T76463 WIN</td></tr><tr><td>Serial number</td><td>PF3ABCDE</td></tr></table>\n<h3>BIOS / UEFI</h3>\n<table><tr><td>Manufacturer</td><td>LENOVO</td></tr><tr><td>Version</td><td>GKCN59WW</td></tr><tr><td>Date</td><td>2023-08-14</td></tr><tr><td>Machine serial number</td><td>PF3ABCDE</td></tr></table>\n<h3>ACPI thermal zones</h3>\n<p class=\"note\">Source unavailable without administrator rights (Non pris en charge)</p>\n<h2>Graphics</h2>\n<h3>Graphics card 1</h3>\n<table><tr><td>Model</td><td>NVIDIA GeForce RTX 3060 Laptop GPU</td></tr><tr><td>Dedicated memory</td><td>6 GB</td></tr><tr><td>Driver version</td><td>32.0.15.6094</td></tr><tr><td>Driver date</td><td>2026-08-01</td></tr><tr><td>Video mode</td><td>1920 x 1080 x 4294967296 couleurs</td></tr><tr><td>Refresh rate</td><td>165 Hz</td></tr></table>\n<h3>Graphics card 2</h3>\n<table><tr><td>Model</td><td>Carte capée</td></tr><tr><td>Dedicated memory</td><td>4 GB or more (value capped by Windows)</td></tr><tr><td>Driver version</td><td>1.0</td></tr></table>\n<h3>Displays</h3>\n<p class=\"note\">Source unavailable: Non pris en charge</p>\n<h2>Storage</h2>\n<h3>Disk 1 — SAMSUNG MZVLB512HBJQ</h3>\n<table><tr><td>Model</td><td>SAMSUNG MZVLB512HBJQ</td></tr><tr><td>Type</td><td>SSD</td></tr><tr><td>Interface</td><td>NVMe</td></tr><tr><td>Capacity</td><td>512.1 GB</td></tr><tr><td>Health status</td><td>Healthy</td></tr><tr><td>Operational status</td><td>OK</td></tr><tr><td>Temperature</td><td>41 °C</td></tr><tr><td>Power-on hours</td><td>5120 h</td></tr><tr><td>Wear</td><td>3%</td></tr><tr><td>Read errors</td><td>0</td></tr><tr><td>Firmware</td><td>EXF7201Q</td></tr><tr><td>Serial number</td><td>S4EWNX0R</td></tr></table>\n<h3>Disk 2 — ST1000LM035</h3>\n<table><tr><td>Model</td><td>ST1000LM035</td></tr><tr><td>Type</td><td>Hard disk (HDD)</td></tr><tr><td>Interface</td><td>SATA</td></tr><tr><td>Capacity</td><td>1 TB</td></tr><tr><td>Health status</td><td>Warning</td></tr><tr><td>Operational status</td><td>OK</td></tr><tr><td>Firmware</td><td>LCM2</td></tr><tr><td>Serial number</td><td>WL1ABCDE</td></tr></table>\n<p class=\"note\">Reliability counters (hours, wear, temperature) are available in an administrator session.</p>\n<h3>Volumes</h3>\n<table><tr><td>Volume C:</td><td>Système · 511 GB · 120 GB free · NTFS</td></tr></table>\n<h2>Network</h2>\n<h3>Wi-Fi (virtual interface)</h3>\n<table><tr><td>IPv4 address</td><td>192.168.1.42</td></tr><tr><td>IPv6 address</td><td>fe80::1</td></tr><tr><td>Gateway</td><td>192.168.1.1</td></tr><tr><td>DNS servers</td><td>192.168.1.1, 1.1.1.1</td></tr></table>\n<h2>Audio</h2>\n<h3>Audio devices</h3>\n<p class=\"note\">Source unavailable: x</p>\n<h2>Battery</h2>\n<h3>Battery</h3>\n<p class=\"note\">No battery detected.</p>\n</body></html>\n",
+    "json": "{\n  \"atlas_version\": \"1.4.0\",\n  \"captured_at\": \"2026-11-11T10:30:00+01:00\",\n  \"system\": {\n    \"computer\": \"POSTE-01\",\n    \"platform\": \"Windows-11\",\n    \"architecture\": \"AMD64\"\n  },\n  \"admin\": false,\n  \"machine\": {\n    \"Manufacturer\": \"Microsoft Corporation\",\n    \"Model\": \"Virtual Machine\",\n    \"SystemFamily\": \"Legion 5 15ACH6H\",\n    \"SystemType\": \"x64-based PC\",\n    \"TotalPhysicalMemory\": 17089869184,\n    \"HypervisorPresent\": true,\n    \"PartOfDomain\": false,\n    \"Domain\": \"WORKGROUP\"\n  },\n  \"bios\": {\n    \"Manufacturer\": \"LENOVO\",\n    \"Version\": \"GKCN59WW\",\n    \"ReleaseDate\": \"2023-08-14\",\n    \"SerialNumber\": \"PF3ABCDE\"\n  },\n  \"secureboot\": {},\n  \"os\": {\n    \"Caption\": \"Microsoft Windows 11 Famille\",\n    \"Version\": \"10.0.26100\",\n    \"BuildNumber\": \"26100\",\n    \"DisplayVersion\": \"24H2\",\n    \"OSArchitecture\": \"64 bits\",\n    \"TotalVisibleMemorySize\": 16689325,\n    \"FreePhysicalMemory\": 6291456,\n    \"InstallDate\": \"2025-01-12T09:30:00\",\n    \"LastBootUpTime\": \"2026-11-09T08:00:00\",\n    \"FirmwareType\": \"UEFI\"\n  },\n  \"board\": {\n    \"Manufacturer\": \"LENOVO\",\n    \"Product\": \"LNVNB161216\",\n    \"Version\": \"SDK0T76463 WIN\",\n    \"SerialNumber\": \"PF3ABCDE\"\n  },\n  \"memoryarray\": {\n    \"MemoryDevices\": 2,\n    \"MaxCapacity\": 67108864\n  },\n  \"tpm\": {},\n  \"cpu\": [\n    {\n      \"Name\": \"AMD Ryzen 7 5800H with Radeon Graphics\",\n      \"Manufacturer\": \"AuthenticAMD\",\n      \"NumberOfCores\": 8,\n      \"NumberOfLogicalProcessors\": 16,\n      \"MaxClockSpeed\": 3201,\n      \"CurrentClockSpeed\": 3201,\n      \"SocketDesignation\": \"FP6\",\n      \"L2CacheSize\": 4096,\n      \"L3CacheSize\": 16384,\n      \"VirtualizationFirmwareEnabled\": true,\n      \"LoadPercentage\": 7\n    }\n  ],\n  \"ram\": [\n    {\n      \"Capacity\": 4294967296,\n      \"SMBIOSMemoryType\": 0,\n      \"FormFactor\": 0,\n      \"DeviceLocator\": \"M0001\"\n    }\n  ],\n  \"gpu\": [\n    {\n      \"Name\": \"NVIDIA GeForce RTX 3060 Laptop GPU\",\n      \"VRAM\": 6442450944,\n      \"VRAMSource\": \"registre\",\n      \"DriverVersion\": \"32.0.15.6094\",\n      \"DriverDate\": \"2026-08-01\",\n      \"VideoModeDescription\": \"1920 x 1080 x 4294967296 couleurs\",\n      \"RefreshRate\": 165\n    },\n    {\n      \"Name\": \"Carte capée\",\n      \"VRAM\": 4293918720,\n      \"VRAMSource\": \"AdapterRAM\",\n      \"DriverVersion\": \"1.0\"\n    }\n  ],\n  \"disks\": [\n    {\n      \"Model\": \"SAMSUNG MZVLB512HBJQ\",\n      \"MediaType\": \"SSD\",\n      \"BusType\": \"NVMe\",\n      \"Size\": 512110190592,\n      \"Health\": \"Healthy\",\n      \"Status\": \"OK\",\n      \"SerialNumber\": \"S4EWNX0R\",\n      \"Firmware\": \"EXF7201Q\",\n      \"Temperature\": 41,\n      \"PowerOnHours\": 5120,\n      \"Wear\": 3,\n      \"ReadErrors\": 0\n    },\n    {\n      \"Model\": \"ST1000LM035\",\n      \"MediaType\": \"3\",\n      \"BusType\": \"11\",\n      \"Size\": 1000204886016,\n      \"Health\": \"Warning\",\n      \"Status\": \"OK\",\n      \"SerialNumber\": \"WL1ABCDE\",\n      \"Firmware\": \"LCM2\",\n      \"Temperature\": null,\n      \"PowerOnHours\": null,\n      \"Wear\": null,\n      \"ReadErrors\": null\n    }\n  ],\n  \"volumes\": [\n    {\n      \"DeviceID\": \"C:\",\n      \"VolumeName\": \"Système\",\n      \"FileSystem\": \"NTFS\",\n      \"Size\": 511000000000,\n      \"FreeSpace\": 120000000000\n    }\n  ],\n  \"bitlocker\": [],\n  \"adapters\": [],\n  \"network\": [\n    {\n      \"Name\": \"Wi-Fi\",\n      \"IPv4\": \"192.168.1.42\",\n      \"IPv6\": \"fe80::1\",\n      \"Gateway\": \"192.168.1.1\",\n      \"DNS\": \"192.168.1.1, 1.1.1.1\"\n    }\n  ],\n  \"temperatures\": [],\n  \"battery\": [],\n  \"monitors\": [],\n  \"audio\": [],\n  \"license\": [\n    {\n      \"Name\": \"Windows(R), Core edition\",\n      \"Description\": \"Windows(R) Operating System, OEM_DM channel\",\n      \"LicenseStatus\": 1\n    }\n  ],\n  \"pnp\": [],\n  \"errors\": {\n    \"temperatures\": \"Non pris en charge\",\n    \"audio\": \"x\",\n    \"monitors\": \"Non pris en charge\"\n  },\n  \"memory\": {\n    \"installed\": 4294967296,\n    \"total\": 17089868800,\n    \"free\": 6442450944,\n    \"used\": 10647417856,\n    \"percent\": 62\n  },\n  \"scan_seconds\": 4.12,\n  \"timings\": {\n    \"machine\": 120,\n    \"os\": 210,\n    \"disks\": 900,\n    \"license\": 2300,\n    \"cpu\": 80\n  },\n  \"powershell_ms\": 4100\n}",
+    "shared": {
+      "atlas_version": "1.4.0",
+      "captured_at": "2026-11-11T10:30:00+01:00",
+      "system": {
+        "computer": "HIDDEN-PC",
+        "platform": "Windows-11",
+        "architecture": "AMD64"
+      },
+      "admin": false,
+      "machine": {
+        "Manufacturer": "Microsoft Corporation",
+        "Model": "Virtual Machine",
+        "SystemFamily": "Legion 5 15ACH6H",
+        "SystemType": "x64-based PC",
+        "TotalPhysicalMemory": 17089869184,
+        "HypervisorPresent": true,
+        "PartOfDomain": false,
+        "Domain": "WORKGROUP"
+      },
+      "bios": {
+        "Manufacturer": "LENOVO",
+        "Version": "GKCN59WW",
+        "ReleaseDate": "2023-08-14",
+        "SerialNumber": "[hidden]"
+      },
+      "secureboot": {},
+      "os": {
+        "Caption": "Microsoft Windows 11 Famille",
+        "Version": "10.0.26100",
+        "BuildNumber": "26100",
+        "DisplayVersion": "24H2",
+        "OSArchitecture": "64 bits",
+        "TotalVisibleMemorySize": 16689325,
+        "FreePhysicalMemory": 6291456,
+        "InstallDate": "2025-01-12T09:30:00",
+        "LastBootUpTime": "2026-11-09T08:00:00",
+        "FirmwareType": "UEFI"
+      },
+      "board": {
+        "Manufacturer": "LENOVO",
+        "Product": "LNVNB161216",
+        "Version": "SDK0T76463 WIN",
+        "SerialNumber": "[hidden]"
+      },
+      "memoryarray": {
+        "MemoryDevices": 2,
+        "MaxCapacity": 67108864
+      },
+      "tpm": {},
+      "cpu": [
+        {
+          "Name": "AMD Ryzen 7 5800H with Radeon Graphics",
+          "Manufacturer": "AuthenticAMD",
+          "NumberOfCores": 8,
+          "NumberOfLogicalProcessors": 16,
+          "MaxClockSpeed": 3201,
+          "CurrentClockSpeed": 3201,
+          "SocketDesignation": "FP6",
+          "L2CacheSize": 4096,
+          "L3CacheSize": 16384,
+          "VirtualizationFirmwareEnabled": true,
+          "LoadPercentage": 7
+        }
+      ],
+      "ram": [
+        {
+          "Capacity": 4294967296,
+          "SMBIOSMemoryType": 0,
+          "FormFactor": 0,
+          "DeviceLocator": "M0001"
+        }
+      ],
+      "gpu": [
+        {
+          "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+          "VRAM": 6442450944,
+          "VRAMSource": "registre",
+          "DriverVersion": "32.0.15.6094",
+          "DriverDate": "2026-08-01",
+          "VideoModeDescription": "1920 x 1080 x 4294967296 couleurs",
+          "RefreshRate": 165
+        },
+        {
+          "Name": "Carte capée",
+          "VRAM": 4293918720,
+          "VRAMSource": "AdapterRAM",
+          "DriverVersion": "1.0"
+        }
+      ],
+      "disks": [
+        {
+          "Model": "SAMSUNG MZVLB512HBJQ",
+          "MediaType": "SSD",
+          "BusType": "NVMe",
+          "Size": 512110190592,
+          "Health": "Healthy",
+          "Status": "OK",
+          "SerialNumber": "[hidden]",
+          "Firmware": "EXF7201Q",
+          "Temperature": 41,
+          "PowerOnHours": 5120,
+          "Wear": 3,
+          "ReadErrors": 0
+        },
+        {
+          "Model": "ST1000LM035",
+          "MediaType": "3",
+          "BusType": "11",
+          "Size": 1000204886016,
+          "Health": "Warning",
+          "Status": "OK",
+          "SerialNumber": "[hidden]",
+          "Firmware": "LCM2",
+          "Temperature": null,
+          "PowerOnHours": null,
+          "Wear": null,
+          "ReadErrors": null
+        }
+      ],
+      "volumes": [
+        {
+          "DeviceID": "C:",
+          "VolumeName": "Système",
+          "FileSystem": "NTFS",
+          "Size": 511000000000,
+          "FreeSpace": 120000000000
+        }
+      ],
+      "bitlocker": [],
+      "adapters": [],
+      "network": [
+        {
+          "Name": "Wi-Fi",
+          "IPv4": "192.168.1.x",
+          "IPv6": "fe80::[hidden]",
+          "Gateway": "192.168.1.x",
+          "DNS": "192.168.1.x, 1.1.1.x"
+        }
+      ],
+      "temperatures": [],
+      "battery": [],
+      "monitors": [],
+      "audio": [],
+      "license": [
+        {
+          "Name": "Windows(R), Core edition",
+          "Description": "Windows(R) Operating System, OEM_DM channel",
+          "LicenseStatus": 1
+        }
+      ],
+      "pnp": [],
+      "errors": {
+        "temperatures": "Non pris en charge",
+        "audio": "x",
+        "monitors": "Non pris en charge"
+      },
+      "memory": {
+        "installed": 4294967296,
+        "total": 17089868800,
+        "free": 6442450944,
+        "used": 10647417856,
+        "percent": 62
+      },
+      "scan_seconds": 4.12,
+      "timings": {
+        "machine": 120,
+        "os": 210,
+        "disks": 900,
+        "license": 2300,
+        "cpu": 80
+      },
+      "powershell_ms": 4100,
+      "anonymized": true
+    },
+    "shared_text": "ATLAS PC MONITOR — SYSTEM REPORT FOR HIDDEN-PC\nGenerated on 2026-11-11 10:30 · Atlas PC Monitor 1.4.0 · identifiers hidden (sharing mode)\n\n============================================================\nFINDINGS — 1 TO WATCH\n============================================================\n\n[To watch] Disk warning: ST1000LM035\n    Health status “Warning” according to Windows.\n    → Make a backup and check the SMART attributes with the manufacturer's tool.\n\n[To note] Partial scan without administrator rights\n    TPM, Secure Boot, BitLocker and disk reliability counters are not read.\n    → Restart as administrator for complete findings.\n\n[OK] Memory: nothing to report\n    4 GB · 1 module(s)\n\n[OK] Windows: nothing to report\n    Microsoft Windows 11 Famille\n\n[OK] No device in error\n    No yellow warning sign in Device Manager.\n\n============================================================\nSYSTEM\n============================================================\n\nComputer\n--------\nComputer name       : HIDDEN-PC\nManufacturer        : Microsoft Corporation\nModel               : Virtual Machine\nFamily              : Legion 5 15ACH6H\nSystem type         : x64-based PC\nHypervisor detected : Yes\n\nWindows\n-------\nEdition        : Microsoft Windows 11 Famille\nVersion        : 24H2\nVersion number : 10.0.26100\nBuild          : 26100\nArchitecture   : 64 bits\nInstalled on   : 2025-01-12 09:30\nLast boot      : 2026-11-09 08:00\nUp for         : 2 d 2 h\nActivation     : Activated\nLicense        : Windows(R) Operating System, OEM_DM channel\n\nSecurity\n--------\nBoot mode             : UEFI\nAdministrator session : No\n\nScan\n----\nScan duration  : 4.1 s\nSlowest source : Windows activation (2.3 s)\n\n============================================================\nPROCESSOR\n============================================================\n\nProcessor\n---------\nModel                              : AMD Ryzen 7 5800H with Radeon Graphics\nManufacturer                       : AuthenticAMD\nSocket                             : FP6\nCores                              : 8\nThreads                            : 16\nMaximum frequency                  : 3.2 GHz\nCurrent frequency                  : 3.2 GHz\nL2 cache                           : 4 MB\nL3 cache                           : 16 MB\nVirtualization enabled in firmware : Yes\nLoad                               : 7%\n\n============================================================\nMEMORY\n============================================================\n\nSummary\n-------\nInstalled memory             : 4 GB\nMemory usable by Windows     : 15.9 GB\nIn use                       : 9.9 GB\nAvailable                    : 6 GB\nSlots used                   : 1 of 2\nMotherboard maximum capacity : 64 GB\n\nPossible upgrade\n----------------\nCurrent configuration : 4 GB installed: 1 × 4 GB; slots used: 1 of 2.\nVirtual machine: memory is set in the hypervisor, not by buying modules.\n\nModule 1 — M0001\n----------------\nLocation : M0001\nCapacity : 4 GB\n\n============================================================\nMOTHERBOARD\n============================================================\n\nMotherboard\n-----------\nManufacturer  : LENOVO\nModel         : LNVNB161216\nRevision      : SDK0T76463 WIN\nSerial number : [hidden]\n\nBIOS / UEFI\n-----------\nManufacturer          : LENOVO\nVersion               : GKCN59WW\nDate                  : 2023-08-14\nMachine serial number : [hidden]\n\nACPI thermal zones\n------------------\n(Source unavailable without administrator rights (Non pris en charge))\n\n============================================================\nGRAPHICS\n============================================================\n\nGraphics card 1\n---------------\nModel            : NVIDIA GeForce RTX 3060 Laptop GPU\nDedicated memory : 6 GB\nDriver version   : 32.0.15.6094\nDriver date      : 2026-08-01\nVideo mode       : 1920 x 1080 x 4294967296 couleurs\nRefresh rate     : 165 Hz\n\nGraphics card 2\n---------------\nModel            : Carte capée\nDedicated memory : 4 GB or more (value capped by Windows)\nDriver version   : 1.0\n\nDisplays\n--------\n(Source unavailable: Non pris en charge)\n\n============================================================\nSTORAGE\n============================================================\n\nDisk 1 — SAMSUNG MZVLB512HBJQ\n-----------------------------\nModel              : SAMSUNG MZVLB512HBJQ\nType               : SSD\nInterface          : NVMe\nCapacity           : 512.1 GB\nHealth status      : Healthy\nOperational status : OK\nTemperature        : 41 °C\nPower-on hours     : 5120 h\nWear               : 3%\nRead errors        : 0\nFirmware           : EXF7201Q\nSerial number      : [hidden]\n\nDisk 2 — ST1000LM035\n--------------------\nModel              : ST1000LM035\nType               : Hard disk (HDD)\nInterface          : SATA\nCapacity           : 1 TB\nHealth status      : Warning\nOperational status : OK\nFirmware           : LCM2\nSerial number      : [hidden]\n(Reliability counters (hours, wear, temperature) are available in an administrator session.)\n\nVolumes\n-------\nVolume C: : Système · 511 GB · 120 GB free · NTFS\n\n============================================================\nNETWORK\n============================================================\n\nWi-Fi (virtual interface)\n-------------------------\nIPv4 address : 192.168.1.x\nIPv6 address : fe80::[hidden]\nGateway      : 192.168.1.x\nDNS servers  : 192.168.1.x, 1.1.1.x\n\n============================================================\nAUDIO\n============================================================\n\nAudio devices\n-------------\n(Source unavailable: x)\n\n============================================================\nBATTERY\n============================================================\n\nBattery\n-------\n(No battery detected.)\n",
+    "fiche": "<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><title>Intervention sheet INT-20261111-1030 — POSTE-01</title><style>\n@page { size: A4; margin: 14mm 14mm 16mm; }\n* { box-sizing: border-box; }\nbody { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 10pt; color: #172333; margin: 0; background: #e9eef4; }\n.sheet { background: #fff; max-width: 210mm; margin: 12px auto; padding: 12mm 14mm; box-shadow: 0 2px 10px rgba(0,0,0,.12); }\nheader { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid #13865f; padding-bottom: 6px; }\nh1 { font-size: 17pt; margin: 0; }\n.meta { text-align: right; color: #637386; font-size: 9pt; line-height: 1.5; }\n.meta strong { color: #172333; }\nh2 { font-size: 9.5pt; text-transform: uppercase; letter-spacing: .04em; color: #13865f; margin: 10px 0 4px; }\n.parties { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 8px; }\n.box { border: 1px solid #d5dee8; border-radius: 4px; padding: 5px 9px; min-height: 40px; }\n.parties .box { min-height: 13mm; }\n.box .label { font-size: 8pt; text-transform: uppercase; color: #637386; display: block; margin-bottom: 2px; }\ntable { width: 100%; border-collapse: collapse; }\ntd { padding: 1.5px 6px; border-bottom: 1px solid #e5ebf2; vertical-align: top; font-size: 9pt; }\ntd:first-child { width: 26%; color: #637386; }\n.finding { border-left: 4px solid #13865f; padding: 2px 0 2px 8px; margin: 3px 0; break-inside: avoid; }\n.finding .chip { font-size: 7.5pt; font-weight: 700; text-transform: uppercase; margin-right: 6px; }\n.finding .detail, .finding .advice { color: #4a5a6c; font-size: 9pt; }\n.finding.fix { border-color: #c0392b; } .finding.fix .chip { color: #c0392b; }\n.finding.watch { border-color: #b87410; } .finding.watch .chip { color: #98620a; }\n.finding.info { border-color: #2766b2; } .finding.info .chip { color: #2766b2; }\n.ok-line { color: #13865f; font-size: 9pt; margin: 4px 0 0; }\n.notes { color: #2766b2; font-size: 9pt; margin: 4px 0 0; }\n.free { border: 1px solid #d5dee8; border-radius: 4px; padding: 5px 9px; white-space: pre-wrap; min-height: 10mm; }\n.free.blank { background: repeating-linear-gradient(#fff 0 6.5mm, #dfe5ec 6.5mm calc(6.5mm + 1px)); min-height: 19.5mm; }\n.signatures { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; break-inside: avoid; }\n.signatures .box { min-height: 22mm; }\nfooter { margin-top: 8px; color: #8c9bad; font-size: 7.5pt; text-align: center; }\n.toolbar { max-width: 210mm; margin: 12px auto 0; text-align: right; }\n.toolbar button { font: inherit; font-weight: 600; padding: 7px 14px; border: 0; border-radius: 4px;\n  background: #13865f; color: #fff; cursor: pointer; }\n@media print {\n  body { background: #fff; }\n  .sheet { box-shadow: none; margin: 0; padding: 0; max-width: none; }\n  .toolbar { display: none; }\n}\n</style></head>\n<body>\n<div class=\"toolbar\"><button onclick=\"window.print()\">Print or save as PDF</button></div>\n<div class=\"sheet\">\n<header>\n  <h1>Intervention sheet</h1>\n  <div class=\"meta\">Reference <strong>INT-20261111-1030</strong><br>Diagnosis of <strong>2026-11-11 10:30</strong></div>\n</header>\n<div class=\"parties\">\n  <div class=\"box\"><span class=\"label\">Customer</span>Mme &lt;Dupont&gt;<br>06</div>\n  <div class=\"box\"><span class=\"label\">Technician</span>Chris</div>\n</div>\n<h2>Customer request</h2>\n<div class=\"free\">PC lent\n&amp; bruyant</div>\n<h2>Diagnosed computer</h2>\n<table><tr><td>Computer name</td><td>POSTE-01</td></tr><tr><td>Manufacturer and model</td><td>Microsoft Corporation · Virtual Machine · Legion 5 15ACH6H</td></tr><tr><td>Serial number</td><td>PF3ABCDE</td></tr><tr><td>Windows</td><td>Microsoft Windows 11 Famille · 24H2 · build 26100 · Activated</td></tr><tr><td>Processor</td><td>AMD Ryzen 7 5800H with Radeon Graphics · 8 cores</td></tr><tr><td>Memory</td><td>4 GB · 1 module(s)</td></tr><tr><td>Disk</td><td>SAMSUNG MZVLB512HBJQ · 512.1 GB · SSD · healthy</td></tr><tr><td>Disk</td><td>ST1000LM035 · 1 TB · Hard disk (HDD) · warning</td></tr><tr><td>Graphics cards</td><td>NVIDIA GeForce RTX 3060 Laptop GPU + Carte capée</td></tr><tr><td>BIOS / UEFI</td><td>GKCN59WW · 2023-08-14</td></tr></table>\n<h2>Automatic diagnosis — 1 to watch</h2>\n<div class=\"finding watch\"><span class=\"chip\">To watch</span><strong>Disk warning: ST1000LM035</strong><div class=\"detail\">Health status “Warning” according to Windows.</div><div class=\"advice\">→ Make a backup and check the SMART attributes with the manufacturer&#x27;s tool.</div></div><p class=\"notes\">To note: Partial scan without administrator rights</p><p class=\"ok-line\">✓ Memory: nothing to report · Windows: nothing to report · No device in error</p>\n<h2>Work done</h2>\n<div class=\"free blank\"></div>\n<h2>Recommendations</h2>\n<div class=\"free\">- a : b</div>\n<div class=\"signatures\">\n  <div class=\"box\"><span class=\"label\">Technician signature</span></div>\n  <div class=\"box\"><span class=\"label\">Customer signature</span></div>\n</div>\n",
+    "diff": [
+      [
+        "System › Computer",
+        "Manufacturer",
+        "LENOVO",
+        "Microsoft Corporation"
+      ],
+      [
+        "System › Computer",
+        "Model",
+        "82JU",
+        "Virtual Machine"
+      ],
+      [
+        "Memory › Summary",
+        "Installed memory",
+        "16 GB",
+        "4 GB"
+      ],
+      [
+        "Memory › Summary",
+        "Slots used",
+        "2 of 2",
+        "1 of 2"
+      ],
+      [
+        "Memory › Possible upgrade",
+        "Current configuration",
+        "16 GB installed: 2 × 8 GB DDR4 SO-DIMM; slots used: 2 of 2.",
+        "4 GB installed: 1 × 4 GB; slots used: 1 of 2."
+      ],
+      [
+        "Memory › Possible upgrade",
+        "Modules to buy",
+        "DDR4 SO-DIMM 3200 MT/s",
+        "—"
+      ],
+      [
+        "Memory › Possible upgrade",
+        "Go to 32 GB",
+        "Replace with 2 × 16 GB",
+        "—"
+      ],
+      [
+        "Memory › Possible upgrade",
+        "Go to 64 GB",
+        "Replace with 2 × 32 GB",
+        "—"
+      ],
+      [
+        "Memory › Module 1 — DIMM 0",
+        "Location",
+        "DIMM 0",
+        "—"
+      ],
+      [
+        "Memory › Module 1 — DIMM 0",
+        "Bank",
+        "P0 CHANNEL A",
+        "—"
+      ],
+      [
+        "Memory › Module 1 — DIMM 0",
+        "Type",
+        "DDR4",
+        "—"
+      ],
+      [
+        "Memory › Module 1 — DIMM 0",
+        "Form factor",
+        "SO-DIMM",
+        "—"
+      ],
+      [
+        "Memory › Module 1 — DIMM 0",
+        "Capacity",
+        "8 GB",
+        "—"
+      ],
+      [
+        "Memory › Module 1 — DIMM 0",
+        "Rated speed",
+        "3200 MT/s",
+        "—"
+      ],
+      [
+        "Memory › Module 1 — DIMM 0",
+        "Configured speed",
+        "3200 MT/s",
+        "—"
+      ],
+      [
+        "Memory › Module 1 — DIMM 0",
+        "Manufacturer",
+        "Samsung",
+        "—"
+      ],
+      [
+        "Memory › Module 1 — DIMM 0",
+        "Reference",
+        "M471A1K43DB1-CWE",
+        "—"
+      ],
+      [
+        "Memory › Module 1 — DIMM 0",
+        "Serial number",
+        "1234ABCD",
+        "—"
+      ],
+      [
+        "Memory › Module 2 — DIMM 1",
+        "Location",
+        "DIMM 1",
+        "—"
+      ],
+      [
+        "Memory › Module 2 — DIMM 1",
+        "Bank",
+        "P0 CHANNEL B",
+        "—"
+      ],
+      [
+        "Memory › Module 2 — DIMM 1",
+        "Type",
+        "DDR4",
+        "—"
+      ],
+      [
+        "Memory › Module 2 — DIMM 1",
+        "Form factor",
+        "SO-DIMM",
+        "—"
+      ],
+      [
+        "Memory › Module 2 — DIMM 1",
+        "Capacity",
+        "8 GB",
+        "—"
+      ],
+      [
+        "Memory › Module 2 — DIMM 1",
+        "Rated speed",
+        "3200 MT/s",
+        "—"
+      ],
+      [
+        "Memory › Module 2 — DIMM 1",
+        "Configured speed",
+        "2933 MT/s",
+        "—"
+      ],
+      [
+        "Memory › Module 2 — DIMM 1",
+        "Manufacturer",
+        "Mémoire Générique",
+        "—"
+      ],
+      [
+        "Memory › Module 2 — DIMM 1",
+        "Reference",
+        "X",
+        "—"
+      ],
+      [
+        "Memory › Module 2 — DIMM 1",
+        "Serial number",
+        "5678EFGH",
+        "—"
+      ],
+      [
+        "Graphics › Display",
+        "Name",
+        "LEN156FHD",
+        "—"
+      ],
+      [
+        "Graphics › Display",
+        "Manufacturer code",
+        "BOE",
+        "—"
+      ],
+      [
+        "Graphics › Display",
+        "Diagonal",
+        "15.3 inches (34 × 19 cm)",
+        "—"
+      ],
+      [
+        "Graphics › Display",
+        "Year of manufacture",
+        "2020",
+        "—"
+      ],
+      [
+        "Graphics › Display",
+        "Serial number",
+        "0",
+        "—"
+      ],
+      [
+        "Network › Wi-Fi",
+        "Description",
+        "Intel(R) Wi-Fi 6 AX200",
+        "—"
+      ],
+      [
+        "Network › Wi-Fi",
+        "MAC address",
+        "AA-BB-CC-DD-EE-FF",
+        "—"
+      ],
+      [
+        "Audio › Audio devices",
+        "Realtek(R) Audio",
+        "Realtek · OK",
+        "—"
+      ],
+      [
+        "Battery › Battery",
+        "Name",
+        "L20C4PC0",
+        "—"
+      ],
+      [
+        "Battery › Battery",
+        "Design capacity",
+        "80000 mWh",
+        "—"
+      ],
+      [
+        "System › Security",
+        "Boot mode",
+        "—",
+        "UEFI"
+      ],
+      [
+        "Memory › Module 1 — M0001",
+        "Location",
+        "—",
+        "M0001"
+      ],
+      [
+        "Memory › Module 1 — M0001",
+        "Capacity",
+        "—",
+        "4 GB"
+      ]
+    ],
+    "search": [],
+    "reference": "INT-20261111-1030"
+  }
+}

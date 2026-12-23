@@ -1,0 +1,3810 @@
+{
+  "payload": {
+    "admin": true,
+    "machine": {
+      "Manufacturer": "LENOVO",
+      "Model": "82JU",
+      "SystemFamily": "Legion 5 15ACH6H",
+      "SystemType": "x64-based PC",
+      "TotalPhysicalMemory": 17089869184,
+      "HypervisorPresent": true,
+      "PartOfDomain": true,
+      "Domain": "atelier.local"
+    },
+    "bios": {
+      "Manufacturer": "LENOVO",
+      "Version": "GKCN59WW",
+      "ReleaseDate": "2023-08-14",
+      "SerialNumber": "PF3ABCDE"
+    },
+    "secureboot": {
+      "Enabled": false
+    },
+    "os": {
+      "Caption": "Microsoft Windows 10 Pro",
+      "Version": "10.0.26100",
+      "BuildNumber": "19045",
+      "DisplayVersion": "22H2",
+      "OSArchitecture": "64 bits",
+      "TotalVisibleMemorySize": 16689325,
+      "FreePhysicalMemory": 524288,
+      "InstallDate": "2025-01-12T09:30:00",
+      "LastBootUpTime": "2026-10-01T08:00:00",
+      "FirmwareType": "Legacy"
+    },
+    "cpu": {
+      "Name": "AMD Ryzen 7 5800H with Radeon Graphics",
+      "Manufacturer": "AuthenticAMD",
+      "NumberOfCores": 8,
+      "NumberOfLogicalProcessors": 16,
+      "MaxClockSpeed": 3201,
+      "CurrentClockSpeed": 3201,
+      "SocketDesignation": "FP6",
+      "L2CacheSize": 4096,
+      "L3CacheSize": 16384,
+      "VirtualizationFirmwareEnabled": true,
+      "LoadPercentage": 7
+    },
+    "board": {
+      "Manufacturer": "LENOVO",
+      "Product": "LNVNB161216",
+      "Version": "SDK0T76463 WIN",
+      "SerialNumber": "PF3ABCDE"
+    },
+    "ram": [
+      {
+        "Manufacturer": "Samsung",
+        "PartNumber": "M471A1K43DB1-CWE ",
+        "SerialNumber": "1234ABCD",
+        "Capacity": 8589934592,
+        "Speed": 3200,
+        "ConfiguredClockSpeed": 2133,
+        "DeviceLocator": "DIMM 0",
+        "BankLabel": "P0 CHANNEL A",
+        "SMBIOSMemoryType": 26,
+        "FormFactor": 8
+      }
+    ],
+    "memoryarray": {
+      "MemoryDevices": 4,
+      "MaxCapacity": 134217728
+    },
+    "gpu": [
+      {
+        "Name": "Microsoft Basic Display Adapter",
+        "VRAM": null
+      },
+      {
+        "Name": "AMD Radeon RX 580",
+        "VRAM": 8589934592,
+        "VRAMSource": "registre",
+        "DriverDate": "2023-01-02"
+      }
+    ],
+    "disks": [
+      {
+        "Model": "SAMSUNG MZVLB512HBJQ",
+        "MediaType": "SSD",
+        "BusType": "NVMe",
+        "Size": 512110190592,
+        "Health": "Unhealthy",
+        "Status": "OK",
+        "SerialNumber": "S4EWNX0R",
+        "Firmware": "EXF7201Q",
+        "Temperature": 71,
+        "PowerOnHours": 5120,
+        "Wear": 91,
+        "ReadErrors": 0
+      },
+      {
+        "Model": "ST1000LM035",
+        "MediaType": "3",
+        "BusType": "11",
+        "Size": 1000204886016,
+        "Health": "Warning",
+        "Status": "OK",
+        "SerialNumber": "WL1ABCDE",
+        "Firmware": "LCM2",
+        "Temperature": null,
+        "PowerOnHours": null,
+        "Wear": null,
+        "ReadErrors": null
+      }
+    ],
+    "volumes": [
+      {
+        "DeviceID": "C:",
+        "VolumeName": null,
+        "FileSystem": "NTFS",
+        "Size": 511000000000.0,
+        "FreeSpace": 11000000000.0
+      },
+      {
+        "DeviceID": "D:",
+        "VolumeName": "Data",
+        "FileSystem": "NTFS",
+        "Size": 100000000000.0,
+        "FreeSpace": 8500000000.0
+      }
+    ],
+    "bitlocker": [
+      {
+        "MountPoint": "C:",
+        "Protection": "Off",
+        "Status": "FullyDecrypted",
+        "Percent": 0
+      }
+    ],
+    "adapters": [
+      {
+        "Name": "Wi-Fi",
+        "InterfaceDescription": "Intel(R) Wi-Fi 6 AX200",
+        "Status": "Up",
+        "LinkSpeed": "866.7 Mbps",
+        "MacAddress": "AA-BB-CC-DD-EE-FF"
+      }
+    ],
+    "network": [
+      {
+        "Name": "VPN",
+        "IPv4": "10.0.0.2, 10.0.0.3",
+        "DNS": "fe80::1%4, 2001:db8::1"
+      }
+    ],
+    "temperatures": [
+      {
+        "Name": "TZ0",
+        "Celsius": 47.5
+      },
+      {
+        "Name": "TZ1",
+        "Celsius": -273.1
+      },
+      {
+        "Name": "TZ2",
+        "Celsius": 300
+      }
+    ],
+    "battery": {
+      "Name": "L20C4PC0",
+      "Charge": 83,
+      "Status": 2,
+      "FullCapacity": 30000,
+      "DesignCapacity": 80000
+    },
+    "monitors": [
+      {
+        "Name": "LEN156FHD",
+        "Manufacturer": "BOE",
+        "SerialNumber": "0",
+        "Year": 2020,
+        "WidthCm": 34,
+        "HeightCm": 19
+      }
+    ],
+    "audio": [
+      {
+        "Name": "HD Audio",
+        "Manufacturer": null,
+        "Status": "OK"
+      },
+      {
+        "Name": "HD Audio",
+        "Manufacturer": "X",
+        "Status": "OK"
+      },
+      {
+        "Name": "Micro"
+      }
+    ],
+    "tpm": {
+      "IsEnabled_InitialValue": true,
+      "SpecVersion": "1.2, 2, 3"
+    },
+    "license": {
+      "Name": "Windows(R), Core edition",
+      "Description": "Windows(R) Operating System, OEM_DM channel",
+      "LicenseStatus": 5
+    },
+    "errors": {},
+    "timings": {
+      "machine": 120,
+      "os": 210,
+      "disks": 900,
+      "license": 2300,
+      "cpu": 80
+    },
+    "total_ms": 4100,
+    "pnp": [
+      {
+        "Name": null,
+        "PNPClass": "Net",
+        "ConfigManagerErrorCode": 28
+      },
+      {
+        "Name": "Caméra <x> & co",
+        "ConfigManagerErrorCode": 22
+      },
+      {
+        "Name": "Clé USB",
+        "ConfigManagerErrorCode": 45
+      },
+      {
+        "Name": null,
+        "PNPClass": null,
+        "ConfigManagerErrorCode": 99
+      }
+    ]
+  },
+  "data": {
+    "atlas_version": "1.4.0",
+    "captured_at": "2026-11-11T10:30:00+01:00",
+    "system": {
+      "computer": "POSTE-01",
+      "platform": "Windows-11",
+      "architecture": "AMD64"
+    },
+    "admin": true,
+    "machine": {
+      "Manufacturer": "LENOVO",
+      "Model": "82JU",
+      "SystemFamily": "Legion 5 15ACH6H",
+      "SystemType": "x64-based PC",
+      "TotalPhysicalMemory": 17089869184,
+      "HypervisorPresent": true,
+      "PartOfDomain": true,
+      "Domain": "atelier.local"
+    },
+    "bios": {
+      "Manufacturer": "LENOVO",
+      "Version": "GKCN59WW",
+      "ReleaseDate": "2023-08-14",
+      "SerialNumber": "PF3ABCDE"
+    },
+    "secureboot": {
+      "Enabled": false
+    },
+    "os": {
+      "Caption": "Microsoft Windows 10 Pro",
+      "Version": "10.0.26100",
+      "BuildNumber": "19045",
+      "DisplayVersion": "22H2",
+      "OSArchitecture": "64 bits",
+      "TotalVisibleMemorySize": 16689325,
+      "FreePhysicalMemory": 524288,
+      "InstallDate": "2025-01-12T09:30:00",
+      "LastBootUpTime": "2026-10-01T08:00:00",
+      "FirmwareType": "Legacy"
+    },
+    "board": {
+      "Manufacturer": "LENOVO",
+      "Product": "LNVNB161216",
+      "Version": "SDK0T76463 WIN",
+      "SerialNumber": "PF3ABCDE"
+    },
+    "memoryarray": {
+      "MemoryDevices": 4,
+      "MaxCapacity": 134217728
+    },
+    "tpm": {
+      "IsEnabled_InitialValue": true,
+      "SpecVersion": "1.2, 2, 3"
+    },
+    "cpu": [
+      {
+        "Name": "AMD Ryzen 7 5800H with Radeon Graphics",
+        "Manufacturer": "AuthenticAMD",
+        "NumberOfCores": 8,
+        "NumberOfLogicalProcessors": 16,
+        "MaxClockSpeed": 3201,
+        "CurrentClockSpeed": 3201,
+        "SocketDesignation": "FP6",
+        "L2CacheSize": 4096,
+        "L3CacheSize": 16384,
+        "VirtualizationFirmwareEnabled": true,
+        "LoadPercentage": 7
+      }
+    ],
+    "ram": [
+      {
+        "Manufacturer": "Samsung",
+        "PartNumber": "M471A1K43DB1-CWE ",
+        "SerialNumber": "1234ABCD",
+        "Capacity": 8589934592,
+        "Speed": 3200,
+        "ConfiguredClockSpeed": 2133,
+        "DeviceLocator": "DIMM 0",
+        "BankLabel": "P0 CHANNEL A",
+        "SMBIOSMemoryType": 26,
+        "FormFactor": 8
+      }
+    ],
+    "gpu": [
+      {
+        "Name": "Microsoft Basic Display Adapter",
+        "VRAM": null
+      },
+      {
+        "Name": "AMD Radeon RX 580",
+        "VRAM": 8589934592,
+        "VRAMSource": "registre",
+        "DriverDate": "2023-01-02"
+      }
+    ],
+    "disks": [
+      {
+        "Model": "SAMSUNG MZVLB512HBJQ",
+        "MediaType": "SSD",
+        "BusType": "NVMe",
+        "Size": 512110190592,
+        "Health": "Unhealthy",
+        "Status": "OK",
+        "SerialNumber": "S4EWNX0R",
+        "Firmware": "EXF7201Q",
+        "Temperature": 71,
+        "PowerOnHours": 5120,
+        "Wear": 91,
+        "ReadErrors": 0
+      },
+      {
+        "Model": "ST1000LM035",
+        "MediaType": "3",
+        "BusType": "11",
+        "Size": 1000204886016,
+        "Health": "Warning",
+        "Status": "OK",
+        "SerialNumber": "WL1ABCDE",
+        "Firmware": "LCM2",
+        "Temperature": null,
+        "PowerOnHours": null,
+        "Wear": null,
+        "ReadErrors": null
+      }
+    ],
+    "volumes": [
+      {
+        "DeviceID": "C:",
+        "VolumeName": null,
+        "FileSystem": "NTFS",
+        "Size": 511000000000.0,
+        "FreeSpace": 11000000000.0
+      },
+      {
+        "DeviceID": "D:",
+        "VolumeName": "Data",
+        "FileSystem": "NTFS",
+        "Size": 100000000000.0,
+        "FreeSpace": 8500000000.0
+      }
+    ],
+    "bitlocker": [
+      {
+        "MountPoint": "C:",
+        "Protection": "Off",
+        "Status": "FullyDecrypted",
+        "Percent": 0
+      }
+    ],
+    "adapters": [
+      {
+        "Name": "Wi-Fi",
+        "InterfaceDescription": "Intel(R) Wi-Fi 6 AX200",
+        "Status": "Up",
+        "LinkSpeed": "866.7 Mbps",
+        "MacAddress": "AA-BB-CC-DD-EE-FF"
+      }
+    ],
+    "network": [
+      {
+        "Name": "VPN",
+        "IPv4": "10.0.0.2, 10.0.0.3",
+        "DNS": "fe80::1%4, 2001:db8::1"
+      }
+    ],
+    "temperatures": [
+      {
+        "Name": "TZ0",
+        "Celsius": 47.5
+      }
+    ],
+    "battery": [
+      {
+        "Name": "L20C4PC0",
+        "Charge": 83,
+        "Status": 2,
+        "FullCapacity": 30000,
+        "DesignCapacity": 80000
+      }
+    ],
+    "monitors": [
+      {
+        "Name": "LEN156FHD",
+        "Manufacturer": "BOE",
+        "SerialNumber": "0",
+        "Year": 2020,
+        "WidthCm": 34,
+        "HeightCm": 19
+      }
+    ],
+    "audio": [
+      {
+        "Name": "HD Audio",
+        "Manufacturer": null,
+        "Status": "OK"
+      },
+      {
+        "Name": "HD Audio",
+        "Manufacturer": "X",
+        "Status": "OK"
+      },
+      {
+        "Name": "Micro"
+      }
+    ],
+    "license": [
+      {
+        "Name": "Windows(R), Core edition",
+        "Description": "Windows(R) Operating System, OEM_DM channel",
+        "LicenseStatus": 5
+      }
+    ],
+    "pnp": [
+      {
+        "Name": null,
+        "PNPClass": "Net",
+        "ConfigManagerErrorCode": 28
+      },
+      {
+        "Name": "Caméra <x> & co",
+        "ConfigManagerErrorCode": 22
+      },
+      {
+        "Name": "Clé USB",
+        "ConfigManagerErrorCode": 45
+      },
+      {
+        "Name": null,
+        "PNPClass": null,
+        "ConfigManagerErrorCode": 99
+      }
+    ],
+    "errors": {},
+    "memory": {
+      "installed": 8589934592,
+      "total": 17089868800,
+      "free": 536870912,
+      "used": 16552997888,
+      "percent": 97
+    },
+    "scan_seconds": 4.12,
+    "timings": {
+      "machine": 120,
+      "os": 210,
+      "disks": 900,
+      "license": 2300,
+      "cpu": 80
+    },
+    "powershell_ms": 4100
+  },
+  "fr": {
+    "findings": [
+      [
+        "fix",
+        "Windows",
+        "Windows 10 n'est plus pris en charge",
+        "Fin du support le 14/10/2025 : ensuite, plus de correctifs de sécurité hors programme ESU.",
+        "Passer à Windows 11 si la machine est éligible, sinon envisager le programme ESU ou un remplacement.",
+        "Système"
+      ],
+      [
+        "fix",
+        "Windows",
+        "Windows n'est pas activé",
+        "Notification.",
+        "Paramètres › Système › Activation.",
+        "Système"
+      ],
+      [
+        "fix",
+        "Stockage",
+        "Disque défaillant : SAMSUNG MZVLB512HBJQ",
+        "Windows signale une panne imminente (SMART).",
+        "Sauvegarder les données sans attendre, puis remplacer le disque.",
+        "Stockage"
+      ],
+      [
+        "fix",
+        "Stockage",
+        "SSD très usé : SAMSUNG MZVLB512HBJQ",
+        "Usure de 91 %.",
+        "Prévoir le remplacement et vérifier les sauvegardes.",
+        "Stockage"
+      ],
+      [
+        "fix",
+        "Stockage",
+        "Volume C: presque plein",
+        "11 Go libres sur 511 Go (2,2 %).",
+        "Libérer de l'espace (Nettoyage de disque, fichiers temporaires) : les mises à jour Windows risquent d'échouer.",
+        "Stockage"
+      ],
+      [
+        "fix",
+        "Pilotes",
+        "Pilote graphique générique",
+        "Microsoft Basic Display Adapter : aucun pilote du fabricant installé.",
+        "Installer le pilote NVIDIA, AMD ou Intel : sans lui, ni accélération 3D ni bonne résolution.",
+        "Graphiques"
+      ],
+      [
+        "fix",
+        "Pilotes",
+        "2 périphérique(s) en erreur",
+        "Périphérique inconnu (classe Net) — code 28 : pilote non installé\nPériphérique inconnu — code 99 : erreur inconnue",
+        "Ouvrir le Gestionnaire de périphériques (devmgmt.msc) : réinstaller le pilote ou le mettre à jour.",
+        "Système"
+      ],
+      [
+        "fix",
+        "Batterie",
+        "Batterie à remplacer",
+        "Usure de 62 % : capacité ramenée à 38 % de l'origine.",
+        "L'autonomie a fortement baissé ; une batterie très usée peut aussi gonfler.",
+        "Batterie"
+      ],
+      [
+        "watch",
+        "Windows",
+        "Non éligible à Windows 11 en l'état",
+        "Manque : TPM 2.0, démarrage UEFI.",
+        "Le TPM et l'UEFI s'activent souvent dans le BIOS (fTPM, PTT, mode UEFI) avant de conclure à un remplacement.",
+        "Système"
+      ],
+      [
+        "watch",
+        "Windows",
+        "Démarrage sécurisé désactivé",
+        "Secure Boot est coupé dans le firmware.",
+        "Le réactiver dans le BIOS sauf besoin particulier (autre système, pilote non signé).",
+        "Système"
+      ],
+      [
+        "watch",
+        "Windows",
+        "Pas de redémarrage depuis 41 jours",
+        "Des mises à jour peuvent attendre un redémarrage.",
+        "Utiliser « Redémarrer » : avec le démarrage rapide, « Arrêter » ne remet pas ce compteur à zéro.",
+        "Système"
+      ],
+      [
+        "watch",
+        "Mémoire",
+        "Mémoire en mono-canal",
+        "Une seule barrette installée (3 emplacement(s) libre(s)).",
+        "Ajouter une barrette identique double la bande passante mémoire : gain net en jeu et avec une puce graphique intégrée.",
+        "Mémoire"
+      ],
+      [
+        "watch",
+        "Mémoire",
+        "Mémoire sous sa vitesse nominale",
+        "DIMM 0 : 3200 MT/s annoncés, 2133 MT/s configurés.",
+        "Vérifier le profil XMP/EXPO dans le BIOS. Des barrettes mélangées ou quatre barrettes peuvent aussi imposer une vitesse plus basse.",
+        "Mémoire"
+      ],
+      [
+        "watch",
+        "Mémoire",
+        "Mémoire presque saturée",
+        "97 % utilisés au moment de l'analyse.",
+        "Repérer les programmes gourmands dans le Gestionnaire des tâches ; ajouter de la mémoire si c'est habituel.",
+        "Mémoire"
+      ],
+      [
+        "watch",
+        "Stockage",
+        "Disque chaud : SAMSUNG MZVLB512HBJQ",
+        "71 °C au moment de l'analyse.",
+        "Vérifier la ventilation, ou ajouter un dissipateur sur un SSD NVMe.",
+        "Stockage"
+      ],
+      [
+        "watch",
+        "Stockage",
+        "Disque en alerte : ST1000LM035",
+        "État de santé « Avertissement » selon Windows.",
+        "Faire une sauvegarde et contrôler les attributs SMART avec l'outil du fabricant.",
+        "Stockage"
+      ],
+      [
+        "watch",
+        "Stockage",
+        "Volume D: bien rempli",
+        "8,5 Go libres sur 100 Go (8,5 %).",
+        "Prévoir un nettoyage ou plus d'espace de stockage.",
+        "Stockage"
+      ],
+      [
+        "watch",
+        "Pilotes",
+        "Pilote graphique ancien",
+        "AMD Radeon RX 580 : pilote du 02/01/2023 (environ 46 mois).",
+        "Mettre à jour depuis le site du fabricant de la carte ou de l'ordinateur.",
+        "Graphiques"
+      ],
+      [
+        "info",
+        "Stockage",
+        "Volume système C: non chiffré",
+        "BitLocker n'est pas actif.",
+        "Sur un portable, le chiffrement protège les données en cas de vol.",
+        "Stockage"
+      ],
+      [
+        "info",
+        "Pilotes",
+        "1 périphérique(s) désactivé(s)",
+        "Caméra <x> & co — code 22 : désactivé",
+        "Normal s'ils ont été coupés volontairement.",
+        "Système"
+      ]
+    ],
+    "summary": "8 à corriger · 10 à surveiller",
+    "pages": {
+      "Système": [
+        [
+          "Ordinateur",
+          "",
+          "",
+          [
+            [
+              "Nom de l'ordinateur",
+              "POSTE-01",
+              false
+            ],
+            [
+              "Fabricant",
+              "LENOVO",
+              false
+            ],
+            [
+              "Modèle",
+              "82JU",
+              false
+            ],
+            [
+              "Famille",
+              "Legion 5 15ACH6H",
+              false
+            ],
+            [
+              "Type de système",
+              "x64-based PC",
+              false
+            ],
+            [
+              "Domaine",
+              "atelier.local",
+              false
+            ],
+            [
+              "Hyperviseur détecté",
+              "Oui",
+              false
+            ]
+          ]
+        ],
+        [
+          "Windows",
+          "",
+          "",
+          [
+            [
+              "Édition",
+              "Microsoft Windows 10 Pro",
+              false
+            ],
+            [
+              "Version",
+              "22H2",
+              false
+            ],
+            [
+              "Numéro de version",
+              "10.0.26100",
+              false
+            ],
+            [
+              "Build",
+              "19045",
+              false
+            ],
+            [
+              "Architecture",
+              "64 bits",
+              false
+            ],
+            [
+              "Installé le",
+              "12/01/2025 09:30",
+              false
+            ],
+            [
+              "Dernier démarrage",
+              "01/10/2026 08:00",
+              true
+            ],
+            [
+              "Allumé depuis",
+              "41 j 2 h",
+              true
+            ],
+            [
+              "Activation",
+              "Notification",
+              false
+            ],
+            [
+              "Licence",
+              "Windows(R) Operating System, OEM_DM channel",
+              false
+            ]
+          ]
+        ],
+        [
+          "Sécurité",
+          "",
+          "",
+          [
+            [
+              "Mode de démarrage",
+              "BIOS hérité (Legacy)",
+              false
+            ],
+            [
+              "Démarrage sécurisé",
+              "Désactivé",
+              false
+            ],
+            [
+              "TPM activé",
+              "Oui",
+              false
+            ],
+            [
+              "Version de la spécification TPM",
+              "1.2, 2, 3",
+              false
+            ],
+            [
+              "Session administrateur",
+              "Oui",
+              false
+            ]
+          ]
+        ],
+        [
+          "Analyse",
+          "",
+          "",
+          [
+            [
+              "Durée de l'analyse",
+              "4,1 s",
+              true
+            ],
+            [
+              "Source la plus lente",
+              "activation Windows (2,3 s)",
+              true
+            ]
+          ]
+        ],
+        [
+          "Périphériques en erreur",
+          "",
+          "",
+          [
+            [
+              "Périphérique inconnu (classe Net)",
+              "Code 28 : pilote non installé",
+              false
+            ],
+            [
+              "Caméra <x> & co",
+              "Code 22 : désactivé",
+              false
+            ],
+            [
+              "Périphérique inconnu",
+              "Code 99 : erreur inconnue",
+              false
+            ]
+          ]
+        ]
+      ],
+      "Processeur": [
+        [
+          "Processeur",
+          "",
+          "",
+          [
+            [
+              "Modèle",
+              "AMD Ryzen 7 5800H with Radeon Graphics",
+              false
+            ],
+            [
+              "Fabricant",
+              "AuthenticAMD",
+              false
+            ],
+            [
+              "Socket",
+              "FP6",
+              false
+            ],
+            [
+              "Cœurs",
+              "8",
+              false
+            ],
+            [
+              "Threads",
+              "16",
+              false
+            ],
+            [
+              "Fréquence maximale",
+              "3,2 GHz",
+              false
+            ],
+            [
+              "Fréquence actuelle",
+              "3,2 GHz",
+              true
+            ],
+            [
+              "Cache L2",
+              "4 Mo",
+              false
+            ],
+            [
+              "Cache L3",
+              "16 Mo",
+              false
+            ],
+            [
+              "Virtualisation activée dans le firmware",
+              "Oui",
+              false
+            ],
+            [
+              "Charge",
+              "7 %",
+              true
+            ]
+          ]
+        ]
+      ],
+      "Mémoire": [
+        [
+          "Synthèse",
+          "",
+          "",
+          [
+            [
+              "Mémoire installée",
+              "8 Go",
+              false
+            ],
+            [
+              "Mémoire utilisable par Windows",
+              "15,9 Go",
+              false
+            ],
+            [
+              "Utilisée",
+              "15,4 Go",
+              true
+            ],
+            [
+              "Disponible",
+              "512 Mo",
+              true
+            ],
+            [
+              "Emplacements occupés",
+              "1 sur 4",
+              false
+            ],
+            [
+              "Capacité maximale de la carte mère",
+              "128 Go",
+              false
+            ]
+          ]
+        ],
+        [
+          "Évolution possible",
+          "",
+          "Maximum déclaré par la carte mère : 128 Go. Valeur souvent prudente : vérifier la fiche du fabricant. Pour un double canal stable avec un profil XMP/EXPO, préférer un kit de barrettes identiques.",
+          [
+            [
+              "Configuration actuelle",
+              "8 Go installés : 1 × 8 Go DDR4 DIMM ; emplacements occupés : 1 sur 4.",
+              false
+            ],
+            [
+              "Barrettes à acheter",
+              "DDR4 DIMM 3200 MT/s",
+              false
+            ],
+            [
+              "Passer à 16 Go",
+              "Ajouter 1 × 8 Go identique ; ou remplacer par 2 × 8 Go",
+              false
+            ],
+            [
+              "Passer à 32 Go",
+              "Ajouter 3 × 8 Go identiques ; ou remplacer par 2 × 16 Go",
+              false
+            ],
+            [
+              "Passer à 64 Go",
+              "Remplacer par 2 × 32 Go",
+              false
+            ]
+          ]
+        ],
+        [
+          "Barrette 1 — DIMM 0",
+          "",
+          "",
+          [
+            [
+              "Emplacement",
+              "DIMM 0",
+              false
+            ],
+            [
+              "Banque",
+              "P0 CHANNEL A",
+              false
+            ],
+            [
+              "Type",
+              "DDR4",
+              false
+            ],
+            [
+              "Format",
+              "DIMM",
+              false
+            ],
+            [
+              "Capacité",
+              "8 Go",
+              false
+            ],
+            [
+              "Vitesse nominale",
+              "3200 MT/s",
+              false
+            ],
+            [
+              "Vitesse configurée",
+              "2133 MT/s",
+              false
+            ],
+            [
+              "Fabricant",
+              "Samsung",
+              false
+            ],
+            [
+              "Référence",
+              "M471A1K43DB1-CWE",
+              false
+            ],
+            [
+              "Numéro de série",
+              "1234ABCD",
+              false
+            ]
+          ]
+        ]
+      ],
+      "Carte mère": [
+        [
+          "Carte mère",
+          "",
+          "",
+          [
+            [
+              "Fabricant",
+              "LENOVO",
+              false
+            ],
+            [
+              "Modèle",
+              "LNVNB161216",
+              false
+            ],
+            [
+              "Révision",
+              "SDK0T76463 WIN",
+              false
+            ],
+            [
+              "Numéro de série",
+              "PF3ABCDE",
+              false
+            ]
+          ]
+        ],
+        [
+          "BIOS / UEFI",
+          "",
+          "",
+          [
+            [
+              "Fabricant",
+              "LENOVO",
+              false
+            ],
+            [
+              "Version",
+              "GKCN59WW",
+              false
+            ],
+            [
+              "Date",
+              "14/08/2023",
+              false
+            ],
+            [
+              "Numéro de série de la machine",
+              "PF3ABCDE",
+              false
+            ]
+          ]
+        ],
+        [
+          "Zones thermiques ACPI",
+          "",
+          "",
+          [
+            [
+              "TZ0",
+              "47,5 °C",
+              true
+            ]
+          ]
+        ]
+      ],
+      "Graphiques": [
+        [
+          "Carte graphique 1",
+          "",
+          "",
+          [
+            [
+              "Modèle",
+              "Microsoft Basic Display Adapter",
+              false
+            ]
+          ]
+        ],
+        [
+          "Carte graphique 2",
+          "",
+          "",
+          [
+            [
+              "Modèle",
+              "AMD Radeon RX 580",
+              false
+            ],
+            [
+              "Mémoire dédiée",
+              "8 Go",
+              false
+            ],
+            [
+              "Date du pilote",
+              "02/01/2023",
+              false
+            ]
+          ]
+        ],
+        [
+          "Écran",
+          "",
+          "",
+          [
+            [
+              "Nom",
+              "LEN156FHD",
+              false
+            ],
+            [
+              "Code fabricant",
+              "BOE",
+              false
+            ],
+            [
+              "Diagonale",
+              "15,3 pouces (34 × 19 cm)",
+              false
+            ],
+            [
+              "Année de fabrication",
+              "2020",
+              false
+            ],
+            [
+              "Numéro de série",
+              "0",
+              false
+            ]
+          ]
+        ]
+      ],
+      "Stockage": [
+        [
+          "Disque 1 — SAMSUNG MZVLB512HBJQ",
+          "",
+          "",
+          [
+            [
+              "Modèle",
+              "SAMSUNG MZVLB512HBJQ",
+              false
+            ],
+            [
+              "Type",
+              "SSD",
+              false
+            ],
+            [
+              "Interface",
+              "NVMe",
+              false
+            ],
+            [
+              "Capacité",
+              "512,1 Go",
+              false
+            ],
+            [
+              "État de santé",
+              "Défaillant",
+              false
+            ],
+            [
+              "État opérationnel",
+              "OK",
+              false
+            ],
+            [
+              "Température",
+              "71 °C",
+              true
+            ],
+            [
+              "Heures de fonctionnement",
+              "5120 h",
+              true
+            ],
+            [
+              "Usure",
+              "91 %",
+              true
+            ],
+            [
+              "Erreurs de lecture",
+              "0",
+              true
+            ],
+            [
+              "Firmware",
+              "EXF7201Q",
+              false
+            ],
+            [
+              "Numéro de série",
+              "S4EWNX0R",
+              false
+            ]
+          ]
+        ],
+        [
+          "Disque 2 — ST1000LM035",
+          "",
+          "",
+          [
+            [
+              "Modèle",
+              "ST1000LM035",
+              false
+            ],
+            [
+              "Type",
+              "Disque dur (HDD)",
+              false
+            ],
+            [
+              "Interface",
+              "SATA",
+              false
+            ],
+            [
+              "Capacité",
+              "1 To",
+              false
+            ],
+            [
+              "État de santé",
+              "Avertissement",
+              false
+            ],
+            [
+              "État opérationnel",
+              "OK",
+              false
+            ],
+            [
+              "Firmware",
+              "LCM2",
+              false
+            ],
+            [
+              "Numéro de série",
+              "WL1ABCDE",
+              false
+            ]
+          ]
+        ],
+        [
+          "Volumes",
+          "",
+          "",
+          [
+            [
+              "Volume C:",
+              "Disque local · 511 Go · 11 Go libres · NTFS",
+              true
+            ],
+            [
+              "Volume D:",
+              "Data · 100 Go · 8,5 Go libres · NTFS",
+              true
+            ]
+          ]
+        ],
+        [
+          "BitLocker",
+          "",
+          "",
+          [
+            [
+              "Volume C:",
+              "Protection désactivée · chiffré à 0 %",
+              false
+            ]
+          ]
+        ]
+      ],
+      "Réseau": [
+        [
+          "Wi-Fi",
+          "",
+          "",
+          [
+            [
+              "Description",
+              "Intel(R) Wi-Fi 6 AX200",
+              false
+            ],
+            [
+              "État",
+              "Connecté",
+              true
+            ],
+            [
+              "Débit",
+              "866.7 Mbps",
+              true
+            ],
+            [
+              "Adresse MAC",
+              "AA-BB-CC-DD-EE-FF",
+              false
+            ]
+          ]
+        ],
+        [
+          "VPN (interface virtuelle)",
+          "",
+          "",
+          [
+            [
+              "Adresse IPv4",
+              "10.0.0.2, 10.0.0.3",
+              true
+            ],
+            [
+              "Serveurs DNS",
+              "fe80::1%4, 2001:db8::1",
+              true
+            ]
+          ]
+        ]
+      ],
+      "Audio": [
+        [
+          "Périphériques audio",
+          "",
+          "",
+          [
+            [
+              "HD Audio",
+              "OK",
+              false
+            ],
+            [
+              "HD Audio",
+              "X · OK",
+              false
+            ],
+            [
+              "Micro",
+              "Détecté",
+              false
+            ]
+          ]
+        ]
+      ],
+      "Batterie": [
+        [
+          "Batterie",
+          "",
+          "",
+          [
+            [
+              "Nom",
+              "L20C4PC0",
+              false
+            ],
+            [
+              "Charge",
+              "83 %",
+              true
+            ],
+            [
+              "État",
+              "Sur secteur",
+              true
+            ],
+            [
+              "Capacité d'origine",
+              "80000 mWh",
+              false
+            ],
+            [
+              "Capacité à pleine charge",
+              "30000 mWh",
+              true
+            ],
+            [
+              "Usure",
+              "62 %",
+              true
+            ]
+          ]
+        ]
+      ]
+    },
+    "headings": {
+      "Système": [
+        "LENOVO 82JU",
+        "Microsoft Windows 10 Pro · 22H2"
+      ],
+      "Processeur": [
+        "AMD Ryzen 7 5800H with Radeon Graphics",
+        "8 cœurs · 16 threads"
+      ],
+      "Mémoire": [
+        "8 Go DDR4 DIMM",
+        "1 emplacement(s) sur 4 occupé(s)"
+      ],
+      "Carte mère": [
+        "LENOVO LNVNB161216",
+        "BIOS GKCN59WW"
+      ],
+      "Graphiques": [
+        "Microsoft Basic Display Adapter",
+        "2 adaptateur(s) · 1 écran(s)"
+      ],
+      "Stockage": [
+        "1,5 To de stockage",
+        "2 disque(s) · 2 volume(s)"
+      ],
+      "Réseau": [
+        "Wi-Fi 6 AX200",
+        "1 carte(s) réseau"
+      ],
+      "Audio": [
+        "3 périphérique(s) audio",
+        ""
+      ],
+      "Batterie": [
+        "83 % · usure 62 %",
+        ""
+      ]
+    },
+    "chips": {
+      "ram": [
+        "J1 · MÉMOIRE",
+        "8 Go DDR4",
+        [
+          "1 × 8 Go DIMM"
+        ],
+        "Mémoire en mono-canal",
+        "watch",
+        "Mémoire"
+      ],
+      "disks": [
+        "J2 · STOCKAGE",
+        "1,5 To",
+        [
+          "SSD 512,1 Go + HDD 1 To"
+        ],
+        "Disque défaillant : SAMSUNG MZVLB512HBJQ",
+        "fix",
+        "Stockage"
+      ],
+      "gpu": [
+        "U2 · GRAPHIQUES",
+        "Microsoft Basic Display Adapter",
+        [],
+        "",
+        "fix",
+        "Graphiques"
+      ],
+      "net": [
+        "J3 · RÉSEAU",
+        "Wi-Fi 6 AX200",
+        [
+          "866,7 Mb/s · connecté"
+        ],
+        "",
+        "ok",
+        "Réseau"
+      ],
+      "battery": [
+        "BT1 · BATTERIE",
+        "83 % · usure 62 %",
+        [],
+        "",
+        "fix",
+        "Batterie"
+      ],
+      "bios": [
+        "U3 · BIOS",
+        "GKCN59WW",
+        [],
+        "",
+        "ok",
+        "Carte mère"
+      ],
+      "cpu": [
+        "U1 · PROCESSEUR",
+        "AMD Ryzen 7 5800H",
+        [
+          "8 cœurs · 16 threads",
+          "3,2 GHz max."
+        ],
+        "",
+        "ok",
+        "Processeur"
+      ]
+    },
+    "labels": [
+      "PCB · LENOVO LNVNB161216",
+      "REV SDK0T76463 WIN"
+    ],
+    "sticks": [
+      [
+        "DIMM 0",
+        "P0 CHANNEL A",
+        "Samsung · M471A1K43DB1-CWE · 8 Go · 3200 MT/s annoncés, 2133 MT/s configurés",
+        false
+      ]
+    ],
+    "table": [
+      [
+        "Propriété",
+        "DIMM 0"
+      ],
+      [
+        [
+          "Type",
+          "DDR4"
+        ],
+        [
+          "Format",
+          "DIMM"
+        ],
+        [
+          "Capacité",
+          "8 Go"
+        ],
+        [
+          "Vitesse nominale",
+          "3200 MT/s"
+        ],
+        [
+          "Vitesse configurée",
+          "2133 MT/s"
+        ],
+        [
+          "Fabricant",
+          "Samsung"
+        ],
+        [
+          "Référence",
+          "M471A1K43DB1-CWE"
+        ],
+        [
+          "Numéro de série",
+          "1234ABCD"
+        ],
+        [
+          "Banque",
+          "P0 CHANNEL A"
+        ]
+      ]
+    ],
+    "routes": [
+      [
+        "8 Go",
+        "16 Go",
+        "Ajouter 1 × 8 Go identique ; ou remplacer par 2 × 8 Go"
+      ],
+      [
+        "8 Go",
+        "32 Go",
+        "Ajouter 3 × 8 Go identiques ; ou remplacer par 2 × 16 Go"
+      ],
+      [
+        "8 Go",
+        "64 Go",
+        "Remplacer par 2 × 32 Go"
+      ]
+    ],
+    "text": "ATLAS PC MONITOR — RAPPORT SYSTÈME DE POSTE-01\nGénéré le 11/11/2026 10:30 · Atlas PC Monitor 1.4.0\n\n============================================================\nCONSTATS — 8 À CORRIGER · 10 À SURVEILLER\n============================================================\n\n[À corriger] Windows 10 n'est plus pris en charge\n    Fin du support le 14/10/2025 : ensuite, plus de correctifs de sécurité hors programme ESU.\n    → Passer à Windows 11 si la machine est éligible, sinon envisager le programme ESU ou un remplacement.\n\n[À corriger] Windows n'est pas activé\n    Notification.\n    → Paramètres › Système › Activation.\n\n[À corriger] Disque défaillant : SAMSUNG MZVLB512HBJQ\n    Windows signale une panne imminente (SMART).\n    → Sauvegarder les données sans attendre, puis remplacer le disque.\n\n[À corriger] SSD très usé : SAMSUNG MZVLB512HBJQ\n    Usure de 91 %.\n    → Prévoir le remplacement et vérifier les sauvegardes.\n\n[À corriger] Volume C: presque plein\n    11 Go libres sur 511 Go (2,2 %).\n    → Libérer de l'espace (Nettoyage de disque, fichiers temporaires) : les mises à jour Windows risquent d'échouer.\n\n[À corriger] Pilote graphique générique\n    Microsoft Basic Display Adapter : aucun pilote du fabricant installé.\n    → Installer le pilote NVIDIA, AMD ou Intel : sans lui, ni accélération 3D ni bonne résolution.\n\n[À corriger] 2 périphérique(s) en erreur\n    Périphérique inconnu (classe Net) — code 28 : pilote non installé\n    Périphérique inconnu — code 99 : erreur inconnue\n    → Ouvrir le Gestionnaire de périphériques (devmgmt.msc) : réinstaller le pilote ou le mettre à jour.\n\n[À corriger] Batterie à remplacer\n    Usure de 62 % : capacité ramenée à 38 % de l'origine.\n    → L'autonomie a fortement baissé ; une batterie très usée peut aussi gonfler.\n\n[À surveiller] Non éligible à Windows 11 en l'état\n    Manque : TPM 2.0, démarrage UEFI.\n    → Le TPM et l'UEFI s'activent souvent dans le BIOS (fTPM, PTT, mode UEFI) avant de conclure à un remplacement.\n\n[À surveiller] Démarrage sécurisé désactivé\n    Secure Boot est coupé dans le firmware.\n    → Le réactiver dans le BIOS sauf besoin particulier (autre système, pilote non signé).\n\n[À surveiller] Pas de redémarrage depuis 41 jours\n    Des mises à jour peuvent attendre un redémarrage.\n    → Utiliser « Redémarrer » : avec le démarrage rapide, « Arrêter » ne remet pas ce compteur à zéro.\n\n[À surveiller] Mémoire en mono-canal\n    Une seule barrette installée (3 emplacement(s) libre(s)).\n    → Ajouter une barrette identique double la bande passante mémoire : gain net en jeu et avec une puce graphique intégrée.\n\n[À surveiller] Mémoire sous sa vitesse nominale\n    DIMM 0 : 3200 MT/s annoncés, 2133 MT/s configurés.\n    → Vérifier le profil XMP/EXPO dans le BIOS. Des barrettes mélangées ou quatre barrettes peuvent aussi imposer une vitesse plus basse.\n\n[À surveiller] Mémoire presque saturée\n    97 % utilisés au moment de l'analyse.\n    → Repérer les programmes gourmands dans le Gestionnaire des tâches ; ajouter de la mémoire si c'est habituel.\n\n[À surveiller] Disque chaud : SAMSUNG MZVLB512HBJQ\n    71 °C au moment de l'analyse.\n    → Vérifier la ventilation, ou ajouter un dissipateur sur un SSD NVMe.\n\n[À surveiller] Disque en alerte : ST1000LM035\n    État de santé « Avertissement » selon Windows.\n    → Faire une sauvegarde et contrôler les attributs SMART avec l'outil du fabricant.\n\n[À surveiller] Volume D: bien rempli\n    8,5 Go libres sur 100 Go (8,5 %).\n    → Prévoir un nettoyage ou plus d'espace de stockage.\n\n[À surveiller] Pilote graphique ancien\n    AMD Radeon RX 580 : pilote du 02/01/2023 (environ 46 mois).\n    → Mettre à jour depuis le site du fabricant de la carte ou de l'ordinateur.\n\n[À noter] Volume système C: non chiffré\n    BitLocker n'est pas actif.\n    → Sur un portable, le chiffrement protège les données en cas de vol.\n\n[À noter] 1 périphérique(s) désactivé(s)\n    Caméra <x> & co — code 22 : désactivé\n    → Normal s'ils ont été coupés volontairement.\n\n============================================================\nSYSTÈME\n============================================================\n\nOrdinateur\n----------\nNom de l'ordinateur : POSTE-01\nFabricant           : LENOVO\nModèle              : 82JU\nFamille             : Legion 5 15ACH6H\nType de système     : x64-based PC\nDomaine             : atelier.local\nHyperviseur détecté : Oui\n\nWindows\n-------\nÉdition           : Microsoft Windows 10 Pro\nVersion           : 22H2\nNuméro de version : 10.0.26100\nBuild             : 19045\nArchitecture      : 64 bits\nInstallé le       : 12/01/2025 09:30\nDernier démarrage : 01/10/2026 08:00\nAllumé depuis     : 41 j 2 h\nActivation        : Notification\nLicence           : Windows(R) Operating System, OEM_DM channel\n\nSécurité\n--------\nMode de démarrage               : BIOS hérité (Legacy)\nDémarrage sécurisé              : Désactivé\nTPM activé                      : Oui\nVersion de la spécification TPM : 1.2, 2, 3\nSession administrateur          : Oui\n\nAnalyse\n-------\nDurée de l'analyse   : 4,1 s\nSource la plus lente : activation Windows (2,3 s)\n\nPériphériques en erreur\n-----------------------\nPériphérique inconnu (classe Net) : Code 28 : pilote non installé\nCaméra <x> & co                   : Code 22 : désactivé\nPériphérique inconnu              : Code 99 : erreur inconnue\n\n============================================================\nPROCESSEUR\n============================================================\n\nProcesseur\n----------\nModèle                                  : AMD Ryzen 7 5800H with Radeon Graphics\nFabricant                               : AuthenticAMD\nSocket                                  : FP6\nCœurs                                   : 8\nThreads                                 : 16\nFréquence maximale                      : 3,2 GHz\nFréquence actuelle                      : 3,2 GHz\nCache L2                                : 4 Mo\nCache L3                                : 16 Mo\nVirtualisation activée dans le firmware : Oui\nCharge                                  : 7 %\n\n============================================================\nMÉMOIRE\n============================================================\n\nSynthèse\n--------\nMémoire installée                  : 8 Go\nMémoire utilisable par Windows     : 15,9 Go\nUtilisée                           : 15,4 Go\nDisponible                         : 512 Mo\nEmplacements occupés               : 1 sur 4\nCapacité maximale de la carte mère : 128 Go\n\nÉvolution possible\n------------------\nConfiguration actuelle : 8 Go installés : 1 × 8 Go DDR4 DIMM ; emplacements occupés : 1 sur 4.\nBarrettes à acheter    : DDR4 DIMM 3200 MT/s\nPasser à 16 Go         : Ajouter 1 × 8 Go identique ; ou remplacer par 2 × 8 Go\nPasser à 32 Go         : Ajouter 3 × 8 Go identiques ; ou remplacer par 2 × 16 Go\nPasser à 64 Go         : Remplacer par 2 × 32 Go\nMaximum déclaré par la carte mère : 128 Go. Valeur souvent prudente : vérifier la fiche du fabricant. Pour un double canal stable avec un profil XMP/EXPO, préférer un kit de barrettes identiques.\n\nBarrette 1 — DIMM 0\n-------------------\nEmplacement        : DIMM 0\nBanque             : P0 CHANNEL A\nType               : DDR4\nFormat             : DIMM\nCapacité           : 8 Go\nVitesse nominale   : 3200 MT/s\nVitesse configurée : 2133 MT/s\nFabricant          : Samsung\nRéférence          : M471A1K43DB1-CWE\nNuméro de série    : 1234ABCD\n\n============================================================\nCARTE MÈRE\n============================================================\n\nCarte mère\n----------\nFabricant       : LENOVO\nModèle          : LNVNB161216\nRévision        : SDK0T76463 WIN\nNuméro de série : PF3ABCDE\n\nBIOS / UEFI\n-----------\nFabricant                     : LENOVO\nVersion                       : GKCN59WW\nDate                          : 14/08/2023\nNuméro de série de la machine : PF3ABCDE\n\nZones thermiques ACPI\n---------------------\nTZ0 : 47,5 °C\n\n============================================================\nGRAPHIQUES\n============================================================\n\nCarte graphique 1\n-----------------\nModèle : Microsoft Basic Display Adapter\n\nCarte graphique 2\n-----------------\nModèle         : AMD Radeon RX 580\nMémoire dédiée : 8 Go\nDate du pilote : 02/01/2023\n\nÉcran\n-----\nNom                  : LEN156FHD\nCode fabricant       : BOE\nDiagonale            : 15,3 pouces (34 × 19 cm)\nAnnée de fabrication : 2020\nNuméro de série      : 0\n\n============================================================\nSTOCKAGE\n============================================================\n\nDisque 1 — SAMSUNG MZVLB512HBJQ\n-------------------------------\nModèle                   : SAMSUNG MZVLB512HBJQ\nType                     : SSD\nInterface                : NVMe\nCapacité                 : 512,1 Go\nÉtat de santé            : Défaillant\nÉtat opérationnel        : OK\nTempérature              : 71 °C\nHeures de fonctionnement : 5120 h\nUsure                    : 91 %\nErreurs de lecture       : 0\nFirmware                 : EXF7201Q\nNuméro de série          : S4EWNX0R\n\nDisque 2 — ST1000LM035\n----------------------\nModèle            : ST1000LM035\nType              : Disque dur (HDD)\nInterface         : SATA\nCapacité          : 1 To\nÉtat de santé     : Avertissement\nÉtat opérationnel : OK\nFirmware          : LCM2\nNuméro de série   : WL1ABCDE\n\nVolumes\n-------\nVolume C: : Disque local · 511 Go · 11 Go libres · NTFS\nVolume D: : Data · 100 Go · 8,5 Go libres · NTFS\n\nBitLocker\n---------\nVolume C: : Protection désactivée · chiffré à 0 %\n\n============================================================\nRÉSEAU\n============================================================\n\nWi-Fi\n-----\nDescription : Intel(R) Wi-Fi 6 AX200\nÉtat        : Connecté\nDébit       : 866.7 Mbps\nAdresse MAC : AA-BB-CC-DD-EE-FF\n\nVPN (interface virtuelle)\n-------------------------\nAdresse IPv4 : 10.0.0.2, 10.0.0.3\nServeurs DNS : fe80::1%4, 2001:db8::1\n\n============================================================\nAUDIO\n============================================================\n\nPériphériques audio\n-------------------\nHD Audio : OK\nHD Audio : X · OK\nMicro    : Détecté\n\n============================================================\nBATTERIE\n============================================================\n\nBatterie\n--------\nNom                      : L20C4PC0\nCharge                   : 83 %\nÉtat                     : Sur secteur\nCapacité d'origine       : 80000 mWh\nCapacité à pleine charge : 30000 mWh\nUsure                    : 62 %\n",
+    "html": "<!DOCTYPE html>\n<html lang=\"fr\"><head><meta charset=\"utf-8\"><title>Atlas PC Monitor — rapport système de POSTE-01</title><style>body{font-family:'Segoe UI',system-ui,sans-serif;margin:2rem auto;max-width:60rem;padding:0 1rem;color:#172333;background:#f3f6fa}h1{font-size:1.5rem;margin-bottom:.2rem}h2{margin-top:2rem;border-bottom:2px solid #13865f;padding-bottom:.3rem}h3{margin:1.2rem 0 .4rem;font-size:1rem}p.meta,p.note{color:#637386}table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #d5dee8}td{padding:.45rem .8rem;border-top:1px solid #e5ebf2;vertical-align:top}td:first-child{width:38%;color:#637386}.finding{background:#fff;border:1px solid #d5dee8;border-left:5px solid #13865f;padding:.6rem .9rem;margin:.5rem 0;break-inside:avoid}.finding p{margin:.3rem 0}.finding .advice{color:#637386}.chip{font-size:.75rem;font-weight:700;text-transform:uppercase;margin-right:.6rem}.finding.fix{border-left-color:#c0392b}.finding.fix .chip{color:#c0392b}.finding.watch{border-left-color:#b87410}.finding.watch .chip{color:#98620a}.finding.info{border-left-color:#2766b2}.finding.info .chip{color:#2766b2}.finding.ok{border-left-color:#13865f}.finding.ok .chip{color:#13865f}@media print{body{background:#fff;margin:0}}</style></head><body>\n<h1>Atlas PC Monitor — rapport système de POSTE-01</h1><p class=\"meta\">Généré le 11/11/2026 10:30 · Atlas PC Monitor 1.4.0</p>\n<h2>Constats — 8 à corriger · 10 à surveiller</h2><div class=\"findings\">\n<div class=\"finding fix\"><span class=\"chip\">À corriger</span><strong>Windows 10 n&#x27;est plus pris en charge</strong><p>Fin du support le 14/10/2025 : ensuite, plus de correctifs de sécurité hors programme ESU.</p><p class=\"advice\">→ Passer à Windows 11 si la machine est éligible, sinon envisager le programme ESU ou un remplacement.</p></div>\n<div class=\"finding fix\"><span class=\"chip\">À corriger</span><strong>Windows n&#x27;est pas activé</strong><p>Notification.</p><p class=\"advice\">→ Paramètres › Système › Activation.</p></div>\n<div class=\"finding fix\"><span class=\"chip\">À corriger</span><strong>Disque défaillant : SAMSUNG MZVLB512HBJQ</strong><p>Windows signale une panne imminente (SMART).</p><p class=\"advice\">→ Sauvegarder les données sans attendre, puis remplacer le disque.</p></div>\n<div class=\"finding fix\"><span class=\"chip\">À corriger</span><strong>SSD très usé : SAMSUNG MZVLB512HBJQ</strong><p>Usure de 91 %.</p><p class=\"advice\">→ Prévoir le remplacement et vérifier les sauvegardes.</p></div>\n<div class=\"finding fix\"><span class=\"chip\">À corriger</span><strong>Volume C: presque plein</strong><p>11 Go libres sur 511 Go (2,2 %).</p><p class=\"advice\">→ Libérer de l&#x27;espace (Nettoyage de disque, fichiers temporaires) : les mises à jour Windows risquent d&#x27;échouer.</p></div>\n<div class=\"finding fix\"><span class=\"chip\">À corriger</span><strong>Pilote graphique générique</strong><p>Microsoft Basic Display Adapter : aucun pilote du fabricant installé.</p><p class=\"advice\">→ Installer le pilote NVIDIA, AMD ou Intel : sans lui, ni accélération 3D ni bonne résolution.</p></div>\n<div class=\"finding fix\"><span class=\"chip\">À corriger</span><strong>2 périphérique(s) en erreur</strong><p>Périphérique inconnu (classe Net) — code 28 : pilote non installé<br>Périphérique inconnu — code 99 : erreur inconnue</p><p class=\"advice\">→ Ouvrir le Gestionnaire de périphériques (devmgmt.msc) : réinstaller le pilote ou le mettre à jour.</p></div>\n<div class=\"finding fix\"><span class=\"chip\">À corriger</span><strong>Batterie à remplacer</strong><p>Usure de 62 % : capacité ramenée à 38 % de l&#x27;origine.</p><p class=\"advice\">→ L&#x27;autonomie a fortement baissé ; une batterie très usée peut aussi gonfler.</p></div>\n<div class=\"finding watch\"><span class=\"chip\">À surveiller</span><strong>Non éligible à Windows 11 en l&#x27;état</strong><p>Manque : TPM 2.0, démarrage UEFI.</p><p class=\"advice\">→ Le TPM et l&#x27;UEFI s&#x27;activent souvent dans le BIOS (fTPM, PTT, mode UEFI) avant de conclure à un remplacement.</p></div>\n<div class=\"finding watch\"><span class=\"chip\">À surveiller</span><strong>Démarrage sécurisé désactivé</strong><p>Secure Boot est coupé dans le firmware.</p><p class=\"advice\">→ Le réactiver dans le BIOS sauf besoin particulier (autre système, pilote non signé).</p></div>\n<div class=\"finding watch\"><span class=\"chip\">À surveiller</span><strong>Pas de redémarrage depuis 41 jours</strong><p>Des mises à jour peuvent attendre un redémarrage.</p><p class=\"advice\">→ Utiliser « Redémarrer » : avec le démarrage rapide, « Arrêter » ne remet pas ce compteur à zéro.</p></div>\n<div class=\"finding watch\"><span class=\"chip\">À surveiller</span><strong>Mémoire en mono-canal</strong><p>Une seule barrette installée (3 emplacement(s) libre(s)).</p><p class=\"advice\">→ Ajouter une barrette identique double la bande passante mémoire : gain net en jeu et avec une puce graphique intégrée.</p></div>\n<div class=\"finding watch\"><span class=\"chip\">À surveiller</span><strong>Mémoire sous sa vitesse nominale</strong><p>DIMM 0 : 3200 MT/s annoncés, 2133 MT/s configurés.</p><p class=\"advice\">→ Vérifier le profil XMP/EXPO dans le BIOS. Des barrettes mélangées ou quatre barrettes peuvent aussi imposer une vitesse plus basse.</p></div>\n<div class=\"finding watch\"><span class=\"chip\">À surveiller</span><strong>Mémoire presque saturée</strong><p>97 % utilisés au moment de l&#x27;analyse.</p><p class=\"advice\">→ Repérer les programmes gourmands dans le Gestionnaire des tâches ; ajouter de la mémoire si c&#x27;est habituel.</p></div>\n<div class=\"finding watch\"><span class=\"chip\">À surveiller</span><strong>Disque chaud : SAMSUNG MZVLB512HBJQ</strong><p>71 °C au moment de l&#x27;analyse.</p><p class=\"advice\">→ Vérifier la ventilation, ou ajouter un dissipateur sur un SSD NVMe.</p></div>\n<div class=\"finding watch\"><span class=\"chip\">À surveiller</span><strong>Disque en alerte : ST1000LM035</strong><p>État de santé « Avertissement » selon Windows.</p><p class=\"advice\">→ Faire une sauvegarde et contrôler les attributs SMART avec l&#x27;outil du fabricant.</p></div>\n<div class=\"finding watch\"><span class=\"chip\">À surveiller</span><strong>Volume D: bien rempli</strong><p>8,5 Go libres sur 100 Go (8,5 %).</p><p class=\"advice\">→ Prévoir un nettoyage ou plus d&#x27;espace de stockage.</p></div>\n<div class=\"finding watch\"><span class=\"chip\">À surveiller</span><strong>Pilote graphique ancien</strong><p>AMD Radeon RX 580 : pilote du 02/01/2023 (environ 46 mois).</p><p class=\"advice\">→ Mettre à jour depuis le site du fabricant de la carte ou de l&#x27;ordinateur.</p></div>\n<div class=\"finding info\"><span class=\"chip\">À noter</span><strong>Volume système C: non chiffré</strong><p>BitLocker n&#x27;est pas actif.</p><p class=\"advice\">→ Sur un portable, le chiffrement protège les données en cas de vol.</p></div>\n<div class=\"finding info\"><span class=\"chip\">À noter</span><strong>1 périphérique(s) désactivé(s)</strong><p>Caméra &lt;x&gt; &amp; co — code 22 : désactivé</p><p class=\"advice\">→ Normal s&#x27;ils ont été coupés volontairement.</p></div>\n</div>\n<h2>Système</h2>\n<h3>Ordinateur</h3>\n<table><tr><td>Nom de l&#x27;ordinateur</td><td>POSTE-01</td></tr><tr><td>Fabricant</td><td>LENOVO</td></tr><tr><td>Modèle</td><td>82JU</td></tr><tr><td>Famille</td><td>Legion 5 15ACH6H</td></tr><tr><td>Type de système</td><td>x64-based PC</td></tr><tr><td>Domaine</td><td>atelier.local</td></tr><tr><td>Hyperviseur détecté</td><td>Oui</td></tr></table>\n<h3>Windows</h3>\n<table><tr><td>Édition</td><td>Microsoft Windows 10 Pro</td></tr><tr><td>Version</td><td>22H2</td></tr><tr><td>Numéro de version</td><td>10.0.26100</td></tr><tr><td>Build</td><td>19045</td></tr><tr><td>Architecture</td><td>64 bits</td></tr><tr><td>Installé le</td><td>12/01/2025 09:30</td></tr><tr><td>Dernier démarrage</td><td>01/10/2026 08:00</td></tr><tr><td>Allumé depuis</td><td>41 j 2 h</td></tr><tr><td>Activation</td><td>Notification</td></tr><tr><td>Licence</td><td>Windows(R) Operating System, OEM_DM channel</td></tr></table>\n<h3>Sécurité</h3>\n<table><tr><td>Mode de démarrage</td><td>BIOS hérité (Legacy)</td></tr><tr><td>Démarrage sécurisé</td><td>Désactivé</td></tr><tr><td>TPM activé</td><td>Oui</td></tr><tr><td>Version de la spécification TPM</td><td>1.2, 2, 3</td></tr><tr><td>Session administrateur</td><td>Oui</td></tr></table>\n<h3>Analyse</h3>\n<table><tr><td>Durée de l&#x27;analyse</td><td>4,1 s</td></tr><tr><td>Source la plus lente</td><td>activation Windows (2,3 s)</td></tr></table>\n<h3>Périphériques en erreur</h3>\n<table><tr><td>Périphérique inconnu (classe Net)</td><td>Code 28 : pilote non installé</td></tr><tr><td>Caméra &lt;x&gt; &amp; co</td><td>Code 22 : désactivé</td></tr><tr><td>Périphérique inconnu</td><td>Code 99 : erreur inconnue</td></tr></table>\n<h2>Processeur</h2>\n<h3>Processeur</h3>\n<table><tr><td>Modèle</td><td>AMD Ryzen 7 5800H with Radeon Graphics</td></tr><tr><td>Fabricant</td><td>AuthenticAMD</td></tr><tr><td>Socket</td><td>FP6</td></tr><tr><td>Cœurs</td><td>8</td></tr><tr><td>Threads</td><td>16</td></tr><tr><td>Fréquence maximale</td><td>3,2 GHz</td></tr><tr><td>Fréquence actuelle</td><td>3,2 GHz</td></tr><tr><td>Cache L2</td><td>4 Mo</td></tr><tr><td>Cache L3</td><td>16 Mo</td></tr><tr><td>Virtualisation activée dans le firmware</td><td>Oui</td></tr><tr><td>Charge</td><td>7 %</td></tr></table>\n<h2>Mémoire</h2>\n<h3>Synthèse</h3>\n<table><tr><td>Mémoire installée</td><td>8 Go</td></tr><tr><td>Mémoire utilisable par Windows</td><td>15,9 Go</td></tr><tr><td>Utilisée</td><td>15,4 Go</td></tr><tr><td>Disponible</td><td>512 Mo</td></tr><tr><td>Emplacements occupés</td><td>1 sur 4</td></tr><tr><td>Capacité maximale de la carte mère</td><td>128 Go</td></tr></table>\n<h3>Évolution possible</h3>\n<table><tr><td>Configuration actuelle</td><td>8 Go installés : 1 × 8 Go DDR4 DIMM ; emplacements occupés : 1 sur 4.</td></tr><tr><td>Barrettes à acheter</td><td>DDR4 DIMM 3200 MT/s</td></tr><tr><td>Passer à 16 Go</td><td>Ajouter 1 × 8 Go identique ; ou remplacer par 2 × 8 Go</td></tr><tr><td>Passer à 32 Go</td><td>Ajouter 3 × 8 Go identiques ; ou remplacer par 2 × 16 Go</td></tr><tr><td>Passer à 64 Go</td><td>Remplacer par 2 × 32 Go</td></tr></table>\n<p class=\"meta\">Maximum déclaré par la carte mère : 128 Go. Valeur souvent prudente : vérifier la fiche du fabricant. Pour un double canal stable avec un profil XMP/EXPO, préférer un kit de barrettes identiques.</p>\n<h3>Barrette 1 — DIMM 0</h3>\n<table><tr><td>Emplacement</td><td>DIMM 0</td></tr><tr><td>Banque</td><td>P0 CHANNEL A</td></tr><tr><td>Type</td><td>DDR4</td></tr><tr><td>Format</td><td>DIMM</td></tr><tr><td>Capacité</td><td>8 Go</td></tr><tr><td>Vitesse nominale</td><td>3200 MT/s</td></tr><tr><td>Vitesse configurée</td><td>2133 MT/s</td></tr><tr><td>Fabricant</td><td>Samsung</td></tr><tr><td>Référence</td><td>M471A1K43DB1-CWE</td></tr><tr><td>Numéro de série</td><td>1234ABCD</td></tr></table>\n<h2>Carte mère</h2>\n<h3>Carte mère</h3>\n<table><tr><td>Fabricant</td><td>LENOVO</td></tr><tr><td>Modèle</td><td>LNVNB161216</td></tr><tr><td>Révision</td><td>SDK0T76463 WIN</td></tr><tr><td>Numéro de série</td><td>PF3ABCDE</td></tr></table>\n<h3>BIOS / UEFI</h3>\n<table><tr><td>Fabricant</td><td>LENOVO</td></tr><tr><td>Version</td><td>GKCN59WW</td></tr><tr><td>Date</td><td>14/08/2023</td></tr><tr><td>Numéro de série de la machine</td><td>PF3ABCDE</td></tr></table>\n<h3>Zones thermiques ACPI</h3>\n<table><tr><td>TZ0</td><td>47,5 °C</td></tr></table>\n<h2>Graphiques</h2>\n<h3>Carte graphique 1</h3>\n<table><tr><td>Modèle</td><td>Microsoft Basic Display Adapter</td></tr></table>\n<h3>Carte graphique 2</h3>\n<table><tr><td>Modèle</td><td>AMD Radeon RX 580</td></tr><tr><td>Mémoire dédiée</td><td>8 Go</td></tr><tr><td>Date du pilote</td><td>02/01/2023</td></tr></table>\n<h3>Écran</h3>\n<table><tr><td>Nom</td><td>LEN156FHD</td></tr><tr><td>Code fabricant</td><td>BOE</td></tr><tr><td>Diagonale</td><td>15,3 pouces (34 × 19 cm)</td></tr><tr><td>Année de fabrication</td><td>2020</td></tr><tr><td>Numéro de série</td><td>0</td></tr></table>\n<h2>Stockage</h2>\n<h3>Disque 1 — SAMSUNG MZVLB512HBJQ</h3>\n<table><tr><td>Modèle</td><td>SAMSUNG MZVLB512HBJQ</td></tr><tr><td>Type</td><td>SSD</td></tr><tr><td>Interface</td><td>NVMe</td></tr><tr><td>Capacité</td><td>512,1 Go</td></tr><tr><td>État de santé</td><td>Défaillant</td></tr><tr><td>État opérationnel</td><td>OK</td></tr><tr><td>Température</td><td>71 °C</td></tr><tr><td>Heures de fonctionnement</td><td>5120 h</td></tr><tr><td>Usure</td><td>91 %</td></tr><tr><td>Erreurs de lecture</td><td>0</td></tr><tr><td>Firmware</td><td>EXF7201Q</td></tr><tr><td>Numéro de série</td><td>S4EWNX0R</td></tr></table>\n<h3>Disque 2 — ST1000LM035</h3>\n<table><tr><td>Modèle</td><td>ST1000LM035</td></tr><tr><td>Type</td><td>Disque dur (HDD)</td></tr><tr><td>Interface</td><td>SATA</td></tr><tr><td>Capacité</td><td>1 To</td></tr><tr><td>État de santé</td><td>Avertissement</td></tr><tr><td>État opérationnel</td><td>OK</td></tr><tr><td>Firmware</td><td>LCM2</td></tr><tr><td>Numéro de série</td><td>WL1ABCDE</td></tr></table>\n<h3>Volumes</h3>\n<table><tr><td>Volume C:</td><td>Disque local · 511 Go · 11 Go libres · NTFS</td></tr><tr><td>Volume D:</td><td>Data · 100 Go · 8,5 Go libres · NTFS</td></tr></table>\n<h3>BitLocker</h3>\n<table><tr><td>Volume C:</td><td>Protection désactivée · chiffré à 0 %</td></tr></table>\n<h2>Réseau</h2>\n<h3>Wi-Fi</h3>\n<table><tr><td>Description</td><td>Intel(R) Wi-Fi 6 AX200</td></tr><tr><td>État</td><td>Connecté</td></tr><tr><td>Débit</td><td>866.7 Mbps</td></tr><tr><td>Adresse MAC</td><td>AA-BB-CC-DD-EE-FF</td></tr></table>\n<h3>VPN (interface virtuelle)</h3>\n<table><tr><td>Adresse IPv4</td><td>10.0.0.2, 10.0.0.3</td></tr><tr><td>Serveurs DNS</td><td>fe80::1%4, 2001:db8::1</td></tr></table>\n<h2>Audio</h2>\n<h3>Périphériques audio</h3>\n<table><tr><td>HD Audio</td><td>OK</td></tr><tr><td>HD Audio</td><td>X · OK</td></tr><tr><td>Micro</td><td>Détecté</td></tr></table>\n<h2>Batterie</h2>\n<h3>Batterie</h3>\n<table><tr><td>Nom</td><td>L20C4PC0</td></tr><tr><td>Charge</td><td>83 %</td></tr><tr><td>État</td><td>Sur secteur</td></tr><tr><td>Capacité d&#x27;origine</td><td>80000 mWh</td></tr><tr><td>Capacité à pleine charge</td><td>30000 mWh</td></tr><tr><td>Usure</td><td>62 %</td></tr></table>\n</body></html>\n",
+    "json": "{\n  \"atlas_version\": \"1.4.0\",\n  \"captured_at\": \"2026-11-11T10:30:00+01:00\",\n  \"system\": {\n    \"computer\": \"POSTE-01\",\n    \"platform\": \"Windows-11\",\n    \"architecture\": \"AMD64\"\n  },\n  \"admin\": true,\n  \"machine\": {\n    \"Manufacturer\": \"LENOVO\",\n    \"Model\": \"82JU\",\n    \"SystemFamily\": \"Legion 5 15ACH6H\",\n    \"SystemType\": \"x64-based PC\",\n    \"TotalPhysicalMemory\": 17089869184,\n    \"HypervisorPresent\": true,\n    \"PartOfDomain\": true,\n    \"Domain\": \"atelier.local\"\n  },\n  \"bios\": {\n    \"Manufacturer\": \"LENOVO\",\n    \"Version\": \"GKCN59WW\",\n    \"ReleaseDate\": \"2023-08-14\",\n    \"SerialNumber\": \"PF3ABCDE\"\n  },\n  \"secureboot\": {\n    \"Enabled\": false\n  },\n  \"os\": {\n    \"Caption\": \"Microsoft Windows 10 Pro\",\n    \"Version\": \"10.0.26100\",\n    \"BuildNumber\": \"19045\",\n    \"DisplayVersion\": \"22H2\",\n    \"OSArchitecture\": \"64 bits\",\n    \"TotalVisibleMemorySize\": 16689325,\n    \"FreePhysicalMemory\": 524288,\n    \"InstallDate\": \"2025-01-12T09:30:00\",\n    \"LastBootUpTime\": \"2026-10-01T08:00:00\",\n    \"FirmwareType\": \"Legacy\"\n  },\n  \"board\": {\n    \"Manufacturer\": \"LENOVO\",\n    \"Product\": \"LNVNB161216\",\n    \"Version\": \"SDK0T76463 WIN\",\n    \"SerialNumber\": \"PF3ABCDE\"\n  },\n  \"memoryarray\": {\n    \"MemoryDevices\": 4,\n    \"MaxCapacity\": 134217728\n  },\n  \"tpm\": {\n    \"IsEnabled_InitialValue\": true,\n    \"SpecVersion\": \"1.2, 2, 3\"\n  },\n  \"cpu\": [\n    {\n      \"Name\": \"AMD Ryzen 7 5800H with Radeon Graphics\",\n      \"Manufacturer\": \"AuthenticAMD\",\n      \"NumberOfCores\": 8,\n      \"NumberOfLogicalProcessors\": 16,\n      \"MaxClockSpeed\": 3201,\n      \"CurrentClockSpeed\": 3201,\n      \"SocketDesignation\": \"FP6\",\n      \"L2CacheSize\": 4096,\n      \"L3CacheSize\": 16384,\n      \"VirtualizationFirmwareEnabled\": true,\n      \"LoadPercentage\": 7\n    }\n  ],\n  \"ram\": [\n    {\n      \"Manufacturer\": \"Samsung\",\n      \"PartNumber\": \"M471A1K43DB1-CWE \",\n      \"SerialNumber\": \"1234ABCD\",\n      \"Capacity\": 8589934592,\n      \"Speed\": 3200,\n      \"ConfiguredClockSpeed\": 2133,\n      \"DeviceLocator\": \"DIMM 0\",\n      \"BankLabel\": \"P0 CHANNEL A\",\n      \"SMBIOSMemoryType\": 26,\n      \"FormFactor\": 8\n    }\n  ],\n  \"gpu\": [\n    {\n      \"Name\": \"Microsoft Basic Display Adapter\",\n      \"VRAM\": null\n    },\n    {\n      \"Name\": \"AMD Radeon RX 580\",\n      \"VRAM\": 8589934592,\n      \"VRAMSource\": \"registre\",\n      \"DriverDate\": \"2023-01-02\"\n    }\n  ],\n  \"disks\": [\n    {\n      \"Model\": \"SAMSUNG MZVLB512HBJQ\",\n      \"MediaType\": \"SSD\",\n      \"BusType\": \"NVMe\",\n      \"Size\": 512110190592,\n      \"Health\": \"Unhealthy\",\n      \"Status\": \"OK\",\n      \"SerialNumber\": \"S4EWNX0R\",\n      \"Firmware\": \"EXF7201Q\",\n      \"Temperature\": 71,\n      \"PowerOnHours\": 5120,\n      \"Wear\": 91,\n      \"ReadErrors\": 0\n    },\n    {\n      \"Model\": \"ST1000LM035\",\n      \"MediaType\": \"3\",\n      \"BusType\": \"11\",\n      \"Size\": 1000204886016,\n      \"Health\": \"Warning\",\n      \"Status\": \"OK\",\n      \"SerialNumber\": \"WL1ABCDE\",\n      \"Firmware\": \"LCM2\",\n      \"Temperature\": null,\n      \"PowerOnHours\": null,\n      \"Wear\": null,\n      \"ReadErrors\": null\n    }\n  ],\n  \"volumes\": [\n    {\n      \"DeviceID\": \"C:\",\n      \"VolumeName\": null,\n      \"FileSystem\": \"NTFS\",\n      \"Size\": 511000000000.0,\n      \"FreeSpace\": 11000000000.0\n    },\n    {\n      \"DeviceID\": \"D:\",\n      \"VolumeName\": \"Data\",\n      \"FileSystem\": \"NTFS\",\n      \"Size\": 100000000000.0,\n      \"FreeSpace\": 8500000000.0\n    }\n  ],\n  \"bitlocker\": [\n    {\n      \"MountPoint\": \"C:\",\n      \"Protection\": \"Off\",\n      \"Status\": \"FullyDecrypted\",\n      \"Percent\": 0\n    }\n  ],\n  \"adapters\": [\n    {\n      \"Name\": \"Wi-Fi\",\n      \"InterfaceDescription\": \"Intel(R) Wi-Fi 6 AX200\",\n      \"Status\": \"Up\",\n      \"LinkSpeed\": \"866.7 Mbps\",\n      \"MacAddress\": \"AA-BB-CC-DD-EE-FF\"\n    }\n  ],\n  \"network\": [\n    {\n      \"Name\": \"VPN\",\n      \"IPv4\": \"10.0.0.2, 10.0.0.3\",\n      \"DNS\": \"fe80::1%4, 2001:db8::1\"\n    }\n  ],\n  \"temperatures\": [\n    {\n      \"Name\": \"TZ0\",\n      \"Celsius\": 47.5\n    }\n  ],\n  \"battery\": [\n    {\n      \"Name\": \"L20C4PC0\",\n      \"Charge\": 83,\n      \"Status\": 2,\n      \"FullCapacity\": 30000,\n      \"DesignCapacity\": 80000\n    }\n  ],\n  \"monitors\": [\n    {\n      \"Name\": \"LEN156FHD\",\n      \"Manufacturer\": \"BOE\",\n      \"SerialNumber\": \"0\",\n      \"Year\": 2020,\n      \"WidthCm\": 34,\n      \"HeightCm\": 19\n    }\n  ],\n  \"audio\": [\n    {\n      \"Name\": \"HD Audio\",\n      \"Manufacturer\": null,\n      \"Status\": \"OK\"\n    },\n    {\n      \"Name\": \"HD Audio\",\n      \"Manufacturer\": \"X\",\n      \"Status\": \"OK\"\n    },\n    {\n      \"Name\": \"Micro\"\n    }\n  ],\n  \"license\": [\n    {\n      \"Name\": \"Windows(R), Core edition\",\n      \"Description\": \"Windows(R) Operating System, OEM_DM channel\",\n      \"LicenseStatus\": 5\n    }\n  ],\n  \"pnp\": [\n    {\n      \"Name\": null,\n      \"PNPClass\": \"Net\",\n      \"ConfigManagerErrorCode\": 28\n    },\n    {\n      \"Name\": \"Caméra <x> & co\",\n      \"ConfigManagerErrorCode\": 22\n    },\n    {\n      \"Name\": \"Clé USB\",\n      \"ConfigManagerErrorCode\": 45\n    },\n    {\n      \"Name\": null,\n      \"PNPClass\": null,\n      \"ConfigManagerErrorCode\": 99\n    }\n  ],\n  \"errors\": {},\n  \"memory\": {\n    \"installed\": 8589934592,\n    \"total\": 17089868800,\n    \"free\": 536870912,\n    \"used\": 16552997888,\n    \"percent\": 97\n  },\n  \"scan_seconds\": 4.12,\n  \"timings\": {\n    \"machine\": 120,\n    \"os\": 210,\n    \"disks\": 900,\n    \"license\": 2300,\n    \"cpu\": 80\n  },\n  \"powershell_ms\": 4100\n}",
+    "shared": {
+      "atlas_version": "1.4.0",
+      "captured_at": "2026-11-11T10:30:00+01:00",
+      "system": {
+        "computer": "POSTE-MASQUÉ",
+        "platform": "Windows-11",
+        "architecture": "AMD64"
+      },
+      "admin": true,
+      "machine": {
+        "Manufacturer": "LENOVO",
+        "Model": "82JU",
+        "SystemFamily": "Legion 5 15ACH6H",
+        "SystemType": "x64-based PC",
+        "TotalPhysicalMemory": 17089869184,
+        "HypervisorPresent": true,
+        "PartOfDomain": true,
+        "Domain": "[masqué]"
+      },
+      "bios": {
+        "Manufacturer": "LENOVO",
+        "Version": "GKCN59WW",
+        "ReleaseDate": "2023-08-14",
+        "SerialNumber": "[masqué]"
+      },
+      "secureboot": {
+        "Enabled": false
+      },
+      "os": {
+        "Caption": "Microsoft Windows 10 Pro",
+        "Version": "10.0.26100",
+        "BuildNumber": "19045",
+        "DisplayVersion": "22H2",
+        "OSArchitecture": "64 bits",
+        "TotalVisibleMemorySize": 16689325,
+        "FreePhysicalMemory": 524288,
+        "InstallDate": "2025-01-12T09:30:00",
+        "LastBootUpTime": "2026-10-01T08:00:00",
+        "FirmwareType": "Legacy"
+      },
+      "board": {
+        "Manufacturer": "LENOVO",
+        "Product": "LNVNB161216",
+        "Version": "SDK0T76463 WIN",
+        "SerialNumber": "[masqué]"
+      },
+      "memoryarray": {
+        "MemoryDevices": 4,
+        "MaxCapacity": 134217728
+      },
+      "tpm": {
+        "IsEnabled_InitialValue": true,
+        "SpecVersion": "1.2, 2, 3"
+      },
+      "cpu": [
+        {
+          "Name": "AMD Ryzen 7 5800H with Radeon Graphics",
+          "Manufacturer": "AuthenticAMD",
+          "NumberOfCores": 8,
+          "NumberOfLogicalProcessors": 16,
+          "MaxClockSpeed": 3201,
+          "CurrentClockSpeed": 3201,
+          "SocketDesignation": "FP6",
+          "L2CacheSize": 4096,
+          "L3CacheSize": 16384,
+          "VirtualizationFirmwareEnabled": true,
+          "LoadPercentage": 7
+        }
+      ],
+      "ram": [
+        {
+          "Manufacturer": "Samsung",
+          "PartNumber": "M471A1K43DB1-CWE ",
+          "SerialNumber": "[masqué]",
+          "Capacity": 8589934592,
+          "Speed": 3200,
+          "ConfiguredClockSpeed": 2133,
+          "DeviceLocator": "DIMM 0",
+          "BankLabel": "P0 CHANNEL A",
+          "SMBIOSMemoryType": 26,
+          "FormFactor": 8
+        }
+      ],
+      "gpu": [
+        {
+          "Name": "Microsoft Basic Display Adapter",
+          "VRAM": null
+        },
+        {
+          "Name": "AMD Radeon RX 580",
+          "VRAM": 8589934592,
+          "VRAMSource": "registre",
+          "DriverDate": "2023-01-02"
+        }
+      ],
+      "disks": [
+        {
+          "Model": "SAMSUNG MZVLB512HBJQ",
+          "MediaType": "SSD",
+          "BusType": "NVMe",
+          "Size": 512110190592,
+          "Health": "Unhealthy",
+          "Status": "OK",
+          "SerialNumber": "[masqué]",
+          "Firmware": "EXF7201Q",
+          "Temperature": 71,
+          "PowerOnHours": 5120,
+          "Wear": 91,
+          "ReadErrors": 0
+        },
+        {
+          "Model": "ST1000LM035",
+          "MediaType": "3",
+          "BusType": "11",
+          "Size": 1000204886016,
+          "Health": "Warning",
+          "Status": "OK",
+          "SerialNumber": "[masqué]",
+          "Firmware": "LCM2",
+          "Temperature": null,
+          "PowerOnHours": null,
+          "Wear": null,
+          "ReadErrors": null
+        }
+      ],
+      "volumes": [
+        {
+          "DeviceID": "C:",
+          "VolumeName": null,
+          "FileSystem": "NTFS",
+          "Size": 511000000000.0,
+          "FreeSpace": 11000000000.0
+        },
+        {
+          "DeviceID": "D:",
+          "VolumeName": "Data",
+          "FileSystem": "NTFS",
+          "Size": 100000000000.0,
+          "FreeSpace": 8500000000.0
+        }
+      ],
+      "bitlocker": [
+        {
+          "MountPoint": "C:",
+          "Protection": "Off",
+          "Status": "FullyDecrypted",
+          "Percent": 0
+        }
+      ],
+      "adapters": [
+        {
+          "Name": "Wi-Fi",
+          "InterfaceDescription": "Intel(R) Wi-Fi 6 AX200",
+          "Status": "Up",
+          "LinkSpeed": "866.7 Mbps",
+          "MacAddress": "AA-BB-CC-xx-xx-xx"
+        }
+      ],
+      "network": [
+        {
+          "Name": "VPN",
+          "IPv4": "10.0.0.x, 10.0.0.x",
+          "DNS": "fe80::[masqué], [masqué]"
+        }
+      ],
+      "temperatures": [
+        {
+          "Name": "TZ0",
+          "Celsius": 47.5
+        }
+      ],
+      "battery": [
+        {
+          "Name": "L20C4PC0",
+          "Charge": 83,
+          "Status": 2,
+          "FullCapacity": 30000,
+          "DesignCapacity": 80000
+        }
+      ],
+      "monitors": [
+        {
+          "Name": "LEN156FHD",
+          "Manufacturer": "BOE",
+          "SerialNumber": "[masqué]",
+          "Year": 2020,
+          "WidthCm": 34,
+          "HeightCm": 19
+        }
+      ],
+      "audio": [
+        {
+          "Name": "HD Audio",
+          "Manufacturer": null,
+          "Status": "OK"
+        },
+        {
+          "Name": "HD Audio",
+          "Manufacturer": "X",
+          "Status": "OK"
+        },
+        {
+          "Name": "Micro"
+        }
+      ],
+      "license": [
+        {
+          "Name": "Windows(R), Core edition",
+          "Description": "Windows(R) Operating System, OEM_DM channel",
+          "LicenseStatus": 5
+        }
+      ],
+      "pnp": [
+        {
+          "Name": null,
+          "PNPClass": "Net",
+          "ConfigManagerErrorCode": 28
+        },
+        {
+          "Name": "Caméra <x> & co",
+          "ConfigManagerErrorCode": 22
+        },
+        {
+          "Name": "Clé USB",
+          "ConfigManagerErrorCode": 45
+        },
+        {
+          "Name": null,
+          "PNPClass": null,
+          "ConfigManagerErrorCode": 99
+        }
+      ],
+      "errors": {},
+      "memory": {
+        "installed": 8589934592,
+        "total": 17089868800,
+        "free": 536870912,
+        "used": 16552997888,
+        "percent": 97
+      },
+      "scan_seconds": 4.12,
+      "timings": {
+        "machine": 120,
+        "os": 210,
+        "disks": 900,
+        "license": 2300,
+        "cpu": 80
+      },
+      "powershell_ms": 4100,
+      "anonymized": true
+    },
+    "shared_text": "ATLAS PC MONITOR — RAPPORT SYSTÈME DE POSTE-MASQUÉ\nGénéré le 11/11/2026 10:30 · Atlas PC Monitor 1.4.0 · identifiants masqués (mode partage)\n\n============================================================\nCONSTATS — 8 À CORRIGER · 10 À SURVEILLER\n============================================================\n\n[À corriger] Windows 10 n'est plus pris en charge\n    Fin du support le 14/10/2025 : ensuite, plus de correctifs de sécurité hors programme ESU.\n    → Passer à Windows 11 si la machine est éligible, sinon envisager le programme ESU ou un remplacement.\n\n[À corriger] Windows n'est pas activé\n    Notification.\n    → Paramètres › Système › Activation.\n\n[À corriger] Disque défaillant : SAMSUNG MZVLB512HBJQ\n    Windows signale une panne imminente (SMART).\n    → Sauvegarder les données sans attendre, puis remplacer le disque.\n\n[À corriger] SSD très usé : SAMSUNG MZVLB512HBJQ\n    Usure de 91 %.\n    → Prévoir le remplacement et vérifier les sauvegardes.\n\n[À corriger] Volume C: presque plein\n    11 Go libres sur 511 Go (2,2 %).\n    → Libérer de l'espace (Nettoyage de disque, fichiers temporaires) : les mises à jour Windows risquent d'échouer.\n\n[À corriger] Pilote graphique générique\n    Microsoft Basic Display Adapter : aucun pilote du fabricant installé.\n    → Installer le pilote NVIDIA, AMD ou Intel : sans lui, ni accélération 3D ni bonne résolution.\n\n[À corriger] 2 périphérique(s) en erreur\n    Périphérique inconnu (classe Net) — code 28 : pilote non installé\n    Périphérique inconnu — code 99 : erreur inconnue\n    → Ouvrir le Gestionnaire de périphériques (devmgmt.msc) : réinstaller le pilote ou le mettre à jour.\n\n[À corriger] Batterie à remplacer\n    Usure de 62 % : capacité ramenée à 38 % de l'origine.\n    → L'autonomie a fortement baissé ; une batterie très usée peut aussi gonfler.\n\n[À surveiller] Non éligible à Windows 11 en l'état\n    Manque : TPM 2.0, démarrage UEFI.\n    → Le TPM et l'UEFI s'activent souvent dans le BIOS (fTPM, PTT, mode UEFI) avant de conclure à un remplacement.\n\n[À surveiller] Démarrage sécurisé désactivé\n    Secure Boot est coupé dans le firmware.\n    → Le réactiver dans le BIOS sauf besoin particulier (autre système, pilote non signé).\n\n[À surveiller] Pas de redémarrage depuis 41 jours\n    Des mises à jour peuvent attendre un redémarrage.\n    → Utiliser « Redémarrer » : avec le démarrage rapide, « Arrêter » ne remet pas ce compteur à zéro.\n\n[À surveiller] Mémoire en mono-canal\n    Une seule barrette installée (3 emplacement(s) libre(s)).\n    → Ajouter une barrette identique double la bande passante mémoire : gain net en jeu et avec une puce graphique intégrée.\n\n[À surveiller] Mémoire sous sa vitesse nominale\n    DIMM 0 : 3200 MT/s annoncés, 2133 MT/s configurés.\n    → Vérifier le profil XMP/EXPO dans le BIOS. Des barrettes mélangées ou quatre barrettes peuvent aussi imposer une vitesse plus basse.\n\n[À surveiller] Mémoire presque saturée\n    97 % utilisés au moment de l'analyse.\n    → Repérer les programmes gourmands dans le Gestionnaire des tâches ; ajouter de la mémoire si c'est habituel.\n\n[À surveiller] Disque chaud : SAMSUNG MZVLB512HBJQ\n    71 °C au moment de l'analyse.\n    → Vérifier la ventilation, ou ajouter un dissipateur sur un SSD NVMe.\n\n[À surveiller] Disque en alerte : ST1000LM035\n    État de santé « Avertissement » selon Windows.\n    → Faire une sauvegarde et contrôler les attributs SMART avec l'outil du fabricant.\n\n[À surveiller] Volume D: bien rempli\n    8,5 Go libres sur 100 Go (8,5 %).\n    → Prévoir un nettoyage ou plus d'espace de stockage.\n\n[À surveiller] Pilote graphique ancien\n    AMD Radeon RX 580 : pilote du 02/01/2023 (environ 46 mois).\n    → Mettre à jour depuis le site du fabricant de la carte ou de l'ordinateur.\n\n[À noter] Volume système C: non chiffré\n    BitLocker n'est pas actif.\n    → Sur un portable, le chiffrement protège les données en cas de vol.\n\n[À noter] 1 périphérique(s) désactivé(s)\n    Caméra <x> & co — code 22 : désactivé\n    → Normal s'ils ont été coupés volontairement.\n\n============================================================\nSYSTÈME\n============================================================\n\nOrdinateur\n----------\nNom de l'ordinateur : POSTE-MASQUÉ\nFabricant           : LENOVO\nModèle              : 82JU\nFamille             : Legion 5 15ACH6H\nType de système     : x64-based PC\nDomaine             : [masqué]\nHyperviseur détecté : Oui\n\nWindows\n-------\nÉdition           : Microsoft Windows 10 Pro\nVersion           : 22H2\nNuméro de version : 10.0.26100\nBuild             : 19045\nArchitecture      : 64 bits\nInstallé le       : 12/01/2025 09:30\nDernier démarrage : 01/10/2026 08:00\nAllumé depuis     : 41 j 2 h\nActivation        : Notification\nLicence           : Windows(R) Operating System, OEM_DM channel\n\nSécurité\n--------\nMode de démarrage               : BIOS hérité (Legacy)\nDémarrage sécurisé              : Désactivé\nTPM activé                      : Oui\nVersion de la spécification TPM : 1.2, 2, 3\nSession administrateur          : Oui\n\nAnalyse\n-------\nDurée de l'analyse   : 4,1 s\nSource la plus lente : activation Windows (2,3 s)\n\nPériphériques en erreur\n-----------------------\nPériphérique inconnu (classe Net) : Code 28 : pilote non installé\nCaméra <x> & co                   : Code 22 : désactivé\nPériphérique inconnu              : Code 99 : erreur inconnue\n\n============================================================\nPROCESSEUR\n============================================================\n\nProcesseur\n----------\nModèle                                  : AMD Ryzen 7 5800H with Radeon Graphics\nFabricant                               : AuthenticAMD\nSocket                                  : FP6\nCœurs                                   : 8\nThreads                                 : 16\nFréquence maximale                      : 3,2 GHz\nFréquence actuelle                      : 3,2 GHz\nCache L2                                : 4 Mo\nCache L3                                : 16 Mo\nVirtualisation activée dans le firmware : Oui\nCharge                                  : 7 %\n\n============================================================\nMÉMOIRE\n============================================================\n\nSynthèse\n--------\nMémoire installée                  : 8 Go\nMémoire utilisable par Windows     : 15,9 Go\nUtilisée                           : 15,4 Go\nDisponible                         : 512 Mo\nEmplacements occupés               : 1 sur 4\nCapacité maximale de la carte mère : 128 Go\n\nÉvolution possible\n------------------\nConfiguration actuelle : 8 Go installés : 1 × 8 Go DDR4 DIMM ; emplacements occupés : 1 sur 4.\nBarrettes à acheter    : DDR4 DIMM 3200 MT/s\nPasser à 16 Go         : Ajouter 1 × 8 Go identique ; ou remplacer par 2 × 8 Go\nPasser à 32 Go         : Ajouter 3 × 8 Go identiques ; ou remplacer par 2 × 16 Go\nPasser à 64 Go         : Remplacer par 2 × 32 Go\nMaximum déclaré par la carte mère : 128 Go. Valeur souvent prudente : vérifier la fiche du fabricant. Pour un double canal stable avec un profil XMP/EXPO, préférer un kit de barrettes identiques.\n\nBarrette 1 — DIMM 0\n-------------------\nEmplacement        : DIMM 0\nBanque             : P0 CHANNEL A\nType               : DDR4\nFormat             : DIMM\nCapacité           : 8 Go\nVitesse nominale   : 3200 MT/s\nVitesse configurée : 2133 MT/s\nFabricant          : Samsung\nRéférence          : M471A1K43DB1-CWE\nNuméro de série    : [masqué]\n\n============================================================\nCARTE MÈRE\n============================================================\n\nCarte mère\n----------\nFabricant       : LENOVO\nModèle          : LNVNB161216\nRévision        : SDK0T76463 WIN\nNuméro de série : [masqué]\n\nBIOS / UEFI\n-----------\nFabricant                     : LENOVO\nVersion                       : GKCN59WW\nDate                          : 14/08/2023\nNuméro de série de la machine : [masqué]\n\nZones thermiques ACPI\n---------------------\nTZ0 : 47,5 °C\n\n============================================================\nGRAPHIQUES\n============================================================\n\nCarte graphique 1\n-----------------\nModèle : Microsoft Basic Display Adapter\n\nCarte graphique 2\n-----------------\nModèle         : AMD Radeon RX 580\nMémoire dédiée : 8 Go\nDate du pilote : 02/01/2023\n\nÉcran\n-----\nNom                  : LEN156FHD\nCode fabricant       : BOE\nDiagonale            : 15,3 pouces (34 × 19 cm)\nAnnée de fabrication : 2020\nNuméro de série      : [masqué]\n\n============================================================\nSTOCKAGE\n============================================================\n\nDisque 1 — SAMSUNG MZVLB512HBJQ\n-------------------------------\nModèle                   : SAMSUNG MZVLB512HBJQ\nType                     : SSD\nInterface                : NVMe\nCapacité                 : 512,1 Go\nÉtat de santé            : Défaillant\nÉtat opérationnel        : OK\nTempérature              : 71 °C\nHeures de fonctionnement : 5120 h\nUsure                    : 91 %\nErreurs de lecture       : 0\nFirmware                 : EXF7201Q\nNuméro de série          : [masqué]\n\nDisque 2 — ST1000LM035\n----------------------\nModèle            : ST1000LM035\nType              : Disque dur (HDD)\nInterface         : SATA\nCapacité          : 1 To\nÉtat de santé     : Avertissement\nÉtat opérationnel : OK\nFirmware          : LCM2\nNuméro de série   : [masqué]\n\nVolumes\n-------\nVolume C: : Disque local · 511 Go · 11 Go libres · NTFS\nVolume D: : Data · 100 Go · 8,5 Go libres · NTFS\n\nBitLocker\n---------\nVolume C: : Protection désactivée · chiffré à 0 %\n\n============================================================\nRÉSEAU\n============================================================\n\nWi-Fi\n-----\nDescription : Intel(R) Wi-Fi 6 AX200\nÉtat        : Connecté\nDébit       : 866.7 Mbps\nAdresse MAC : AA-BB-CC-xx-xx-xx\n\nVPN (interface virtuelle)\n-------------------------\nAdresse IPv4 : 10.0.0.x, 10.0.0.x\nServeurs DNS : fe80::[masqué], [masqué]\n\n============================================================\nAUDIO\n============================================================\n\nPériphériques audio\n-------------------\nHD Audio : OK\nHD Audio : X · OK\nMicro    : Détecté\n\n============================================================\nBATTERIE\n============================================================\n\nBatterie\n--------\nNom                      : L20C4PC0\nCharge                   : 83 %\nÉtat                     : Sur secteur\nCapacité d'origine       : 80000 mWh\nCapacité à pleine charge : 30000 mWh\nUsure                    : 62 %\n",
+    "fiche": "<!DOCTYPE html>\n<html lang=\"fr\"><head><meta charset=\"utf-8\"><title>Fiche d&#x27;intervention INT-20261111-1030 — POSTE-01</title><style>\n@page { size: A4; margin: 14mm 14mm 16mm; }\n* { box-sizing: border-box; }\nbody { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 10pt; color: #172333; margin: 0; background: #e9eef4; }\n.sheet { background: #fff; max-width: 210mm; margin: 12px auto; padding: 12mm 14mm; box-shadow: 0 2px 10px rgba(0,0,0,.12); }\nheader { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid #13865f; padding-bottom: 6px; }\nh1 { font-size: 17pt; margin: 0; }\n.meta { text-align: right; color: #637386; font-size: 9pt; line-height: 1.5; }\n.meta strong { color: #172333; }\nh2 { font-size: 9.5pt; text-transform: uppercase; letter-spacing: .04em; color: #13865f; margin: 10px 0 4px; }\n.parties { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 8px; }\n.box { border: 1px solid #d5dee8; border-radius: 4px; padding: 5px 9px; min-height: 40px; }\n.parties .box { min-height: 13mm; }\n.box .label { font-size: 8pt; text-transform: uppercase; color: #637386; display: block; margin-bottom: 2px; }\ntable { width: 100%; border-collapse: collapse; }\ntd { padding: 1.5px 6px; border-bottom: 1px solid #e5ebf2; vertical-align: top; font-size: 9pt; }\ntd:first-child { width: 26%; color: #637386; }\n.finding { border-left: 4px solid #13865f; padding: 2px 0 2px 8px; margin: 3px 0; break-inside: avoid; }\n.finding .chip { font-size: 7.5pt; font-weight: 700; text-transform: uppercase; margin-right: 6px; }\n.finding .detail, .finding .advice { color: #4a5a6c; font-size: 9pt; }\n.finding.fix { border-color: #c0392b; } .finding.fix .chip { color: #c0392b; }\n.finding.watch { border-color: #b87410; } .finding.watch .chip { color: #98620a; }\n.finding.info { border-color: #2766b2; } .finding.info .chip { color: #2766b2; }\n.ok-line { color: #13865f; font-size: 9pt; margin: 4px 0 0; }\n.notes { color: #2766b2; font-size: 9pt; margin: 4px 0 0; }\n.free { border: 1px solid #d5dee8; border-radius: 4px; padding: 5px 9px; white-space: pre-wrap; min-height: 10mm; }\n.free.blank { background: repeating-linear-gradient(#fff 0 6.5mm, #dfe5ec 6.5mm calc(6.5mm + 1px)); min-height: 19.5mm; }\n.signatures { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; break-inside: avoid; }\n.signatures .box { min-height: 22mm; }\nfooter { margin-top: 8px; color: #8c9bad; font-size: 7.5pt; text-align: center; }\n.toolbar { max-width: 210mm; margin: 12px auto 0; text-align: right; }\n.toolbar button { font: inherit; font-weight: 600; padding: 7px 14px; border: 0; border-radius: 4px;\n  background: #13865f; color: #fff; cursor: pointer; }\n@media print {\n  body { background: #fff; }\n  .sheet { box-shadow: none; margin: 0; padding: 0; max-width: none; }\n  .toolbar { display: none; }\n}\n</style></head>\n<body>\n<div class=\"toolbar\"><button onclick=\"window.print()\">Imprimer ou enregistrer en PDF</button></div>\n<div class=\"sheet\">\n<header>\n  <h1>Fiche d'intervention</h1>\n  <div class=\"meta\">Référence <strong>INT-20261111-1030</strong><br>Diagnostic du <strong>11/11/2026 10:30</strong></div>\n</header>\n<div class=\"parties\">\n  <div class=\"box\"><span class=\"label\">Client</span>Mme &lt;Dupont&gt;<br>06</div>\n  <div class=\"box\"><span class=\"label\">Technicien</span>Chris</div>\n</div>\n<h2>Demande du client</h2>\n<div class=\"free\">PC lent\n&amp; bruyant</div>\n<h2>Poste diagnostiqué</h2>\n<table><tr><td>Nom du poste</td><td>POSTE-01</td></tr><tr><td>Fabricant et modèle</td><td>LENOVO · 82JU · Legion 5 15ACH6H</td></tr><tr><td>Numéro de série</td><td>PF3ABCDE</td></tr><tr><td>Windows</td><td>Microsoft Windows 10 Pro · 22H2 · build 19045 · Notification</td></tr><tr><td>Processeur</td><td>AMD Ryzen 7 5800H with Radeon Graphics · 8 cœurs</td></tr><tr><td>Mémoire</td><td>8 Go · 1 barrette(s) · DDR4</td></tr><tr><td>Disque</td><td>SAMSUNG MZVLB512HBJQ · 512,1 Go · SSD · défaillant</td></tr><tr><td>Disque</td><td>ST1000LM035 · 1 To · Disque dur (HDD) · en alerte</td></tr><tr><td>Cartes graphiques</td><td>Microsoft Basic Display Adapter + AMD Radeon RX 580</td></tr><tr><td>Batterie</td><td>usure 62 %</td></tr><tr><td>BIOS / UEFI</td><td>GKCN59WW · 14/08/2023</td></tr></table>\n<h2>Diagnostic automatique — 8 à corriger · 10 à surveiller</h2>\n<div class=\"finding fix\"><span class=\"chip\">À corriger</span><strong>Windows 10 n&#x27;est plus pris en charge</strong><div class=\"detail\">Fin du support le 14/10/2025 : ensuite, plus de correctifs de sécurité hors programme ESU.</div><div class=\"advice\">→ Passer à Windows 11 si la machine est éligible, sinon envisager le programme ESU ou un remplacement.</div></div><div class=\"finding fix\"><span class=\"chip\">À corriger</span><strong>Windows n&#x27;est pas activé</strong><div class=\"detail\">Notification.</div><div class=\"advice\">→ Paramètres › Système › Activation.</div></div><div class=\"finding fix\"><span class=\"chip\">À corriger</span><strong>Disque défaillant : SAMSUNG MZVLB512HBJQ</strong><div class=\"detail\">Windows signale une panne imminente (SMART).</div><div class=\"advice\">→ Sauvegarder les données sans attendre, puis remplacer le disque.</div></div><div class=\"finding fix\"><span class=\"chip\">À corriger</span><strong>SSD très usé : SAMSUNG MZVLB512HBJQ</strong><div class=\"detail\">Usure de 91 %.</div><div class=\"advice\">→ Prévoir le remplacement et vérifier les sauvegardes.</div></div><div class=\"finding fix\"><span class=\"chip\">À corriger</span><strong>Volume C: presque plein</strong><div class=\"detail\">11 Go libres sur 511 Go (2,2 %).</div><div class=\"advice\">→ Libérer de l&#x27;espace (Nettoyage de disque, fichiers temporaires) : les mises à jour Windows risquent d&#x27;échouer.</div></div><div class=\"finding fix\"><span class=\"chip\">À corriger</span><strong>Pilote graphique générique</strong><div class=\"detail\">Microsoft Basic Display Adapter : aucun pilote du fabricant installé.</div><div class=\"advice\">→ Installer le pilote NVIDIA, AMD ou Intel : sans lui, ni accélération 3D ni bonne résolution.</div></div><div class=\"finding fix\"><span class=\"chip\">À corriger</span><strong>2 périphérique(s) en erreur</strong><div class=\"detail\">Périphérique inconnu (classe Net) — code 28 : pilote non installé<br>Périphérique inconnu — code 99 : erreur inconnue</div><div class=\"advice\">→ Ouvrir le Gestionnaire de périphériques (devmgmt.msc) : réinstaller le pilote ou le mettre à jour.</div></div><div class=\"finding fix\"><span class=\"chip\">À corriger</span><strong>Batterie à remplacer</strong><div class=\"detail\">Usure de 62 % : capacité ramenée à 38 % de l&#x27;origine.</div><div class=\"advice\">→ L&#x27;autonomie a fortement baissé ; une batterie très usée peut aussi gonfler.</div></div><div class=\"finding watch\"><span class=\"chip\">À surveiller</span><strong>Non éligible à Windows 11 en l&#x27;état</strong><div class=\"detail\">Manque : TPM 2.0, démarrage UEFI.</div><div class=\"advice\">→ Le TPM et l&#x27;UEFI s&#x27;activent souvent dans le BIOS (fTPM, PTT, mode UEFI) avant de conclure à un remplacement.</div></div><div class=\"finding watch\"><span class=\"chip\">À surveiller</span><strong>Démarrage sécurisé désactivé</strong><div class=\"detail\">Secure Boot est coupé dans le firmware.</div><div class=\"advice\">→ Le réactiver dans le BIOS sauf besoin particulier (autre système, pilote non signé).</div></div><div class=\"finding watch\"><span class=\"chip\">À surveiller</span><strong>Pas de redémarrage depuis 41 jours</strong><div class=\"detail\">Des mises à jour peuvent attendre un redémarrage.</div><div class=\"advice\">→ Utiliser « Redémarrer » : avec le démarrage rapide, « Arrêter » ne remet pas ce compteur à zéro.</div></div><div class=\"finding watch\"><span class=\"chip\">À surveiller</span><strong>Mémoire en mono-canal</strong><div class=\"detail\">Une seule barrette installée (3 emplacement(s) libre(s)).</div><div class=\"advice\">→ Ajouter une barrette identique double la bande passante mémoire : gain net en jeu et avec une puce graphique intégrée.</div></div><div class=\"finding watch\"><span class=\"chip\">À surveiller</span><strong>Mémoire sous sa vitesse nominale</strong><div class=\"detail\">DIMM 0 : 3200 MT/s annoncés, 2133 MT/s configurés.</div><div class=\"advice\">→ Vérifier le profil XMP/EXPO dans le BIOS. Des barrettes mélangées ou quatre barrettes peuvent aussi imposer une vitesse plus basse.</div></div><div class=\"finding watch\"><span class=\"chip\">À surveiller</span><strong>Mémoire presque saturée</strong><div class=\"detail\">97 % utilisés au moment de l&#x27;analyse.</div><div class=\"advice\">→ Repérer les programmes gourmands dans le Gestionnaire des tâches ; ajouter de la mémoire si c&#x27;est habituel.</div></div><div class=\"finding watch\"><span class=\"chip\">À surveiller</span><strong>Disque chaud : SAMSUNG MZVLB512HBJQ</strong><div class=\"detail\">71 °C au moment de l&#x27;analyse.</div><div class=\"advice\">→ Vérifier la ventilation, ou ajouter un dissipateur sur un SSD NVMe.</div></div><div class=\"finding watch\"><span class=\"chip\">À surveiller</span><strong>Disque en alerte : ST1000LM035</strong><div class=\"detail\">État de santé « Avertissement » selon Windows.</div><div class=\"advice\">→ Faire une sauvegarde et contrôler les attributs SMART avec l&#x27;outil du fabricant.</div></div><div class=\"finding watch\"><span class=\"chip\">À surveiller</span><strong>Volume D: bien rempli</strong><div class=\"detail\">8,5 Go libres sur 100 Go (8,5 %).</div><div class=\"advice\">→ Prévoir un nettoyage ou plus d&#x27;espace de stockage.</div></div><div class=\"finding watch\"><span class=\"chip\">À surveiller</span><strong>Pilote graphique ancien</strong><div class=\"detail\">AMD Radeon RX 580 : pilote du 02/01/2023 (environ 46 mois).</div><div class=\"advice\">→ Mettre à jour depuis le site du fabricant de la carte ou de l&#x27;ordinateur.</div></div><p class=\"notes\">À noter : Volume système C: non chiffré · 1 périphérique(s) désactivé(s)</p>\n<h2>Travaux réalisés</h2>\n<div class=\"free blank\"></div>\n<h2>Recommandations</h2>\n<div class=\"free\">- a : b</div>\n<div class=\"signatures\">\n  <div class=\"box\"><span class=\"label\">Signature du technicien</span></div>\n  <div class=\"box\"><span class=\"label\">Signature du client</span></div>\n</div>\n",
+    "diff": [
+      [
+        "Système › Windows",
+        "Édition",
+        "Microsoft Windows 11 Famille",
+        "Microsoft Windows 10 Pro"
+      ],
+      [
+        "Système › Windows",
+        "Version",
+        "24H2",
+        "22H2"
+      ],
+      [
+        "Système › Windows",
+        "Build",
+        "26100",
+        "19045"
+      ],
+      [
+        "Système › Windows",
+        "Activation",
+        "Activé",
+        "Notification"
+      ],
+      [
+        "Système › Sécurité",
+        "Session administrateur",
+        "Non",
+        "Oui"
+      ],
+      [
+        "Mémoire › Synthèse",
+        "Mémoire installée",
+        "16 Go",
+        "8 Go"
+      ],
+      [
+        "Mémoire › Synthèse",
+        "Emplacements occupés",
+        "2 sur 2",
+        "1 sur 4"
+      ],
+      [
+        "Mémoire › Synthèse",
+        "Capacité maximale de la carte mère",
+        "64 Go",
+        "128 Go"
+      ],
+      [
+        "Mémoire › Évolution possible",
+        "Configuration actuelle",
+        "16 Go installés : 2 × 8 Go DDR4 SO-DIMM ; emplacements occupés : 2 sur 2.",
+        "8 Go installés : 1 × 8 Go DDR4 DIMM ; emplacements occupés : 1 sur 4."
+      ],
+      [
+        "Mémoire › Évolution possible",
+        "Barrettes à acheter",
+        "DDR4 SO-DIMM 3200 MT/s",
+        "DDR4 DIMM 3200 MT/s"
+      ],
+      [
+        "Mémoire › Évolution possible",
+        "Passer à 32 Go",
+        "Remplacer par 2 × 16 Go",
+        "Ajouter 3 × 8 Go identiques ; ou remplacer par 2 × 16 Go"
+      ],
+      [
+        "Mémoire › Barrette 1 — DIMM 0",
+        "Format",
+        "SO-DIMM",
+        "DIMM"
+      ],
+      [
+        "Mémoire › Barrette 1 — DIMM 0",
+        "Vitesse configurée",
+        "3200 MT/s",
+        "2133 MT/s"
+      ],
+      [
+        "Mémoire › Barrette 2 — DIMM 1",
+        "Emplacement",
+        "DIMM 1",
+        "—"
+      ],
+      [
+        "Mémoire › Barrette 2 — DIMM 1",
+        "Banque",
+        "P0 CHANNEL B",
+        "—"
+      ],
+      [
+        "Mémoire › Barrette 2 — DIMM 1",
+        "Type",
+        "DDR4",
+        "—"
+      ],
+      [
+        "Mémoire › Barrette 2 — DIMM 1",
+        "Format",
+        "SO-DIMM",
+        "—"
+      ],
+      [
+        "Mémoire › Barrette 2 — DIMM 1",
+        "Capacité",
+        "8 Go",
+        "—"
+      ],
+      [
+        "Mémoire › Barrette 2 — DIMM 1",
+        "Vitesse nominale",
+        "3200 MT/s",
+        "—"
+      ],
+      [
+        "Mémoire › Barrette 2 — DIMM 1",
+        "Vitesse configurée",
+        "2933 MT/s",
+        "—"
+      ],
+      [
+        "Mémoire › Barrette 2 — DIMM 1",
+        "Fabricant",
+        "Mémoire Générique",
+        "—"
+      ],
+      [
+        "Mémoire › Barrette 2 — DIMM 1",
+        "Référence",
+        "X",
+        "—"
+      ],
+      [
+        "Mémoire › Barrette 2 — DIMM 1",
+        "Numéro de série",
+        "5678EFGH",
+        "—"
+      ],
+      [
+        "Graphiques › Carte graphique 1",
+        "Modèle",
+        "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "Microsoft Basic Display Adapter"
+      ],
+      [
+        "Graphiques › Carte graphique 1",
+        "Mémoire dédiée",
+        "6 Go",
+        "—"
+      ],
+      [
+        "Graphiques › Carte graphique 1",
+        "Version du pilote",
+        "32.0.15.6094",
+        "—"
+      ],
+      [
+        "Graphiques › Carte graphique 1",
+        "Date du pilote",
+        "01/08/2026",
+        "—"
+      ],
+      [
+        "Graphiques › Carte graphique 2",
+        "Modèle",
+        "Carte capée",
+        "AMD Radeon RX 580"
+      ],
+      [
+        "Graphiques › Carte graphique 2",
+        "Mémoire dédiée",
+        "4 Go ou plus (valeur plafonnée par Windows)",
+        "8 Go"
+      ],
+      [
+        "Graphiques › Carte graphique 2",
+        "Version du pilote",
+        "1.0",
+        "—"
+      ],
+      [
+        "Stockage › Disque 1 — SAMSUNG MZVLB512HBJQ",
+        "État de santé",
+        "Sain",
+        "Défaillant"
+      ],
+      [
+        "Audio › Périphériques audio",
+        "Realtek(R) Audio",
+        "Realtek · OK",
+        "—"
+      ],
+      [
+        "Système › Ordinateur",
+        "Domaine",
+        "—",
+        "atelier.local"
+      ],
+      [
+        "Système › Sécurité",
+        "Mode de démarrage",
+        "—",
+        "BIOS hérité (Legacy)"
+      ],
+      [
+        "Système › Sécurité",
+        "Démarrage sécurisé",
+        "—",
+        "Désactivé"
+      ],
+      [
+        "Système › Sécurité",
+        "TPM activé",
+        "—",
+        "Oui"
+      ],
+      [
+        "Système › Sécurité",
+        "Version de la spécification TPM",
+        "—",
+        "1.2, 2, 3"
+      ],
+      [
+        "Système › Périphériques en erreur",
+        "Périphérique inconnu (classe Net)",
+        "—",
+        "Code 28 : pilote non installé"
+      ],
+      [
+        "Système › Périphériques en erreur",
+        "Caméra <x> & co",
+        "—",
+        "Code 22 : désactivé"
+      ],
+      [
+        "Système › Périphériques en erreur",
+        "Périphérique inconnu",
+        "—",
+        "Code 99 : erreur inconnue"
+      ],
+      [
+        "Mémoire › Évolution possible",
+        "Passer à 16 Go",
+        "—",
+        "Ajouter 1 × 8 Go identique ; ou remplacer par 2 × 8 Go"
+      ],
+      [
+        "Graphiques › Carte graphique 2",
+        "Date du pilote",
+        "—",
+        "02/01/2023"
+      ],
+      [
+        "Stockage › BitLocker",
+        "Volume C:",
+        "—",
+        "Protection désactivée · chiffré à 0 %"
+      ],
+      [
+        "Audio › Périphériques audio",
+        "HD Audio",
+        "—",
+        "OK"
+      ],
+      [
+        "Audio › Périphériques audio",
+        "HD Audio (2)",
+        "—",
+        "X · OK"
+      ],
+      [
+        "Audio › Périphériques audio",
+        "Micro",
+        "—",
+        "Détecté"
+      ]
+    ],
+    "search": [
+      [
+        "Mémoire",
+        "Synthèse",
+        "Mémoire installée"
+      ],
+      [
+        "Mémoire",
+        "Synthèse",
+        "Mémoire utilisable par Windows"
+      ],
+      [
+        "Mémoire",
+        "Synthèse",
+        "Utilisée"
+      ],
+      [
+        "Mémoire",
+        "Synthèse",
+        "Capacité maximale de la carte mère"
+      ],
+      [
+        "Mémoire",
+        "Évolution possible",
+        "Configuration actuelle"
+      ],
+      [
+        "Mémoire",
+        "Évolution possible",
+        "Passer à 16 Go"
+      ],
+      [
+        "Mémoire",
+        "Évolution possible",
+        "Passer à 32 Go"
+      ],
+      [
+        "Mémoire",
+        "Évolution possible",
+        "Passer à 64 Go"
+      ],
+      [
+        "Mémoire",
+        "Barrette 1 — DIMM 0",
+        "Capacité"
+      ],
+      [
+        "Graphiques",
+        "Carte graphique 2",
+        "Mémoire dédiée"
+      ]
+    ],
+    "reference": "INT-20261111-1030"
+  },
+  "en": {
+    "findings": [
+      [
+        "fix",
+        "Windows",
+        "Windows 10 is no longer supported",
+        "End of support on 2025-10-14: after that, no more security updates outside the ESU program.",
+        "Upgrade to Windows 11 if the computer is eligible; otherwise consider the ESU program or a replacement.",
+        "Système"
+      ],
+      [
+        "fix",
+        "Windows",
+        "Windows is not activated",
+        "Notification.",
+        "Settings › System › Activation.",
+        "Système"
+      ],
+      [
+        "fix",
+        "Stockage",
+        "Failing disk: SAMSUNG MZVLB512HBJQ",
+        "Windows reports an imminent failure (SMART).",
+        "Back up the data right away, then replace the disk.",
+        "Stockage"
+      ],
+      [
+        "fix",
+        "Stockage",
+        "Heavily worn SSD: SAMSUNG MZVLB512HBJQ",
+        "91% wear.",
+        "Plan a replacement and check the backups.",
+        "Stockage"
+      ],
+      [
+        "fix",
+        "Stockage",
+        "Volume C: almost full",
+        "11 GB free of 511 GB (2.2%).",
+        "Free up space (Disk Cleanup, temporary files): Windows updates may fail.",
+        "Stockage"
+      ],
+      [
+        "fix",
+        "Pilotes",
+        "Generic graphics driver",
+        "Microsoft Basic Display Adapter: no manufacturer driver installed.",
+        "Install the NVIDIA, AMD or Intel driver: without it, there is no 3D acceleration and no proper resolution.",
+        "Graphiques"
+      ],
+      [
+        "fix",
+        "Pilotes",
+        "2 device(s) in error",
+        "Unknown device (class Net) — code 28: driver not installed\nUnknown device — code 99: unknown error",
+        "Open Device Manager (devmgmt.msc): reinstall or update the driver.",
+        "Système"
+      ],
+      [
+        "fix",
+        "Batterie",
+        "Battery needs replacing",
+        "62% wear: capacity down to 38% of the original.",
+        "Battery life has dropped sharply; a very worn battery can also swell.",
+        "Batterie"
+      ],
+      [
+        "watch",
+        "Windows",
+        "Not eligible for Windows 11 as is",
+        "Missing: TPM 2.0, UEFI boot.",
+        "TPM and UEFI can often be enabled in the BIOS (fTPM, PTT, UEFI mode) before concluding a replacement is needed.",
+        "Système"
+      ],
+      [
+        "watch",
+        "Windows",
+        "Secure Boot disabled",
+        "Secure Boot is turned off in the firmware.",
+        "Turn it back on in the BIOS unless there is a specific need (another operating system, an unsigned driver).",
+        "Système"
+      ],
+      [
+        "watch",
+        "Windows",
+        "No restart for 41 days",
+        "Updates may be waiting for a restart.",
+        "Use “Restart”: with Fast Startup, “Shut down” does not reset this counter.",
+        "Système"
+      ],
+      [
+        "watch",
+        "Mémoire",
+        "Single-channel memory",
+        "Only one module installed (3 free slot(s)).",
+        "Adding an identical module doubles memory bandwidth: a clear gain in games and with integrated graphics.",
+        "Mémoire"
+      ],
+      [
+        "watch",
+        "Mémoire",
+        "Memory below its rated speed",
+        "DIMM 0: 3200 MT/s rated, 2133 MT/s configured.",
+        "Check the XMP/EXPO profile in the BIOS. Mixed modules or four modules can also force a lower speed.",
+        "Mémoire"
+      ],
+      [
+        "watch",
+        "Mémoire",
+        "Memory almost full",
+        "97% in use at the time of the scan.",
+        "Find the demanding programs in Task Manager; add memory if this is usual.",
+        "Mémoire"
+      ],
+      [
+        "watch",
+        "Stockage",
+        "Hot disk: SAMSUNG MZVLB512HBJQ",
+        "71 °C at the time of the scan.",
+        "Check the airflow, or add a heatsink to an NVMe SSD.",
+        "Stockage"
+      ],
+      [
+        "watch",
+        "Stockage",
+        "Disk warning: ST1000LM035",
+        "Health status “Warning” according to Windows.",
+        "Make a backup and check the SMART attributes with the manufacturer's tool.",
+        "Stockage"
+      ],
+      [
+        "watch",
+        "Stockage",
+        "Volume D: filling up",
+        "8.5 GB free of 100 GB (8.5%).",
+        "Plan a cleanup or more storage space.",
+        "Stockage"
+      ],
+      [
+        "watch",
+        "Pilotes",
+        "Outdated graphics driver",
+        "AMD Radeon RX 580: driver dated 2023-01-02 (about 46 months old).",
+        "Update it from the website of the graphics card or computer manufacturer.",
+        "Graphiques"
+      ],
+      [
+        "info",
+        "Stockage",
+        "System volume C: not encrypted",
+        "BitLocker is not active.",
+        "On a laptop, encryption protects the data if it is stolen.",
+        "Stockage"
+      ],
+      [
+        "info",
+        "Pilotes",
+        "1 device(s) disabled",
+        "Caméra <x> & co — code 22: disabled",
+        "Normal if they were turned off on purpose.",
+        "Système"
+      ]
+    ],
+    "summary": "8 to fix · 10 to watch",
+    "pages": {
+      "Système": [
+        [
+          "Computer",
+          "",
+          "",
+          [
+            [
+              "Computer name",
+              "POSTE-01",
+              false
+            ],
+            [
+              "Manufacturer",
+              "LENOVO",
+              false
+            ],
+            [
+              "Model",
+              "82JU",
+              false
+            ],
+            [
+              "Family",
+              "Legion 5 15ACH6H",
+              false
+            ],
+            [
+              "System type",
+              "x64-based PC",
+              false
+            ],
+            [
+              "Domain",
+              "atelier.local",
+              false
+            ],
+            [
+              "Hypervisor detected",
+              "Yes",
+              false
+            ]
+          ]
+        ],
+        [
+          "Windows",
+          "",
+          "",
+          [
+            [
+              "Edition",
+              "Microsoft Windows 10 Pro",
+              false
+            ],
+            [
+              "Version",
+              "22H2",
+              false
+            ],
+            [
+              "Version number",
+              "10.0.26100",
+              false
+            ],
+            [
+              "Build",
+              "19045",
+              false
+            ],
+            [
+              "Architecture",
+              "64 bits",
+              false
+            ],
+            [
+              "Installed on",
+              "2025-01-12 09:30",
+              false
+            ],
+            [
+              "Last boot",
+              "2026-10-01 08:00",
+              true
+            ],
+            [
+              "Up for",
+              "41 d 2 h",
+              true
+            ],
+            [
+              "Activation",
+              "Notification",
+              false
+            ],
+            [
+              "License",
+              "Windows(R) Operating System, OEM_DM channel",
+              false
+            ]
+          ]
+        ],
+        [
+          "Security",
+          "",
+          "",
+          [
+            [
+              "Boot mode",
+              "Legacy BIOS",
+              false
+            ],
+            [
+              "Secure Boot",
+              "Disabled",
+              false
+            ],
+            [
+              "TPM enabled",
+              "Yes",
+              false
+            ],
+            [
+              "TPM specification version",
+              "1.2, 2, 3",
+              false
+            ],
+            [
+              "Administrator session",
+              "Yes",
+              false
+            ]
+          ]
+        ],
+        [
+          "Scan",
+          "",
+          "",
+          [
+            [
+              "Scan duration",
+              "4.1 s",
+              true
+            ],
+            [
+              "Slowest source",
+              "Windows activation (2.3 s)",
+              true
+            ]
+          ]
+        ],
+        [
+          "Devices in error",
+          "",
+          "",
+          [
+            [
+              "Unknown device (class Net)",
+              "Code 28: driver not installed",
+              false
+            ],
+            [
+              "Caméra <x> & co",
+              "Code 22: disabled",
+              false
+            ],
+            [
+              "Unknown device",
+              "Code 99: unknown error",
+              false
+            ]
+          ]
+        ]
+      ],
+      "Processeur": [
+        [
+          "Processor",
+          "",
+          "",
+          [
+            [
+              "Model",
+              "AMD Ryzen 7 5800H with Radeon Graphics",
+              false
+            ],
+            [
+              "Manufacturer",
+              "AuthenticAMD",
+              false
+            ],
+            [
+              "Socket",
+              "FP6",
+              false
+            ],
+            [
+              "Cores",
+              "8",
+              false
+            ],
+            [
+              "Threads",
+              "16",
+              false
+            ],
+            [
+              "Maximum frequency",
+              "3.2 GHz",
+              false
+            ],
+            [
+              "Current frequency",
+              "3.2 GHz",
+              true
+            ],
+            [
+              "L2 cache",
+              "4 MB",
+              false
+            ],
+            [
+              "L3 cache",
+              "16 MB",
+              false
+            ],
+            [
+              "Virtualization enabled in firmware",
+              "Yes",
+              false
+            ],
+            [
+              "Load",
+              "7%",
+              true
+            ]
+          ]
+        ]
+      ],
+      "Mémoire": [
+        [
+          "Summary",
+          "",
+          "",
+          [
+            [
+              "Installed memory",
+              "8 GB",
+              false
+            ],
+            [
+              "Memory usable by Windows",
+              "15.9 GB",
+              false
+            ],
+            [
+              "In use",
+              "15.4 GB",
+              true
+            ],
+            [
+              "Available",
+              "512 MB",
+              true
+            ],
+            [
+              "Slots used",
+              "1 of 4",
+              false
+            ],
+            [
+              "Motherboard maximum capacity",
+              "128 GB",
+              false
+            ]
+          ]
+        ],
+        [
+          "Possible upgrade",
+          "",
+          "Maximum reported by the motherboard: 128 GB. Often a conservative value: check the manufacturer's specifications. For stable dual channel with an XMP/EXPO profile, prefer a kit of identical modules.",
+          [
+            [
+              "Current configuration",
+              "8 GB installed: 1 × 8 GB DDR4 DIMM; slots used: 1 of 4.",
+              false
+            ],
+            [
+              "Modules to buy",
+              "DDR4 DIMM 3200 MT/s",
+              false
+            ],
+            [
+              "Go to 16 GB",
+              "Add 1 × 8 GB identical module; or replace with 2 × 8 GB",
+              false
+            ],
+            [
+              "Go to 32 GB",
+              "Add 3 × 8 GB identical modules; or replace with 2 × 16 GB",
+              false
+            ],
+            [
+              "Go to 64 GB",
+              "Replace with 2 × 32 GB",
+              false
+            ]
+          ]
+        ],
+        [
+          "Module 1 — DIMM 0",
+          "",
+          "",
+          [
+            [
+              "Location",
+              "DIMM 0",
+              false
+            ],
+            [
+              "Bank",
+              "P0 CHANNEL A",
+              false
+            ],
+            [
+              "Type",
+              "DDR4",
+              false
+            ],
+            [
+              "Form factor",
+              "DIMM",
+              false
+            ],
+            [
+              "Capacity",
+              "8 GB",
+              false
+            ],
+            [
+              "Rated speed",
+              "3200 MT/s",
+              false
+            ],
+            [
+              "Configured speed",
+              "2133 MT/s",
+              false
+            ],
+            [
+              "Manufacturer",
+              "Samsung",
+              false
+            ],
+            [
+              "Reference",
+              "M471A1K43DB1-CWE",
+              false
+            ],
+            [
+              "Serial number",
+              "1234ABCD",
+              false
+            ]
+          ]
+        ]
+      ],
+      "Carte mère": [
+        [
+          "Motherboard",
+          "",
+          "",
+          [
+            [
+              "Manufacturer",
+              "LENOVO",
+              false
+            ],
+            [
+              "Model",
+              "LNVNB161216",
+              false
+            ],
+            [
+              "Revision",
+              "SDK0T76463 WIN",
+              false
+            ],
+            [
+              "Serial number",
+              "PF3ABCDE",
+              false
+            ]
+          ]
+        ],
+        [
+          "BIOS / UEFI",
+          "",
+          "",
+          [
+            [
+              "Manufacturer",
+              "LENOVO",
+              false
+            ],
+            [
+              "Version",
+              "GKCN59WW",
+              false
+            ],
+            [
+              "Date",
+              "2023-08-14",
+              false
+            ],
+            [
+              "Machine serial number",
+              "PF3ABCDE",
+              false
+            ]
+          ]
+        ],
+        [
+          "ACPI thermal zones",
+          "",
+          "",
+          [
+            [
+              "TZ0",
+              "47.5 °C",
+              true
+            ]
+          ]
+        ]
+      ],
+      "Graphiques": [
+        [
+          "Graphics card 1",
+          "",
+          "",
+          [
+            [
+              "Model",
+              "Microsoft Basic Display Adapter",
+              false
+            ]
+          ]
+        ],
+        [
+          "Graphics card 2",
+          "",
+          "",
+          [
+            [
+              "Model",
+              "AMD Radeon RX 580",
+              false
+            ],
+            [
+              "Dedicated memory",
+              "8 GB",
+              false
+            ],
+            [
+              "Driver date",
+              "2023-01-02",
+              false
+            ]
+          ]
+        ],
+        [
+          "Display",
+          "",
+          "",
+          [
+            [
+              "Name",
+              "LEN156FHD",
+              false
+            ],
+            [
+              "Manufacturer code",
+              "BOE",
+              false
+            ],
+            [
+              "Diagonal",
+              "15.3 inches (34 × 19 cm)",
+              false
+            ],
+            [
+              "Year of manufacture",
+              "2020",
+              false
+            ],
+            [
+              "Serial number",
+              "0",
+              false
+            ]
+          ]
+        ]
+      ],
+      "Stockage": [
+        [
+          "Disk 1 — SAMSUNG MZVLB512HBJQ",
+          "",
+          "",
+          [
+            [
+              "Model",
+              "SAMSUNG MZVLB512HBJQ",
+              false
+            ],
+            [
+              "Type",
+              "SSD",
+              false
+            ],
+            [
+              "Interface",
+              "NVMe",
+              false
+            ],
+            [
+              "Capacity",
+              "512.1 GB",
+              false
+            ],
+            [
+              "Health status",
+              "Unhealthy",
+              false
+            ],
+            [
+              "Operational status",
+              "OK",
+              false
+            ],
+            [
+              "Temperature",
+              "71 °C",
+              true
+            ],
+            [
+              "Power-on hours",
+              "5120 h",
+              true
+            ],
+            [
+              "Wear",
+              "91%",
+              true
+            ],
+            [
+              "Read errors",
+              "0",
+              true
+            ],
+            [
+              "Firmware",
+              "EXF7201Q",
+              false
+            ],
+            [
+              "Serial number",
+              "S4EWNX0R",
+              false
+            ]
+          ]
+        ],
+        [
+          "Disk 2 — ST1000LM035",
+          "",
+          "",
+          [
+            [
+              "Model",
+              "ST1000LM035",
+              false
+            ],
+            [
+              "Type",
+              "Hard disk (HDD)",
+              false
+            ],
+            [
+              "Interface",
+              "SATA",
+              false
+            ],
+            [
+              "Capacity",
+              "1 TB",
+              false
+            ],
+            [
+              "Health status",
+              "Warning",
+              false
+            ],
+            [
+              "Operational status",
+              "OK",
+              false
+            ],
+            [
+              "Firmware",
+              "LCM2",
+              false
+            ],
+            [
+              "Serial number",
+              "WL1ABCDE",
+              false
+            ]
+          ]
+        ],
+        [
+          "Volumes",
+          "",
+          "",
+          [
+            [
+              "Volume C:",
+              "Local disk · 511 GB · 11 GB free · NTFS",
+              true
+            ],
+            [
+              "Volume D:",
+              "Data · 100 GB · 8.5 GB free · NTFS",
+              true
+            ]
+          ]
+        ],
+        [
+          "BitLocker",
+          "",
+          "",
+          [
+            [
+              "Volume C:",
+              "Protection off · 0% encrypted",
+              false
+            ]
+          ]
+        ]
+      ],
+      "Réseau": [
+        [
+          "Wi-Fi",
+          "",
+          "",
+          [
+            [
+              "Description",
+              "Intel(R) Wi-Fi 6 AX200",
+              false
+            ],
+            [
+              "Status",
+              "Connected",
+              true
+            ],
+            [
+              "Speed",
+              "866.7 Mbps",
+              true
+            ],
+            [
+              "MAC address",
+              "AA-BB-CC-DD-EE-FF",
+              false
+            ]
+          ]
+        ],
+        [
+          "VPN (virtual interface)",
+          "",
+          "",
+          [
+            [
+              "IPv4 address",
+              "10.0.0.2, 10.0.0.3",
+              true
+            ],
+            [
+              "DNS servers",
+              "fe80::1%4, 2001:db8::1",
+              true
+            ]
+          ]
+        ]
+      ],
+      "Audio": [
+        [
+          "Audio devices",
+          "",
+          "",
+          [
+            [
+              "HD Audio",
+              "OK",
+              false
+            ],
+            [
+              "HD Audio",
+              "X · OK",
+              false
+            ],
+            [
+              "Micro",
+              "Detected",
+              false
+            ]
+          ]
+        ]
+      ],
+      "Batterie": [
+        [
+          "Battery",
+          "",
+          "",
+          [
+            [
+              "Name",
+              "L20C4PC0",
+              false
+            ],
+            [
+              "Load",
+              "83%",
+              true
+            ],
+            [
+              "Status",
+              "On AC power",
+              true
+            ],
+            [
+              "Design capacity",
+              "80000 mWh",
+              false
+            ],
+            [
+              "Full charge capacity",
+              "30000 mWh",
+              true
+            ],
+            [
+              "Wear",
+              "62%",
+              true
+            ]
+          ]
+        ]
+      ]
+    },
+    "headings": {
+      "Système": [
+        "LENOVO 82JU",
+        "Microsoft Windows 10 Pro · 22H2"
+      ],
+      "Processeur": [
+        "AMD Ryzen 7 5800H with Radeon Graphics",
+        "8 cores · 16 threads"
+      ],
+      "Mémoire": [
+        "8 GB DDR4 DIMM",
+        "1 of 4 slot(s) used"
+      ],
+      "Carte mère": [
+        "LENOVO LNVNB161216",
+        "BIOS GKCN59WW"
+      ],
+      "Graphiques": [
+        "Microsoft Basic Display Adapter",
+        "2 adapter(s) · 1 display(s)"
+      ],
+      "Stockage": [
+        "1.5 TB of storage",
+        "2 disk(s) · 2 volume(s)"
+      ],
+      "Réseau": [
+        "Wi-Fi 6 AX200",
+        "1 network adapter(s)"
+      ],
+      "Audio": [
+        "3 audio device(s)",
+        ""
+      ],
+      "Batterie": [
+        "83% · 62% wear",
+        ""
+      ]
+    },
+    "chips": {
+      "ram": [
+        "J1 · MEMORY",
+        "8 GB DDR4",
+        [
+          "1 × 8 GB DIMM"
+        ],
+        "Single-channel memory",
+        "watch",
+        "Mémoire"
+      ],
+      "disks": [
+        "J2 · STORAGE",
+        "1.5 TB",
+        [
+          "SSD 512.1 GB + HDD 1 TB"
+        ],
+        "Failing disk: SAMSUNG MZVLB512HBJQ",
+        "fix",
+        "Stockage"
+      ],
+      "gpu": [
+        "U2 · GRAPHICS",
+        "Microsoft Basic Display Adapter",
+        [],
+        "",
+        "fix",
+        "Graphiques"
+      ],
+      "net": [
+        "J3 · NETWORK",
+        "Wi-Fi 6 AX200",
+        [
+          "866.7 Mb/s · connected"
+        ],
+        "",
+        "ok",
+        "Réseau"
+      ],
+      "battery": [
+        "BT1 · BATTERY",
+        "83% · 62% wear",
+        [],
+        "",
+        "fix",
+        "Batterie"
+      ],
+      "bios": [
+        "U3 · BIOS",
+        "GKCN59WW",
+        [],
+        "",
+        "ok",
+        "Carte mère"
+      ],
+      "cpu": [
+        "U1 · PROCESSOR",
+        "AMD Ryzen 7 5800H",
+        [
+          "8 cores · 16 threads",
+          "3.2 GHz max."
+        ],
+        "",
+        "ok",
+        "Processeur"
+      ]
+    },
+    "labels": [
+      "PCB · LENOVO LNVNB161216",
+      "REV SDK0T76463 WIN"
+    ],
+    "sticks": [
+      [
+        "DIMM 0",
+        "P0 CHANNEL A",
+        "Samsung · M471A1K43DB1-CWE · 8 GB · 3200 MT/s rated, 2133 MT/s configured",
+        false
+      ]
+    ],
+    "table": [
+      [
+        "Property",
+        "DIMM 0"
+      ],
+      [
+        [
+          "Type",
+          "DDR4"
+        ],
+        [
+          "Form factor",
+          "DIMM"
+        ],
+        [
+          "Capacity",
+          "8 GB"
+        ],
+        [
+          "Rated speed",
+          "3200 MT/s"
+        ],
+        [
+          "Configured speed",
+          "2133 MT/s"
+        ],
+        [
+          "Manufacturer",
+          "Samsung"
+        ],
+        [
+          "Reference",
+          "M471A1K43DB1-CWE"
+        ],
+        [
+          "Serial number",
+          "1234ABCD"
+        ],
+        [
+          "Bank",
+          "P0 CHANNEL A"
+        ]
+      ]
+    ],
+    "routes": [
+      [
+        "8 GB",
+        "16 GB",
+        "Add 1 × 8 GB identical module; or replace with 2 × 8 GB"
+      ],
+      [
+        "8 GB",
+        "32 GB",
+        "Add 3 × 8 GB identical modules; or replace with 2 × 16 GB"
+      ],
+      [
+        "8 GB",
+        "64 GB",
+        "Replace with 2 × 32 GB"
+      ]
+    ],
+    "text": "ATLAS PC MONITOR — SYSTEM REPORT FOR POSTE-01\nGenerated on 2026-11-11 10:30 · Atlas PC Monitor 1.4.0\n\n============================================================\nFINDINGS — 8 TO FIX · 10 TO WATCH\n============================================================\n\n[To fix] Windows 10 is no longer supported\n    End of support on 2025-10-14: after that, no more security updates outside the ESU program.\n    → Upgrade to Windows 11 if the computer is eligible; otherwise consider the ESU program or a replacement.\n\n[To fix] Windows is not activated\n    Notification.\n    → Settings › System › Activation.\n\n[To fix] Failing disk: SAMSUNG MZVLB512HBJQ\n    Windows reports an imminent failure (SMART).\n    → Back up the data right away, then replace the disk.\n\n[To fix] Heavily worn SSD: SAMSUNG MZVLB512HBJQ\n    91% wear.\n    → Plan a replacement and check the backups.\n\n[To fix] Volume C: almost full\n    11 GB free of 511 GB (2.2%).\n    → Free up space (Disk Cleanup, temporary files): Windows updates may fail.\n\n[To fix] Generic graphics driver\n    Microsoft Basic Display Adapter: no manufacturer driver installed.\n    → Install the NVIDIA, AMD or Intel driver: without it, there is no 3D acceleration and no proper resolution.\n\n[To fix] 2 device(s) in error\n    Unknown device (class Net) — code 28: driver not installed\n    Unknown device — code 99: unknown error\n    → Open Device Manager (devmgmt.msc): reinstall or update the driver.\n\n[To fix] Battery needs replacing\n    62% wear: capacity down to 38% of the original.\n    → Battery life has dropped sharply; a very worn battery can also swell.\n\n[To watch] Not eligible for Windows 11 as is\n    Missing: TPM 2.0, UEFI boot.\n    → TPM and UEFI can often be enabled in the BIOS (fTPM, PTT, UEFI mode) before concluding a replacement is needed.\n\n[To watch] Secure Boot disabled\n    Secure Boot is turned off in the firmware.\n    → Turn it back on in the BIOS unless there is a specific need (another operating system, an unsigned driver).\n\n[To watch] No restart for 41 days\n    Updates may be waiting for a restart.\n    → Use “Restart”: with Fast Startup, “Shut down” does not reset this counter.\n\n[To watch] Single-channel memory\n    Only one module installed (3 free slot(s)).\n    → Adding an identical module doubles memory bandwidth: a clear gain in games and with integrated graphics.\n\n[To watch] Memory below its rated speed\n    DIMM 0: 3200 MT/s rated, 2133 MT/s configured.\n    → Check the XMP/EXPO profile in the BIOS. Mixed modules or four modules can also force a lower speed.\n\n[To watch] Memory almost full\n    97% in use at the time of the scan.\n    → Find the demanding programs in Task Manager; add memory if this is usual.\n\n[To watch] Hot disk: SAMSUNG MZVLB512HBJQ\n    71 °C at the time of the scan.\n    → Check the airflow, or add a heatsink to an NVMe SSD.\n\n[To watch] Disk warning: ST1000LM035\n    Health status “Warning” according to Windows.\n    → Make a backup and check the SMART attributes with the manufacturer's tool.\n\n[To watch] Volume D: filling up\n    8.5 GB free of 100 GB (8.5%).\n    → Plan a cleanup or more storage space.\n\n[To watch] Outdated graphics driver\n    AMD Radeon RX 580: driver dated 2023-01-02 (about 46 months old).\n    → Update it from the website of the graphics card or computer manufacturer.\n\n[To note] System volume C: not encrypted\n    BitLocker is not active.\n    → On a laptop, encryption protects the data if it is stolen.\n\n[To note] 1 device(s) disabled\n    Caméra <x> & co — code 22: disabled\n    → Normal if they were turned off on purpose.\n\n============================================================\nSYSTEM\n============================================================\n\nComputer\n--------\nComputer name       : POSTE-01\nManufacturer        : LENOVO\nModel               : 82JU\nFamily              : Legion 5 15ACH6H\nSystem type         : x64-based PC\nDomain              : atelier.local\nHypervisor detected : Yes\n\nWindows\n-------\nEdition        : Microsoft Windows 10 Pro\nVersion        : 22H2\nVersion number : 10.0.26100\nBuild          : 19045\nArchitecture   : 64 bits\nInstalled on   : 2025-01-12 09:30\nLast boot      : 2026-10-01 08:00\nUp for         : 41 d 2 h\nActivation     : Notification\nLicense        : Windows(R) Operating System, OEM_DM channel\n\nSecurity\n--------\nBoot mode                 : Legacy BIOS\nSecure Boot               : Disabled\nTPM enabled               : Yes\nTPM specification version : 1.2, 2, 3\nAdministrator session     : Yes\n\nScan\n----\nScan duration  : 4.1 s\nSlowest source : Windows activation (2.3 s)\n\nDevices in error\n----------------\nUnknown device (class Net) : Code 28: driver not installed\nCaméra <x> & co            : Code 22: disabled\nUnknown device             : Code 99: unknown error\n\n============================================================\nPROCESSOR\n============================================================\n\nProcessor\n---------\nModel                              : AMD Ryzen 7 5800H with Radeon Graphics\nManufacturer                       : AuthenticAMD\nSocket                             : FP6\nCores                              : 8\nThreads                            : 16\nMaximum frequency                  : 3.2 GHz\nCurrent frequency                  : 3.2 GHz\nL2 cache                           : 4 MB\nL3 cache                           : 16 MB\nVirtualization enabled in firmware : Yes\nLoad                               : 7%\n\n============================================================\nMEMORY\n============================================================\n\nSummary\n-------\nInstalled memory             : 8 GB\nMemory usable by Windows     : 15.9 GB\nIn use                       : 15.4 GB\nAvailable                    : 512 MB\nSlots used                   : 1 of 4\nMotherboard maximum capacity : 128 GB\n\nPossible upgrade\n----------------\nCurrent configuration : 8 GB installed: 1 × 8 GB DDR4 DIMM; slots used: 1 of 4.\nModules to buy        : DDR4 DIMM 3200 MT/s\nGo to 16 GB           : Add 1 × 8 GB identical module; or replace with 2 × 8 GB\nGo to 32 GB           : Add 3 × 8 GB identical modules; or replace with 2 × 16 GB\nGo to 64 GB           : Replace with 2 × 32 GB\nMaximum reported by the motherboard: 128 GB. Often a conservative value: check the manufacturer's specifications. For stable dual channel with an XMP/EXPO profile, prefer a kit of identical modules.\n\nModule 1 — DIMM 0\n-----------------\nLocation         : DIMM 0\nBank             : P0 CHANNEL A\nType             : DDR4\nForm factor      : DIMM\nCapacity         : 8 GB\nRated speed      : 3200 MT/s\nConfigured speed : 2133 MT/s\nManufacturer     : Samsung\nReference        : M471A1K43DB1-CWE\nSerial number    : 1234ABCD\n\n============================================================\nMOTHERBOARD\n============================================================\n\nMotherboard\n-----------\nManufacturer  : LENOVO\nModel         : LNVNB161216\nRevision      : SDK0T76463 WIN\nSerial number : PF3ABCDE\n\nBIOS / UEFI\n-----------\nManufacturer          : LENOVO\nVersion               : GKCN59WW\nDate                  : 2023-08-14\nMachine serial number : PF3ABCDE\n\nACPI thermal zones\n------------------\nTZ0 : 47.5 °C\n\n============================================================\nGRAPHICS\n============================================================\n\nGraphics card 1\n---------------\nModel : Microsoft Basic Display Adapter\n\nGraphics card 2\n---------------\nModel            : AMD Radeon RX 580\nDedicated memory : 8 GB\nDriver date      : 2023-01-02\n\nDisplay\n-------\nName                : LEN156FHD\nManufacturer code   : BOE\nDiagonal            : 15.3 inches (34 × 19 cm)\nYear of manufacture : 2020\nSerial number       : 0\n\n============================================================\nSTORAGE\n============================================================\n\nDisk 1 — SAMSUNG MZVLB512HBJQ\n-----------------------------\nModel              : SAMSUNG MZVLB512HBJQ\nType               : SSD\nInterface          : NVMe\nCapacity           : 512.1 GB\nHealth status      : Unhealthy\nOperational status : OK\nTemperature        : 71 °C\nPower-on hours     : 5120 h\nWear               : 91%\nRead errors        : 0\nFirmware           : EXF7201Q\nSerial number      : S4EWNX0R\n\nDisk 2 — ST1000LM035\n--------------------\nModel              : ST1000LM035\nType               : Hard disk (HDD)\nInterface          : SATA\nCapacity           : 1 TB\nHealth status      : Warning\nOperational status : OK\nFirmware           : LCM2\nSerial number      : WL1ABCDE\n\nVolumes\n-------\nVolume C: : Local disk · 511 GB · 11 GB free · NTFS\nVolume D: : Data · 100 GB · 8.5 GB free · NTFS\n\nBitLocker\n---------\nVolume C: : Protection off · 0% encrypted\n\n============================================================\nNETWORK\n============================================================\n\nWi-Fi\n-----\nDescription : Intel(R) Wi-Fi 6 AX200\nStatus      : Connected\nSpeed       : 866.7 Mbps\nMAC address : AA-BB-CC-DD-EE-FF\n\nVPN (virtual interface)\n-----------------------\nIPv4 address : 10.0.0.2, 10.0.0.3\nDNS servers  : fe80::1%4, 2001:db8::1\n\n============================================================\nAUDIO\n============================================================\n\nAudio devices\n-------------\nHD Audio : OK\nHD Audio : X · OK\nMicro    : Detected\n\n============================================================\nBATTERY\n============================================================\n\nBattery\n-------\nName                 : L20C4PC0\nLoad                 : 83%\nStatus               : On AC power\nDesign capacity      : 80000 mWh\nFull charge capacity : 30000 mWh\nWear                 : 62%\n",
+    "html": "<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><title>Atlas PC Monitor — system report for POSTE-01</title><style>body{font-family:'Segoe UI',system-ui,sans-serif;margin:2rem auto;max-width:60rem;padding:0 1rem;color:#172333;background:#f3f6fa}h1{font-size:1.5rem;margin-bottom:.2rem}h2{margin-top:2rem;border-bottom:2px solid #13865f;padding-bottom:.3rem}h3{margin:1.2rem 0 .4rem;font-size:1rem}p.meta,p.note{color:#637386}table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #d5dee8}td{padding:.45rem .8rem;border-top:1px solid #e5ebf2;vertical-align:top}td:first-child{width:38%;color:#637386}.finding{background:#fff;border:1px solid #d5dee8;border-left:5px solid #13865f;padding:.6rem .9rem;margin:.5rem 0;break-inside:avoid}.finding p{margin:.3rem 0}.finding .advice{color:#637386}.chip{font-size:.75rem;font-weight:700;text-transform:uppercase;margin-right:.6rem}.finding.fix{border-left-color:#c0392b}.finding.fix .chip{color:#c0392b}.finding.watch{border-left-color:#b87410}.finding.watch .chip{color:#98620a}.finding.info{border-left-color:#2766b2}.finding.info .chip{color:#2766b2}.finding.ok{border-left-color:#13865f}.finding.ok .chip{color:#13865f}@media print{body{background:#fff;margin:0}}</style></head><body>\n<h1>Atlas PC Monitor — system report for POSTE-01</h1><p class=\"meta\">Generated on 2026-11-11 10:30 · Atlas PC Monitor 1.4.0</p>\n<h2>Findings — 8 to fix · 10 to watch</h2><div class=\"findings\">\n<div class=\"finding fix\"><span class=\"chip\">To fix</span><strong>Windows 10 is no longer supported</strong><p>End of support on 2025-10-14: after that, no more security updates outside the ESU program.</p><p class=\"advice\">→ Upgrade to Windows 11 if the computer is eligible; otherwise consider the ESU program or a replacement.</p></div>\n<div class=\"finding fix\"><span class=\"chip\">To fix</span><strong>Windows is not activated</strong><p>Notification.</p><p class=\"advice\">→ Settings › System › Activation.</p></div>\n<div class=\"finding fix\"><span class=\"chip\">To fix</span><strong>Failing disk: SAMSUNG MZVLB512HBJQ</strong><p>Windows reports an imminent failure (SMART).</p><p class=\"advice\">→ Back up the data right away, then replace the disk.</p></div>\n<div class=\"finding fix\"><span class=\"chip\">To fix</span><strong>Heavily worn SSD: SAMSUNG MZVLB512HBJQ</strong><p>91% wear.</p><p class=\"advice\">→ Plan a replacement and check the backups.</p></div>\n<div class=\"finding fix\"><span class=\"chip\">To fix</span><strong>Volume C: almost full</strong><p>11 GB free of 511 GB (2.2%).</p><p class=\"advice\">→ Free up space (Disk Cleanup, temporary files): Windows updates may fail.</p></div>\n<div class=\"finding fix\"><span class=\"chip\">To fix</span><strong>Generic graphics driver</strong><p>Microsoft Basic Display Adapter: no manufacturer driver installed.</p><p class=\"advice\">→ Install the NVIDIA, AMD or Intel driver: without it, there is no 3D acceleration and no proper resolution.</p></div>\n<div class=\"finding fix\"><span class=\"chip\">To fix</span><strong>2 device(s) in error</strong><p>Unknown device (class Net) — code 28: driver not installed<br>Unknown device — code 99: unknown error</p><p class=\"advice\">→ Open Device Manager (devmgmt.msc): reinstall or update the driver.</p></div>\n<div class=\"finding fix\"><span class=\"chip\">To fix</span><strong>Battery needs replacing</strong><p>62% wear: capacity down to 38% of the original.</p><p class=\"advice\">→ Battery life has dropped sharply; a very worn battery can also swell.</p></div>\n<div class=\"finding watch\"><span class=\"chip\">To watch</span><strong>Not eligible for Windows 11 as is</strong><p>Missing: TPM 2.0, UEFI boot.</p><p class=\"advice\">→ TPM and UEFI can often be enabled in the BIOS (fTPM, PTT, UEFI mode) before concluding a replacement is needed.</p></div>\n<div class=\"finding watch\"><span class=\"chip\">To watch</span><strong>Secure Boot disabled</strong><p>Secure Boot is turned off in the firmware.</p><p class=\"advice\">→ Turn it back on in the BIOS unless there is a specific need (another operating system, an unsigned driver).</p></div>\n<div class=\"finding watch\"><span class=\"chip\">To watch</span><strong>No restart for 41 days</strong><p>Updates may be waiting for a restart.</p><p class=\"advice\">→ Use “Restart”: with Fast Startup, “Shut down” does not reset this counter.</p></div>\n<div class=\"finding watch\"><span class=\"chip\">To watch</span><strong>Single-channel memory</strong><p>Only one module installed (3 free slot(s)).</p><p class=\"advice\">→ Adding an identical module doubles memory bandwidth: a clear gain in games and with integrated graphics.</p></div>\n<div class=\"finding watch\"><span class=\"chip\">To watch</span><strong>Memory below its rated speed</strong><p>DIMM 0: 3200 MT/s rated, 2133 MT/s configured.</p><p class=\"advice\">→ Check the XMP/EXPO profile in the BIOS. Mixed modules or four modules can also force a lower speed.</p></div>\n<div class=\"finding watch\"><span class=\"chip\">To watch</span><strong>Memory almost full</strong><p>97% in use at the time of the scan.</p><p class=\"advice\">→ Find the demanding programs in Task Manager; add memory if this is usual.</p></div>\n<div class=\"finding watch\"><span class=\"chip\">To watch</span><strong>Hot disk: SAMSUNG MZVLB512HBJQ</strong><p>71 °C at the time of the scan.</p><p class=\"advice\">→ Check the airflow, or add a heatsink to an NVMe SSD.</p></div>\n<div class=\"finding watch\"><span class=\"chip\">To watch</span><strong>Disk warning: ST1000LM035</strong><p>Health status “Warning” according to Windows.</p><p class=\"advice\">→ Make a backup and check the SMART attributes with the manufacturer&#x27;s tool.</p></div>\n<div class=\"finding watch\"><span class=\"chip\">To watch</span><strong>Volume D: filling up</strong><p>8.5 GB free of 100 GB (8.5%).</p><p class=\"advice\">→ Plan a cleanup or more storage space.</p></div>\n<div class=\"finding watch\"><span class=\"chip\">To watch</span><strong>Outdated graphics driver</strong><p>AMD Radeon RX 580: driver dated 2023-01-02 (about 46 months old).</p><p class=\"advice\">→ Update it from the website of the graphics card or computer manufacturer.</p></div>\n<div class=\"finding info\"><span class=\"chip\">To note</span><strong>System volume C: not encrypted</strong><p>BitLocker is not active.</p><p class=\"advice\">→ On a laptop, encryption protects the data if it is stolen.</p></div>\n<div class=\"finding info\"><span class=\"chip\">To note</span><strong>1 device(s) disabled</strong><p>Caméra &lt;x&gt; &amp; co — code 22: disabled</p><p class=\"advice\">→ Normal if they were turned off on purpose.</p></div>\n</div>\n<h2>System</h2>\n<h3>Computer</h3>\n<table><tr><td>Computer name</td><td>POSTE-01</td></tr><tr><td>Manufacturer</td><td>LENOVO</td></tr><tr><td>Model</td><td>82JU</td></tr><tr><td>Family</td><td>Legion 5 15ACH6H</td></tr><tr><td>System type</td><td>x64-based PC</td></tr><tr><td>Domain</td><td>atelier.local</td></tr><tr><td>Hypervisor detected</td><td>Yes</td></tr></table>\n<h3>Windows</h3>\n<table><tr><td>Edition</td><td>Microsoft Windows 10 Pro</td></tr><tr><td>Version</td><td>22H2</td></tr><tr><td>Version number</td><td>10.0.26100</td></tr><tr><td>Build</td><td>19045</td></tr><tr><td>Architecture</td><td>64 bits</td></tr><tr><td>Installed on</td><td>2025-01-12 09:30</td></tr><tr><td>Last boot</td><td>2026-10-01 08:00</td></tr><tr><td>Up for</td><td>41 d 2 h</td></tr><tr><td>Activation</td><td>Notification</td></tr><tr><td>License</td><td>Windows(R) Operating System, OEM_DM channel</td></tr></table>\n<h3>Security</h3>\n<table><tr><td>Boot mode</td><td>Legacy BIOS</td></tr><tr><td>Secure Boot</td><td>Disabled</td></tr><tr><td>TPM enabled</td><td>Yes</td></tr><tr><td>TPM specification version</td><td>1.2, 2, 3</td></tr><tr><td>Administrator session</td><td>Yes</td></tr></table>\n<h3>Scan</h3>\n<table><tr><td>Scan duration</td><td>4.1 s</td></tr><tr><td>Slowest source</td><td>Windows activation (2.3 s)</td></tr></table>\n<h3>Devices in error</h3>\n<table><tr><td>Unknown device (class Net)</td><td>Code 28: driver not installed</td></tr><tr><td>Caméra &lt;x&gt; &amp; co</td><td>Code 22: disabled</td></tr><tr><td>Unknown device</td><td>Code 99: unknown error</td></tr></table>\n<h2>Processor</h2>\n<h3>Processor</h3>\n<table><tr><td>Model</td><td>AMD Ryzen 7 5800H with Radeon Graphics</td></tr><tr><td>Manufacturer</td><td>AuthenticAMD</td></tr><tr><td>Socket</td><td>FP6</td></tr><tr><td>Cores</td><td>8</td></tr><tr><td>Threads</td><td>16</td></tr><tr><td>Maximum frequency</td><td>3.2 GHz</td></tr><tr><td>Current frequency</td><td>3.2 GHz</td></tr><tr><td>L2 cache</td><td>4 MB</td></tr><tr><td>L3 cache</td><td>16 MB</td></tr><tr><td>Virtualization enabled in firmware</td><td>Yes</td></tr><tr><td>Load</td><td>7%</td></tr></table>\n<h2>Memory</h2>\n<h3>Summary</h3>\n<table><tr><td>Installed memory</td><td>8 GB</td></tr><tr><td>Memory usable by Windows</td><td>15.9 GB</td></tr><tr><td>In use</td><td>15.4 GB</td></tr><tr><td>Available</td><td>512 MB</td></tr><tr><td>Slots used</td><td>1 of 4</td></tr><tr><td>Motherboard maximum capacity</td><td>128 GB</td></tr></table>\n<h3>Possible upgrade</h3>\n<table><tr><td>Current configuration</td><td>8 GB installed: 1 × 8 GB DDR4 DIMM; slots used: 1 of 4.</td></tr><tr><td>Modules to buy</td><td>DDR4 DIMM 3200 MT/s</td></tr><tr><td>Go to 16 GB</td><td>Add 1 × 8 GB identical module; or replace with 2 × 8 GB</td></tr><tr><td>Go to 32 GB</td><td>Add 3 × 8 GB identical modules; or replace with 2 × 16 GB</td></tr><tr><td>Go to 64 GB</td><td>Replace with 2 × 32 GB</td></tr></table>\n<p class=\"meta\">Maximum reported by the motherboard: 128 GB. Often a conservative value: check the manufacturer&#x27;s specifications. For stable dual channel with an XMP/EXPO profile, prefer a kit of identical modules.</p>\n<h3>Module 1 — DIMM 0</h3>\n<table><tr><td>Location</td><td>DIMM 0</td></tr><tr><td>Bank</td><td>P0 CHANNEL A</td></tr><tr><td>Type</td><td>DDR4</td></tr><tr><td>Form factor</td><td>DIMM</td></tr><tr><td>Capacity</td><td>8 GB</td></tr><tr><td>Rated speed</td><td>3200 MT/s</td></tr><tr><td>Configured speed</td><td>2133 MT/s</td></tr><tr><td>Manufacturer</td><td>Samsung</td></tr><tr><td>Reference</td><td>M471A1K43DB1-CWE</td></tr><tr><td>Serial number</td><td>1234ABCD</td></tr></table>\n<h2>Motherboard</h2>\n<h3>Motherboard</h3>\n<table><tr><td>Manufacturer</td><td>LENOVO</td></tr><tr><td>Model</td><td>LNVNB161216</td></tr><tr><td>Revision</td><td>SDK0T76463 WIN</td></tr><tr><td>Serial number</td><td>PF3ABCDE</td></tr></table>\n<h3>BIOS / UEFI</h3>\n<table><tr><td>Manufacturer</td><td>LENOVO</td></tr><tr><td>Version</td><td>GKCN59WW</td></tr><tr><td>Date</td><td>2023-08-14</td></tr><tr><td>Machine serial number</td><td>PF3ABCDE</td></tr></table>\n<h3>ACPI thermal zones</h3>\n<table><tr><td>TZ0</td><td>47.5 °C</td></tr></table>\n<h2>Graphics</h2>\n<h3>Graphics card 1</h3>\n<table><tr><td>Model</td><td>Microsoft Basic Display Adapter</td></tr></table>\n<h3>Graphics card 2</h3>\n<table><tr><td>Model</td><td>AMD Radeon RX 580</td></tr><tr><td>Dedicated memory</td><td>8 GB</td></tr><tr><td>Driver date</td><td>2023-01-02</td></tr></table>\n<h3>Display</h3>\n<table><tr><td>Name</td><td>LEN156FHD</td></tr><tr><td>Manufacturer code</td><td>BOE</td></tr><tr><td>Diagonal</td><td>15.3 inches (34 × 19 cm)</td></tr><tr><td>Year of manufacture</td><td>2020</td></tr><tr><td>Serial number</td><td>0</td></tr></table>\n<h2>Storage</h2>\n<h3>Disk 1 — SAMSUNG MZVLB512HBJQ</h3>\n<table><tr><td>Model</td><td>SAMSUNG MZVLB512HBJQ</td></tr><tr><td>Type</td><td>SSD</td></tr><tr><td>Interface</td><td>NVMe</td></tr><tr><td>Capacity</td><td>512.1 GB</td></tr><tr><td>Health status</td><td>Unhealthy</td></tr><tr><td>Operational status</td><td>OK</td></tr><tr><td>Temperature</td><td>71 °C</td></tr><tr><td>Power-on hours</td><td>5120 h</td></tr><tr><td>Wear</td><td>91%</td></tr><tr><td>Read errors</td><td>0</td></tr><tr><td>Firmware</td><td>EXF7201Q</td></tr><tr><td>Serial number</td><td>S4EWNX0R</td></tr></table>\n<h3>Disk 2 — ST1000LM035</h3>\n<table><tr><td>Model</td><td>ST1000LM035</td></tr><tr><td>Type</td><td>Hard disk (HDD)</td></tr><tr><td>Interface</td><td>SATA</td></tr><tr><td>Capacity</td><td>1 TB</td></tr><tr><td>Health status</td><td>Warning</td></tr><tr><td>Operational status</td><td>OK</td></tr><tr><td>Firmware</td><td>LCM2</td></tr><tr><td>Serial number</td><td>WL1ABCDE</td></tr></table>\n<h3>Volumes</h3>\n<table><tr><td>Volume C:</td><td>Local disk · 511 GB · 11 GB free · NTFS</td></tr><tr><td>Volume D:</td><td>Data · 100 GB · 8.5 GB free · NTFS</td></tr></table>\n<h3>BitLocker</h3>\n<table><tr><td>Volume C:</td><td>Protection off · 0% encrypted</td></tr></table>\n<h2>Network</h2>\n<h3>Wi-Fi</h3>\n<table><tr><td>Description</td><td>Intel(R) Wi-Fi 6 AX200</td></tr><tr><td>Status</td><td>Connected</td></tr><tr><td>Speed</td><td>866.7 Mbps</td></tr><tr><td>MAC address</td><td>AA-BB-CC-DD-EE-FF</td></tr></table>\n<h3>VPN (virtual interface)</h3>\n<table><tr><td>IPv4 address</td><td>10.0.0.2, 10.0.0.3</td></tr><tr><td>DNS servers</td><td>fe80::1%4, 2001:db8::1</td></tr></table>\n<h2>Audio</h2>\n<h3>Audio devices</h3>\n<table><tr><td>HD Audio</td><td>OK</td></tr><tr><td>HD Audio</td><td>X · OK</td></tr><tr><td>Micro</td><td>Detected</td></tr></table>\n<h2>Battery</h2>\n<h3>Battery</h3>\n<table><tr><td>Name</td><td>L20C4PC0</td></tr><tr><td>Load</td><td>83%</td></tr><tr><td>Status</td><td>On AC power</td></tr><tr><td>Design capacity</td><td>80000 mWh</td></tr><tr><td>Full charge capacity</td><td>30000 mWh</td></tr><tr><td>Wear</td><td>62%</td></tr></table>\n</body></html>\n",
+    "json": "{\n  \"atlas_version\": \"1.4.0\",\n  \"captured_at\": \"2026-11-11T10:30:00+01:00\",\n  \"system\": {\n    \"computer\": \"POSTE-01\",\n    \"platform\": \"Windows-11\",\n    \"architecture\": \"AMD64\"\n  },\n  \"admin\": true,\n  \"machine\": {\n    \"Manufacturer\": \"LENOVO\",\n    \"Model\": \"82JU\",\n    \"SystemFamily\": \"Legion 5 15ACH6H\",\n    \"SystemType\": \"x64-based PC\",\n    \"TotalPhysicalMemory\": 17089869184,\n    \"HypervisorPresent\": true,\n    \"PartOfDomain\": true,\n    \"Domain\": \"atelier.local\"\n  },\n  \"bios\": {\n    \"Manufacturer\": \"LENOVO\",\n    \"Version\": \"GKCN59WW\",\n    \"ReleaseDate\": \"2023-08-14\",\n    \"SerialNumber\": \"PF3ABCDE\"\n  },\n  \"secureboot\": {\n    \"Enabled\": false\n  },\n  \"os\": {\n    \"Caption\": \"Microsoft Windows 10 Pro\",\n    \"Version\": \"10.0.26100\",\n    \"BuildNumber\": \"19045\",\n    \"DisplayVersion\": \"22H2\",\n    \"OSArchitecture\": \"64 bits\",\n    \"TotalVisibleMemorySize\": 16689325,\n    \"FreePhysicalMemory\": 524288,\n    \"InstallDate\": \"2025-01-12T09:30:00\",\n    \"LastBootUpTime\": \"2026-10-01T08:00:00\",\n    \"FirmwareType\": \"Legacy\"\n  },\n  \"board\": {\n    \"Manufacturer\": \"LENOVO\",\n    \"Product\": \"LNVNB161216\",\n    \"Version\": \"SDK0T76463 WIN\",\n    \"SerialNumber\": \"PF3ABCDE\"\n  },\n  \"memoryarray\": {\n    \"MemoryDevices\": 4,\n    \"MaxCapacity\": 134217728\n  },\n  \"tpm\": {\n    \"IsEnabled_InitialValue\": true,\n    \"SpecVersion\": \"1.2, 2, 3\"\n  },\n  \"cpu\": [\n    {\n      \"Name\": \"AMD Ryzen 7 5800H with Radeon Graphics\",\n      \"Manufacturer\": \"AuthenticAMD\",\n      \"NumberOfCores\": 8,\n      \"NumberOfLogicalProcessors\": 16,\n      \"MaxClockSpeed\": 3201,\n      \"CurrentClockSpeed\": 3201,\n      \"SocketDesignation\": \"FP6\",\n      \"L2CacheSize\": 4096,\n      \"L3CacheSize\": 16384,\n      \"VirtualizationFirmwareEnabled\": true,\n      \"LoadPercentage\": 7\n    }\n  ],\n  \"ram\": [\n    {\n      \"Manufacturer\": \"Samsung\",\n      \"PartNumber\": \"M471A1K43DB1-CWE \",\n      \"SerialNumber\": \"1234ABCD\",\n      \"Capacity\": 8589934592,\n      \"Speed\": 3200,\n      \"ConfiguredClockSpeed\": 2133,\n      \"DeviceLocator\": \"DIMM 0\",\n      \"BankLabel\": \"P0 CHANNEL A\",\n      \"SMBIOSMemoryType\": 26,\n      \"FormFactor\": 8\n    }\n  ],\n  \"gpu\": [\n    {\n      \"Name\": \"Microsoft Basic Display Adapter\",\n      \"VRAM\": null\n    },\n    {\n      \"Name\": \"AMD Radeon RX 580\",\n      \"VRAM\": 8589934592,\n      \"VRAMSource\": \"registre\",\n      \"DriverDate\": \"2023-01-02\"\n    }\n  ],\n  \"disks\": [\n    {\n      \"Model\": \"SAMSUNG MZVLB512HBJQ\",\n      \"MediaType\": \"SSD\",\n      \"BusType\": \"NVMe\",\n      \"Size\": 512110190592,\n      \"Health\": \"Unhealthy\",\n      \"Status\": \"OK\",\n      \"SerialNumber\": \"S4EWNX0R\",\n      \"Firmware\": \"EXF7201Q\",\n      \"Temperature\": 71,\n      \"PowerOnHours\": 5120,\n      \"Wear\": 91,\n      \"ReadErrors\": 0\n    },\n    {\n      \"Model\": \"ST1000LM035\",\n      \"MediaType\": \"3\",\n      \"BusType\": \"11\",\n      \"Size\": 1000204886016,\n      \"Health\": \"Warning\",\n      \"Status\": \"OK\",\n      \"SerialNumber\": \"WL1ABCDE\",\n      \"Firmware\": \"LCM2\",\n      \"Temperature\": null,\n      \"PowerOnHours\": null,\n      \"Wear\": null,\n      \"ReadErrors\": null\n    }\n  ],\n  \"volumes\": [\n    {\n      \"DeviceID\": \"C:\",\n      \"VolumeName\": null,\n      \"FileSystem\": \"NTFS\",\n      \"Size\": 511000000000.0,\n      \"FreeSpace\": 11000000000.0\n    },\n    {\n      \"DeviceID\": \"D:\",\n      \"VolumeName\": \"Data\",\n      \"FileSystem\": \"NTFS\",\n      \"Size\": 100000000000.0,\n      \"FreeSpace\": 8500000000.0\n    }\n  ],\n  \"bitlocker\": [\n    {\n      \"MountPoint\": \"C:\",\n      \"Protection\": \"Off\",\n      \"Status\": \"FullyDecrypted\",\n      \"Percent\": 0\n    }\n  ],\n  \"adapters\": [\n    {\n      \"Name\": \"Wi-Fi\",\n      \"InterfaceDescription\": \"Intel(R) Wi-Fi 6 AX200\",\n      \"Status\": \"Up\",\n      \"LinkSpeed\": \"866.7 Mbps\",\n      \"MacAddress\": \"AA-BB-CC-DD-EE-FF\"\n    }\n  ],\n  \"network\": [\n    {\n      \"Name\": \"VPN\",\n      \"IPv4\": \"10.0.0.2, 10.0.0.3\",\n      \"DNS\": \"fe80::1%4, 2001:db8::1\"\n    }\n  ],\n  \"temperatures\": [\n    {\n      \"Name\": \"TZ0\",\n      \"Celsius\": 47.5\n    }\n  ],\n  \"battery\": [\n    {\n      \"Name\": \"L20C4PC0\",\n      \"Charge\": 83,\n      \"Status\": 2,\n      \"FullCapacity\": 30000,\n      \"DesignCapacity\": 80000\n    }\n  ],\n  \"monitors\": [\n    {\n      \"Name\": \"LEN156FHD\",\n      \"Manufacturer\": \"BOE\",\n      \"SerialNumber\": \"0\",\n      \"Year\": 2020,\n      \"WidthCm\": 34,\n      \"HeightCm\": 19\n    }\n  ],\n  \"audio\": [\n    {\n      \"Name\": \"HD Audio\",\n      \"Manufacturer\": null,\n      \"Status\": \"OK\"\n    },\n    {\n      \"Name\": \"HD Audio\",\n      \"Manufacturer\": \"X\",\n      \"Status\": \"OK\"\n    },\n    {\n      \"Name\": \"Micro\"\n    }\n  ],\n  \"license\": [\n    {\n      \"Name\": \"Windows(R), Core edition\",\n      \"Description\": \"Windows(R) Operating System, OEM_DM channel\",\n      \"LicenseStatus\": 5\n    }\n  ],\n  \"pnp\": [\n    {\n      \"Name\": null,\n      \"PNPClass\": \"Net\",\n      \"ConfigManagerErrorCode\": 28\n    },\n    {\n      \"Name\": \"Caméra <x> & co\",\n      \"ConfigManagerErrorCode\": 22\n    },\n    {\n      \"Name\": \"Clé USB\",\n      \"ConfigManagerErrorCode\": 45\n    },\n    {\n      \"Name\": null,\n      \"PNPClass\": null,\n      \"ConfigManagerErrorCode\": 99\n    }\n  ],\n  \"errors\": {},\n  \"memory\": {\n    \"installed\": 8589934592,\n    \"total\": 17089868800,\n    \"free\": 536870912,\n    \"used\": 16552997888,\n    \"percent\": 97\n  },\n  \"scan_seconds\": 4.12,\n  \"timings\": {\n    \"machine\": 120,\n    \"os\": 210,\n    \"disks\": 900,\n    \"license\": 2300,\n    \"cpu\": 80\n  },\n  \"powershell_ms\": 4100\n}",
+    "shared": {
+      "atlas_version": "1.4.0",
+      "captured_at": "2026-11-11T10:30:00+01:00",
+      "system": {
+        "computer": "HIDDEN-PC",
+        "platform": "Windows-11",
+        "architecture": "AMD64"
+      },
+      "admin": true,
+      "machine": {
+        "Manufacturer": "LENOVO",
+        "Model": "82JU",
+        "SystemFamily": "Legion 5 15ACH6H",
+        "SystemType": "x64-based PC",
+        "TotalPhysicalMemory": 17089869184,
+        "HypervisorPresent": true,
+        "PartOfDomain": true,
+        "Domain": "[hidden]"
+      },
+      "bios": {
+        "Manufacturer": "LENOVO",
+        "Version": "GKCN59WW",
+        "ReleaseDate": "2023-08-14",
+        "SerialNumber": "[hidden]"
+      },
+      "secureboot": {
+        "Enabled": false
+      },
+      "os": {
+        "Caption": "Microsoft Windows 10 Pro",
+        "Version": "10.0.26100",
+        "BuildNumber": "19045",
+        "DisplayVersion": "22H2",
+        "OSArchitecture": "64 bits",
+        "TotalVisibleMemorySize": 16689325,
+        "FreePhysicalMemory": 524288,
+        "InstallDate": "2025-01-12T09:30:00",
+        "LastBootUpTime": "2026-10-01T08:00:00",
+        "FirmwareType": "Legacy"
+      },
+      "board": {
+        "Manufacturer": "LENOVO",
+        "Product": "LNVNB161216",
+        "Version": "SDK0T76463 WIN",
+        "SerialNumber": "[hidden]"
+      },
+      "memoryarray": {
+        "MemoryDevices": 4,
+        "MaxCapacity": 134217728
+      },
+      "tpm": {
+        "IsEnabled_InitialValue": true,
+        "SpecVersion": "1.2, 2, 3"
+      },
+      "cpu": [
+        {
+          "Name": "AMD Ryzen 7 5800H with Radeon Graphics",
+          "Manufacturer": "AuthenticAMD",
+          "NumberOfCores": 8,
+          "NumberOfLogicalProcessors": 16,
+          "MaxClockSpeed": 3201,
+          "CurrentClockSpeed": 3201,
+          "SocketDesignation": "FP6",
+          "L2CacheSize": 4096,
+          "L3CacheSize": 16384,
+          "VirtualizationFirmwareEnabled": true,
+          "LoadPercentage": 7
+        }
+      ],
+      "ram": [
+        {
+          "Manufacturer": "Samsung",
+          "PartNumber": "M471A1K43DB1-CWE ",
+          "SerialNumber": "[hidden]",
+          "Capacity": 8589934592,
+          "Speed": 3200,
+          "ConfiguredClockSpeed": 2133,
+          "DeviceLocator": "DIMM 0",
+          "BankLabel": "P0 CHANNEL A",
+          "SMBIOSMemoryType": 26,
+          "FormFactor": 8
+        }
+      ],
+      "gpu": [
+        {
+          "Name": "Microsoft Basic Display Adapter",
+          "VRAM": null
+        },
+        {
+          "Name": "AMD Radeon RX 580",
+          "VRAM": 8589934592,
+          "VRAMSource": "registre",
+          "DriverDate": "2023-01-02"
+        }
+      ],
+      "disks": [
+        {
+          "Model": "SAMSUNG MZVLB512HBJQ",
+          "MediaType": "SSD",
+          "BusType": "NVMe",
+          "Size": 512110190592,
+          "Health": "Unhealthy",
+          "Status": "OK",
+          "SerialNumber": "[hidden]",
+          "Firmware": "EXF7201Q",
+          "Temperature": 71,
+          "PowerOnHours": 5120,
+          "Wear": 91,
+          "ReadErrors": 0
+        },
+        {
+          "Model": "ST1000LM035",
+          "MediaType": "3",
+          "BusType": "11",
+          "Size": 1000204886016,
+          "Health": "Warning",
+          "Status": "OK",
+          "SerialNumber": "[hidden]",
+          "Firmware": "LCM2",
+          "Temperature": null,
+          "PowerOnHours": null,
+          "Wear": null,
+          "ReadErrors": null
+        }
+      ],
+      "volumes": [
+        {
+          "DeviceID": "C:",
+          "VolumeName": null,
+          "FileSystem": "NTFS",
+          "Size": 511000000000.0,
+          "FreeSpace": 11000000000.0
+        },
+        {
+          "DeviceID": "D:",
+          "VolumeName": "Data",
+          "FileSystem": "NTFS",
+          "Size": 100000000000.0,
+          "FreeSpace": 8500000000.0
+        }
+      ],
+      "bitlocker": [
+        {
+          "MountPoint": "C:",
+          "Protection": "Off",
+          "Status": "FullyDecrypted",
+          "Percent": 0
+        }
+      ],
+      "adapters": [
+        {
+          "Name": "Wi-Fi",
+          "InterfaceDescription": "Intel(R) Wi-Fi 6 AX200",
+          "Status": "Up",
+          "LinkSpeed": "866.7 Mbps",
+          "MacAddress": "AA-BB-CC-xx-xx-xx"
+        }
+      ],
+      "network": [
+        {
+          "Name": "VPN",
+          "IPv4": "10.0.0.x, 10.0.0.x",
+          "DNS": "fe80::[hidden], [hidden]"
+        }
+      ],
+      "temperatures": [
+        {
+          "Name": "TZ0",
+          "Celsius": 47.5
+        }
+      ],
+      "battery": [
+        {
+          "Name": "L20C4PC0",
+          "Charge": 83,
+          "Status": 2,
+          "FullCapacity": 30000,
+          "DesignCapacity": 80000
+        }
+      ],
+      "monitors": [
+        {
+          "Name": "LEN156FHD",
+          "Manufacturer": "BOE",
+          "SerialNumber": "[hidden]",
+          "Year": 2020,
+          "WidthCm": 34,
+          "HeightCm": 19
+        }
+      ],
+      "audio": [
+        {
+          "Name": "HD Audio",
+          "Manufacturer": null,
+          "Status": "OK"
+        },
+        {
+          "Name": "HD Audio",
+          "Manufacturer": "X",
+          "Status": "OK"
+        },
+        {
+          "Name": "Micro"
+        }
+      ],
+      "license": [
+        {
+          "Name": "Windows(R), Core edition",
+          "Description": "Windows(R) Operating System, OEM_DM channel",
+          "LicenseStatus": 5
+        }
+      ],
+      "pnp": [
+        {
+          "Name": null,
+          "PNPClass": "Net",
+          "ConfigManagerErrorCode": 28
+        },
+        {
+          "Name": "Caméra <x> & co",
+          "ConfigManagerErrorCode": 22
+        },
+        {
+          "Name": "Clé USB",
+          "ConfigManagerErrorCode": 45
+        },
+        {
+          "Name": null,
+          "PNPClass": null,
+          "ConfigManagerErrorCode": 99
+        }
+      ],
+      "errors": {},
+      "memory": {
+        "installed": 8589934592,
+        "total": 17089868800,
+        "free": 536870912,
+        "used": 16552997888,
+        "percent": 97
+      },
+      "scan_seconds": 4.12,
+      "timings": {
+        "machine": 120,
+        "os": 210,
+        "disks": 900,
+        "license": 2300,
+        "cpu": 80
+      },
+      "powershell_ms": 4100,
+      "anonymized": true
+    },
+    "shared_text": "ATLAS PC MONITOR — SYSTEM REPORT FOR HIDDEN-PC\nGenerated on 2026-11-11 10:30 · Atlas PC Monitor 1.4.0 · identifiers hidden (sharing mode)\n\n============================================================\nFINDINGS — 8 TO FIX · 10 TO WATCH\n============================================================\n\n[To fix] Windows 10 is no longer supported\n    End of support on 2025-10-14: after that, no more security updates outside the ESU program.\n    → Upgrade to Windows 11 if the computer is eligible; otherwise consider the ESU program or a replacement.\n\n[To fix] Windows is not activated\n    Notification.\n    → Settings › System › Activation.\n\n[To fix] Failing disk: SAMSUNG MZVLB512HBJQ\n    Windows reports an imminent failure (SMART).\n    → Back up the data right away, then replace the disk.\n\n[To fix] Heavily worn SSD: SAMSUNG MZVLB512HBJQ\n    91% wear.\n    → Plan a replacement and check the backups.\n\n[To fix] Volume C: almost full\n    11 GB free of 511 GB (2.2%).\n    → Free up space (Disk Cleanup, temporary files): Windows updates may fail.\n\n[To fix] Generic graphics driver\n    Microsoft Basic Display Adapter: no manufacturer driver installed.\n    → Install the NVIDIA, AMD or Intel driver: without it, there is no 3D acceleration and no proper resolution.\n\n[To fix] 2 device(s) in error\n    Unknown device (class Net) — code 28: driver not installed\n    Unknown device — code 99: unknown error\n    → Open Device Manager (devmgmt.msc): reinstall or update the driver.\n\n[To fix] Battery needs replacing\n    62% wear: capacity down to 38% of the original.\n    → Battery life has dropped sharply; a very worn battery can also swell.\n\n[To watch] Not eligible for Windows 11 as is\n    Missing: TPM 2.0, UEFI boot.\n    → TPM and UEFI can often be enabled in the BIOS (fTPM, PTT, UEFI mode) before concluding a replacement is needed.\n\n[To watch] Secure Boot disabled\n    Secure Boot is turned off in the firmware.\n    → Turn it back on in the BIOS unless there is a specific need (another operating system, an unsigned driver).\n\n[To watch] No restart for 41 days\n    Updates may be waiting for a restart.\n    → Use “Restart”: with Fast Startup, “Shut down” does not reset this counter.\n\n[To watch] Single-channel memory\n    Only one module installed (3 free slot(s)).\n    → Adding an identical module doubles memory bandwidth: a clear gain in games and with integrated graphics.\n\n[To watch] Memory below its rated speed\n    DIMM 0: 3200 MT/s rated, 2133 MT/s configured.\n    → Check the XMP/EXPO profile in the BIOS. Mixed modules or four modules can also force a lower speed.\n\n[To watch] Memory almost full\n    97% in use at the time of the scan.\n    → Find the demanding programs in Task Manager; add memory if this is usual.\n\n[To watch] Hot disk: SAMSUNG MZVLB512HBJQ\n    71 °C at the time of the scan.\n    → Check the airflow, or add a heatsink to an NVMe SSD.\n\n[To watch] Disk warning: ST1000LM035\n    Health status “Warning” according to Windows.\n    → Make a backup and check the SMART attributes with the manufacturer's tool.\n\n[To watch] Volume D: filling up\n    8.5 GB free of 100 GB (8.5%).\n    → Plan a cleanup or more storage space.\n\n[To watch] Outdated graphics driver\n    AMD Radeon RX 580: driver dated 2023-01-02 (about 46 months old).\n    → Update it from the website of the graphics card or computer manufacturer.\n\n[To note] System volume C: not encrypted\n    BitLocker is not active.\n    → On a laptop, encryption protects the data if it is stolen.\n\n[To note] 1 device(s) disabled\n    Caméra <x> & co — code 22: disabled\n    → Normal if they were turned off on purpose.\n\n============================================================\nSYSTEM\n============================================================\n\nComputer\n--------\nComputer name       : HIDDEN-PC\nManufacturer        : LENOVO\nModel               : 82JU\nFamily              : Legion 5 15ACH6H\nSystem type         : x64-based PC\nDomain              : [hidden]\nHypervisor detected : Yes\n\nWindows\n-------\nEdition        : Microsoft Windows 10 Pro\nVersion        : 22H2\nVersion number : 10.0.26100\nBuild          : 19045\nArchitecture   : 64 bits\nInstalled on   : 2025-01-12 09:30\nLast boot      : 2026-10-01 08:00\nUp for         : 41 d 2 h\nActivation     : Notification\nLicense        : Windows(R) Operating System, OEM_DM channel\n\nSecurity\n--------\nBoot mode                 : Legacy BIOS\nSecure Boot               : Disabled\nTPM enabled               : Yes\nTPM specification version : 1.2, 2, 3\nAdministrator session     : Yes\n\nScan\n----\nScan duration  : 4.1 s\nSlowest source : Windows activation (2.3 s)\n\nDevices in error\n----------------\nUnknown device (class Net) : Code 28: driver not installed\nCaméra <x> & co            : Code 22: disabled\nUnknown device             : Code 99: unknown error\n\n============================================================\nPROCESSOR\n============================================================\n\nProcessor\n---------\nModel                              : AMD Ryzen 7 5800H with Radeon Graphics\nManufacturer                       : AuthenticAMD\nSocket                             : FP6\nCores                              : 8\nThreads                            : 16\nMaximum frequency                  : 3.2 GHz\nCurrent frequency                  : 3.2 GHz\nL2 cache                           : 4 MB\nL3 cache                           : 16 MB\nVirtualization enabled in firmware : Yes\nLoad                               : 7%\n\n============================================================\nMEMORY\n============================================================\n\nSummary\n-------\nInstalled memory             : 8 GB\nMemory usable by Windows     : 15.9 GB\nIn use                       : 15.4 GB\nAvailable                    : 512 MB\nSlots used                   : 1 of 4\nMotherboard maximum capacity : 128 GB\n\nPossible upgrade\n----------------\nCurrent configuration : 8 GB installed: 1 × 8 GB DDR4 DIMM; slots used: 1 of 4.\nModules to buy        : DDR4 DIMM 3200 MT/s\nGo to 16 GB           : Add 1 × 8 GB identical module; or replace with 2 × 8 GB\nGo to 32 GB           : Add 3 × 8 GB identical modules; or replace with 2 × 16 GB\nGo to 64 GB           : Replace with 2 × 32 GB\nMaximum reported by the motherboard: 128 GB. Often a conservative value: check the manufacturer's specifications. For stable dual channel with an XMP/EXPO profile, prefer a kit of identical modules.\n\nModule 1 — DIMM 0\n-----------------\nLocation         : DIMM 0\nBank             : P0 CHANNEL A\nType             : DDR4\nForm factor      : DIMM\nCapacity         : 8 GB\nRated speed      : 3200 MT/s\nConfigured speed : 2133 MT/s\nManufacturer     : Samsung\nReference        : M471A1K43DB1-CWE\nSerial number    : [hidden]\n\n============================================================\nMOTHERBOARD\n============================================================\n\nMotherboard\n-----------\nManufacturer  : LENOVO\nModel         : LNVNB161216\nRevision      : SDK0T76463 WIN\nSerial number : [hidden]\n\nBIOS / UEFI\n-----------\nManufacturer          : LENOVO\nVersion               : GKCN59WW\nDate                  : 2023-08-14\nMachine serial number : [hidden]\n\nACPI thermal zones\n------------------\nTZ0 : 47.5 °C\n\n============================================================\nGRAPHICS\n============================================================\n\nGraphics card 1\n---------------\nModel : Microsoft Basic Display Adapter\n\nGraphics card 2\n---------------\nModel            : AMD Radeon RX 580\nDedicated memory : 8 GB\nDriver date      : 2023-01-02\n\nDisplay\n-------\nName                : LEN156FHD\nManufacturer code   : BOE\nDiagonal            : 15.3 inches (34 × 19 cm)\nYear of manufacture : 2020\nSerial number       : [hidden]\n\n============================================================\nSTORAGE\n============================================================\n\nDisk 1 — SAMSUNG MZVLB512HBJQ\n-----------------------------\nModel              : SAMSUNG MZVLB512HBJQ\nType               : SSD\nInterface          : NVMe\nCapacity           : 512.1 GB\nHealth status      : Unhealthy\nOperational status : OK\nTemperature        : 71 °C\nPower-on hours     : 5120 h\nWear               : 91%\nRead errors        : 0\nFirmware           : EXF7201Q\nSerial number      : [hidden]\n\nDisk 2 — ST1000LM035\n--------------------\nModel              : ST1000LM035\nType               : Hard disk (HDD)\nInterface          : SATA\nCapacity           : 1 TB\nHealth status      : Warning\nOperational status : OK\nFirmware           : LCM2\nSerial number      : [hidden]\n\nVolumes\n-------\nVolume C: : Local disk · 511 GB · 11 GB free · NTFS\nVolume D: : Data · 100 GB · 8.5 GB free · NTFS\n\nBitLocker\n---------\nVolume C: : Protection off · 0% encrypted\n\n============================================================\nNETWORK\n============================================================\n\nWi-Fi\n-----\nDescription : Intel(R) Wi-Fi 6 AX200\nStatus      : Connected\nSpeed       : 866.7 Mbps\nMAC address : AA-BB-CC-xx-xx-xx\n\nVPN (virtual interface)\n-----------------------\nIPv4 address : 10.0.0.x, 10.0.0.x\nDNS servers  : fe80::[hidden], [hidden]\n\n============================================================\nAUDIO\n============================================================\n\nAudio devices\n-------------\nHD Audio : OK\nHD Audio : X · OK\nMicro    : Detected\n\n============================================================\nBATTERY\n============================================================\n\nBattery\n-------\nName                 : L20C4PC0\nLoad                 : 83%\nStatus               : On AC power\nDesign capacity      : 80000 mWh\nFull charge capacity : 30000 mWh\nWear                 : 62%\n",
+    "fiche": "<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><title>Intervention sheet INT-20261111-1030 — POSTE-01</title><style>\n@page { size: A4; margin: 14mm 14mm 16mm; }\n* { box-sizing: border-box; }\nbody { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 10pt; color: #172333; margin: 0; background: #e9eef4; }\n.sheet { background: #fff; max-width: 210mm; margin: 12px auto; padding: 12mm 14mm; box-shadow: 0 2px 10px rgba(0,0,0,.12); }\nheader { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid #13865f; padding-bottom: 6px; }\nh1 { font-size: 17pt; margin: 0; }\n.meta { text-align: right; color: #637386; font-size: 9pt; line-height: 1.5; }\n.meta strong { color: #172333; }\nh2 { font-size: 9.5pt; text-transform: uppercase; letter-spacing: .04em; color: #13865f; margin: 10px 0 4px; }\n.parties { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 8px; }\n.box { border: 1px solid #d5dee8; border-radius: 4px; padding: 5px 9px; min-height: 40px; }\n.parties .box { min-height: 13mm; }\n.box .label { font-size: 8pt; text-transform: uppercase; color: #637386; display: block; margin-bottom: 2px; }\ntable { width: 100%; border-collapse: collapse; }\ntd { padding: 1.5px 6px; border-bottom: 1px solid #e5ebf2; vertical-align: top; font-size: 9pt; }\ntd:first-child { width: 26%; color: #637386; }\n.finding { border-left: 4px solid #13865f; padding: 2px 0 2px 8px; margin: 3px 0; break-inside: avoid; }\n.finding .chip { font-size: 7.5pt; font-weight: 700; text-transform: uppercase; margin-right: 6px; }\n.finding .detail, .finding .advice { color: #4a5a6c; font-size: 9pt; }\n.finding.fix { border-color: #c0392b; } .finding.fix .chip { color: #c0392b; }\n.finding.watch { border-color: #b87410; } .finding.watch .chip { color: #98620a; }\n.finding.info { border-color: #2766b2; } .finding.info .chip { color: #2766b2; }\n.ok-line { color: #13865f; font-size: 9pt; margin: 4px 0 0; }\n.notes { color: #2766b2; font-size: 9pt; margin: 4px 0 0; }\n.free { border: 1px solid #d5dee8; border-radius: 4px; padding: 5px 9px; white-space: pre-wrap; min-height: 10mm; }\n.free.blank { background: repeating-linear-gradient(#fff 0 6.5mm, #dfe5ec 6.5mm calc(6.5mm + 1px)); min-height: 19.5mm; }\n.signatures { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; break-inside: avoid; }\n.signatures .box { min-height: 22mm; }\nfooter { margin-top: 8px; color: #8c9bad; font-size: 7.5pt; text-align: center; }\n.toolbar { max-width: 210mm; margin: 12px auto 0; text-align: right; }\n.toolbar button { font: inherit; font-weight: 600; padding: 7px 14px; border: 0; border-radius: 4px;\n  background: #13865f; color: #fff; cursor: pointer; }\n@media print {\n  body { background: #fff; }\n  .sheet { box-shadow: none; margin: 0; padding: 0; max-width: none; }\n  .toolbar { display: none; }\n}\n</style></head>\n<body>\n<div class=\"toolbar\"><button onclick=\"window.print()\">Print or save as PDF</button></div>\n<div class=\"sheet\">\n<header>\n  <h1>Intervention sheet</h1>\n  <div class=\"meta\">Reference <strong>INT-20261111-1030</strong><br>Diagnosis of <strong>2026-11-11 10:30</strong></div>\n</header>\n<div class=\"parties\">\n  <div class=\"box\"><span class=\"label\">Customer</span>Mme &lt;Dupont&gt;<br>06</div>\n  <div class=\"box\"><span class=\"label\">Technician</span>Chris</div>\n</div>\n<h2>Customer request</h2>\n<div class=\"free\">PC lent\n&amp; bruyant</div>\n<h2>Diagnosed computer</h2>\n<table><tr><td>Computer name</td><td>POSTE-01</td></tr><tr><td>Manufacturer and model</td><td>LENOVO · 82JU · Legion 5 15ACH6H</td></tr><tr><td>Serial number</td><td>PF3ABCDE</td></tr><tr><td>Windows</td><td>Microsoft Windows 10 Pro · 22H2 · build 19045 · Notification</td></tr><tr><td>Processor</td><td>AMD Ryzen 7 5800H with Radeon Graphics · 8 cores</td></tr><tr><td>Memory</td><td>8 GB · 1 module(s) · DDR4</td></tr><tr><td>Disk</td><td>SAMSUNG MZVLB512HBJQ · 512.1 GB · SSD · failing</td></tr><tr><td>Disk</td><td>ST1000LM035 · 1 TB · Hard disk (HDD) · warning</td></tr><tr><td>Graphics cards</td><td>Microsoft Basic Display Adapter + AMD Radeon RX 580</td></tr><tr><td>Battery</td><td>62% wear</td></tr><tr><td>BIOS / UEFI</td><td>GKCN59WW · 2023-08-14</td></tr></table>\n<h2>Automatic diagnosis — 8 to fix · 10 to watch</h2>\n<div class=\"finding fix\"><span class=\"chip\">To fix</span><strong>Windows 10 is no longer supported</strong><div class=\"detail\">End of support on 2025-10-14: after that, no more security updates outside the ESU program.</div><div class=\"advice\">→ Upgrade to Windows 11 if the computer is eligible; otherwise consider the ESU program or a replacement.</div></div><div class=\"finding fix\"><span class=\"chip\">To fix</span><strong>Windows is not activated</strong><div class=\"detail\">Notification.</div><div class=\"advice\">→ Settings › System › Activation.</div></div><div class=\"finding fix\"><span class=\"chip\">To fix</span><strong>Failing disk: SAMSUNG MZVLB512HBJQ</strong><div class=\"detail\">Windows reports an imminent failure (SMART).</div><div class=\"advice\">→ Back up the data right away, then replace the disk.</div></div><div class=\"finding fix\"><span class=\"chip\">To fix</span><strong>Heavily worn SSD: SAMSUNG MZVLB512HBJQ</strong><div class=\"detail\">91% wear.</div><div class=\"advice\">→ Plan a replacement and check the backups.</div></div><div class=\"finding fix\"><span class=\"chip\">To fix</span><strong>Volume C: almost full</strong><div class=\"detail\">11 GB free of 511 GB (2.2%).</div><div class=\"advice\">→ Free up space (Disk Cleanup, temporary files): Windows updates may fail.</div></div><div class=\"finding fix\"><span class=\"chip\">To fix</span><strong>Generic graphics driver</strong><div class=\"detail\">Microsoft Basic Display Adapter: no manufacturer driver installed.</div><div class=\"advice\">→ Install the NVIDIA, AMD or Intel driver: without it, there is no 3D acceleration and no proper resolution.</div></div><div class=\"finding fix\"><span class=\"chip\">To fix</span><strong>2 device(s) in error</strong><div class=\"detail\">Unknown device (class Net) — code 28: driver not installed<br>Unknown device — code 99: unknown error</div><div class=\"advice\">→ Open Device Manager (devmgmt.msc): reinstall or update the driver.</div></div><div class=\"finding fix\"><span class=\"chip\">To fix</span><strong>Battery needs replacing</strong><div class=\"detail\">62% wear: capacity down to 38% of the original.</div><div class=\"advice\">→ Battery life has dropped sharply; a very worn battery can also swell.</div></div><div class=\"finding watch\"><span class=\"chip\">To watch</span><strong>Not eligible for Windows 11 as is</strong><div class=\"detail\">Missing: TPM 2.0, UEFI boot.</div><div class=\"advice\">→ TPM and UEFI can often be enabled in the BIOS (fTPM, PTT, UEFI mode) before concluding a replacement is needed.</div></div><div class=\"finding watch\"><span class=\"chip\">To watch</span><strong>Secure Boot disabled</strong><div class=\"detail\">Secure Boot is turned off in the firmware.</div><div class=\"advice\">→ Turn it back on in the BIOS unless there is a specific need (another operating system, an unsigned driver).</div></div><div class=\"finding watch\"><span class=\"chip\">To watch</span><strong>No restart for 41 days</strong><div class=\"detail\">Updates may be waiting for a restart.</div><div class=\"advice\">→ Use “Restart”: with Fast Startup, “Shut down” does not reset this counter.</div></div><div class=\"finding watch\"><span class=\"chip\">To watch</span><strong>Single-channel memory</strong><div class=\"detail\">Only one module installed (3 free slot(s)).</div><div class=\"advice\">→ Adding an identical module doubles memory bandwidth: a clear gain in games and with integrated graphics.</div></div><div class=\"finding watch\"><span class=\"chip\">To watch</span><strong>Memory below its rated speed</strong><div class=\"detail\">DIMM 0: 3200 MT/s rated, 2133 MT/s configured.</div><div class=\"advice\">→ Check the XMP/EXPO profile in the BIOS. Mixed modules or four modules can also force a lower speed.</div></div><div class=\"finding watch\"><span class=\"chip\">To watch</span><strong>Memory almost full</strong><div class=\"detail\">97% in use at the time of the scan.</div><div class=\"advice\">→ Find the demanding programs in Task Manager; add memory if this is usual.</div></div><div class=\"finding watch\"><span class=\"chip\">To watch</span><strong>Hot disk: SAMSUNG MZVLB512HBJQ</strong><div class=\"detail\">71 °C at the time of the scan.</div><div class=\"advice\">→ Check the airflow, or add a heatsink to an NVMe SSD.</div></div><div class=\"finding watch\"><span class=\"chip\">To watch</span><strong>Disk warning: ST1000LM035</strong><div class=\"detail\">Health status “Warning” according to Windows.</div><div class=\"advice\">→ Make a backup and check the SMART attributes with the manufacturer&#x27;s tool.</div></div><div class=\"finding watch\"><span class=\"chip\">To watch</span><strong>Volume D: filling up</strong><div class=\"detail\">8.5 GB free of 100 GB (8.5%).</div><div class=\"advice\">→ Plan a cleanup or more storage space.</div></div><div class=\"finding watch\"><span class=\"chip\">To watch</span><strong>Outdated graphics driver</strong><div class=\"detail\">AMD Radeon RX 580: driver dated 2023-01-02 (about 46 months old).</div><div class=\"advice\">→ Update it from the website of the graphics card or computer manufacturer.</div></div><p class=\"notes\">To note: System volume C: not encrypted · 1 device(s) disabled</p>\n<h2>Work done</h2>\n<div class=\"free blank\"></div>\n<h2>Recommendations</h2>\n<div class=\"free\">- a : b</div>\n<div class=\"signatures\">\n  <div class=\"box\"><span class=\"label\">Technician signature</span></div>\n  <div class=\"box\"><span class=\"label\">Customer signature</span></div>\n</div>\n",
+    "diff": [
+      [
+        "System › Windows",
+        "Edition",
+        "Microsoft Windows 11 Famille",
+        "Microsoft Windows 10 Pro"
+      ],
+      [
+        "System › Windows",
+        "Version",
+        "24H2",
+        "22H2"
+      ],
+      [
+        "System › Windows",
+        "Build",
+        "26100",
+        "19045"
+      ],
+      [
+        "System › Windows",
+        "Activation",
+        "Activated",
+        "Notification"
+      ],
+      [
+        "System › Security",
+        "Administrator session",
+        "No",
+        "Yes"
+      ],
+      [
+        "Memory › Summary",
+        "Installed memory",
+        "16 GB",
+        "8 GB"
+      ],
+      [
+        "Memory › Summary",
+        "Slots used",
+        "2 of 2",
+        "1 of 4"
+      ],
+      [
+        "Memory › Summary",
+        "Motherboard maximum capacity",
+        "64 GB",
+        "128 GB"
+      ],
+      [
+        "Memory › Possible upgrade",
+        "Current configuration",
+        "16 GB installed: 2 × 8 GB DDR4 SO-DIMM; slots used: 2 of 2.",
+        "8 GB installed: 1 × 8 GB DDR4 DIMM; slots used: 1 of 4."
+      ],
+      [
+        "Memory › Possible upgrade",
+        "Modules to buy",
+        "DDR4 SO-DIMM 3200 MT/s",
+        "DDR4 DIMM 3200 MT/s"
+      ],
+      [
+        "Memory › Possible upgrade",
+        "Go to 32 GB",
+        "Replace with 2 × 16 GB",
+        "Add 3 × 8 GB identical modules; or replace with 2 × 16 GB"
+      ],
+      [
+        "Memory › Module 1 — DIMM 0",
+        "Form factor",
+        "SO-DIMM",
+        "DIMM"
+      ],
+      [
+        "Memory › Module 1 — DIMM 0",
+        "Configured speed",
+        "3200 MT/s",
+        "2133 MT/s"
+      ],
+      [
+        "Memory › Module 2 — DIMM 1",
+        "Location",
+        "DIMM 1",
+        "—"
+      ],
+      [
+        "Memory › Module 2 — DIMM 1",
+        "Bank",
+        "P0 CHANNEL B",
+        "—"
+      ],
+      [
+        "Memory › Module 2 — DIMM 1",
+        "Type",
+        "DDR4",
+        "—"
+      ],
+      [
+        "Memory › Module 2 — DIMM 1",
+        "Form factor",
+        "SO-DIMM",
+        "—"
+      ],
+      [
+        "Memory › Module 2 — DIMM 1",
+        "Capacity",
+        "8 GB",
+        "—"
+      ],
+      [
+        "Memory › Module 2 — DIMM 1",
+        "Rated speed",
+        "3200 MT/s",
+        "—"
+      ],
+      [
+        "Memory › Module 2 — DIMM 1",
+        "Configured speed",
+        "2933 MT/s",
+        "—"
+      ],
+      [
+        "Memory › Module 2 — DIMM 1",
+        "Manufacturer",
+        "Mémoire Générique",
+        "—"
+      ],
+      [
+        "Memory › Module 2 — DIMM 1",
+        "Reference",
+        "X",
+        "—"
+      ],
+      [
+        "Memory › Module 2 — DIMM 1",
+        "Serial number",
+        "5678EFGH",
+        "—"
+      ],
+      [
+        "Graphics › Graphics card 1",
+        "Model",
+        "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "Microsoft Basic Display Adapter"
+      ],
+      [
+        "Graphics › Graphics card 1",
+        "Dedicated memory",
+        "6 GB",
+        "—"
+      ],
+      [
+        "Graphics › Graphics card 1",
+        "Driver version",
+        "32.0.15.6094",
+        "—"
+      ],
+      [
+        "Graphics › Graphics card 1",
+        "Driver date",
+        "2026-08-01",
+        "—"
+      ],
+      [
+        "Graphics › Graphics card 2",
+        "Model",
+        "Carte capée",
+        "AMD Radeon RX 580"
+      ],
+      [
+        "Graphics › Graphics card 2",
+        "Dedicated memory",
+        "4 GB or more (value capped by Windows)",
+        "8 GB"
+      ],
+      [
+        "Graphics › Graphics card 2",
+        "Driver version",
+        "1.0",
+        "—"
+      ],
+      [
+        "Storage › Disk 1 — SAMSUNG MZVLB512HBJQ",
+        "Health status",
+        "Healthy",
+        "Unhealthy"
+      ],
+      [
+        "Audio › Audio devices",
+        "Realtek(R) Audio",
+        "Realtek · OK",
+        "—"
+      ],
+      [
+        "System › Computer",
+        "Domain",
+        "—",
+        "atelier.local"
+      ],
+      [
+        "System › Security",
+        "Boot mode",
+        "—",
+        "Legacy BIOS"
+      ],
+      [
+        "System › Security",
+        "Secure Boot",
+        "—",
+        "Disabled"
+      ],
+      [
+        "System › Security",
+        "TPM enabled",
+        "—",
+        "Yes"
+      ],
+      [
+        "System › Security",
+        "TPM specification version",
+        "—",
+        "1.2, 2, 3"
+      ],
+      [
+        "System › Devices in error",
+        "Unknown device (class Net)",
+        "—",
+        "Code 28: driver not installed"
+      ],
+      [
+        "System › Devices in error",
+        "Caméra <x> & co",
+        "—",
+        "Code 22: disabled"
+      ],
+      [
+        "System › Devices in error",
+        "Unknown device",
+        "—",
+        "Code 99: unknown error"
+      ],
+      [
+        "Memory › Possible upgrade",
+        "Go to 16 GB",
+        "—",
+        "Add 1 × 8 GB identical module; or replace with 2 × 8 GB"
+      ],
+      [
+        "Graphics › Graphics card 2",
+        "Driver date",
+        "—",
+        "2023-01-02"
+      ],
+      [
+        "Storage › BitLocker",
+        "Volume C:",
+        "—",
+        "Protection off · 0% encrypted"
+      ],
+      [
+        "Audio › Audio devices",
+        "HD Audio",
+        "—",
+        "OK"
+      ],
+      [
+        "Audio › Audio devices",
+        "HD Audio (2)",
+        "—",
+        "X · OK"
+      ],
+      [
+        "Audio › Audio devices",
+        "Micro",
+        "—",
+        "Detected"
+      ]
+    ],
+    "search": [],
+    "reference": "INT-20261111-1030"
+  }
+}

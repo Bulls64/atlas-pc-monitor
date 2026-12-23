@@ -95,7 +95,7 @@ dl{margin:0}dt{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:
 </header>
 <div class="layout">
 <nav class="toc" aria-label="Sommaire de la documentation"><details open><summary>SOMMAIRE</summary>
-<ul><li><a href="#presentation">Présentation</a><ul><li><a href="#fonctions">Ce que fait l'application</a></li></ul></li><li><a href="#installation">Installation et premier lancement</a><ul><li><a href="#installation-windows">Sous Windows, sans Python</a></li><li><a href="#installation-sources">Depuis les sources, avec Python</a></li><li><a href="#administrateur">Droits administrateur</a></li></ul></li><li><a href="#interface">Prise en main de l'interface</a><ul><li><a href="#entete">En-tête</a></li><li><a href="#barre-laterale">Barre latérale</a></li><li><a href="#vue-ensemble">Vue d'ensemble</a></li><li><a href="#copier">Copier une valeur</a></li><li><a href="#raccourcis">Raccourcis clavier</a></li></ul></li><li><a href="#constats">Constats</a><ul><li><a href="#regles">Liste des contrôles</a></li><li><a href="#windows-11">Critères de Windows 11</a></li><li><a href="#seuils">Régler les seuils</a></li></ul></li><li><a href="#pages">Pages de détail</a><ul><li><a href="#memoire">Mémoire et conseiller d'évolution</a></li></ul></li><li><a href="#fiche">Fiche d'intervention</a></li><li><a href="#partage">Mode partage</a></li><li><a href="#rapports">Rapports : exports, comparaison, visionneuse</a><ul><li><a href="#exports">Exports</a></li><li><a href="#comparaison">Comparaison</a></li><li><a href="#visionneuse">Visionneuse</a></li></ul></li><li><a href="#parametres">Paramètres et mises à jour</a><ul><li><a href="#reglages">Réglages</a></li><li><a href="#mises-a-jour">Mises à jour</a></li></ul></li><li><a href="#confidentialite">Confidentialité</a></li><li><a href="#ligne-de-commande">Ligne de commande</a></li><li><a href="#terminal">Version terminal</a><ul><li><a href="#terminal-commandes">Commandes</a></li><li><a href="#terminal-options">Options communes</a></li><li><a href="#terminal-codes">Codes de sortie</a></li></ul></li><li><a href="#linux">Linux : visionneuse de rapports</a><ul><li><a href="#appimage">AppImage</a></li><li><a href="#paquets">Paquets .deb et .rpm</a></li></ul></li><li><a href="#depannage">Dépannage</a></li><li><a href="#developpement">Développement</a><ul><li><a href="#construire">Construire les exécutables</a></li><li><a href="#code">Organisation du code</a></li></ul></li><li><a href="#licence">Licence</a></li></ul>
+<ul><li><a href="#presentation">Présentation</a><ul><li><a href="#fonctions">Ce que fait l'application</a></li></ul></li><li><a href="#installation">Installation et premier lancement</a><ul><li><a href="#installation-windows">Sous Windows</a></li><li><a href="#administrateur">Droits administrateur</a></li></ul></li><li><a href="#interface">Prise en main de l'interface</a><ul><li><a href="#entete">En-tête</a></li><li><a href="#barre-laterale">Barre latérale</a></li><li><a href="#vue-ensemble">Vue d'ensemble</a></li><li><a href="#copier">Copier une valeur</a></li><li><a href="#raccourcis">Raccourcis clavier</a></li></ul></li><li><a href="#constats">Constats</a><ul><li><a href="#regles">Liste des contrôles</a></li><li><a href="#windows-11">Critères de Windows 11</a></li><li><a href="#seuils">Régler les seuils</a></li></ul></li><li><a href="#pages">Pages de détail</a><ul><li><a href="#memoire">Mémoire et conseiller d'évolution</a></li></ul></li><li><a href="#fiche">Fiche d'intervention</a></li><li><a href="#partage">Mode partage</a></li><li><a href="#rapports">Rapports : exports, comparaison, visionneuse</a><ul><li><a href="#exports">Exports</a></li><li><a href="#comparaison">Comparaison</a></li><li><a href="#visionneuse">Visionneuse</a></li></ul></li><li><a href="#parametres">Paramètres et mises à jour</a><ul><li><a href="#reglages">Réglages</a></li><li><a href="#mises-a-jour">Mises à jour</a></li></ul></li><li><a href="#confidentialite">Confidentialité</a></li><li><a href="#ligne-de-commande">Ligne de commande</a></li><li><a href="#terminal">Version terminal</a><ul><li><a href="#terminal-commandes">Commandes</a></li><li><a href="#terminal-options">Options communes</a></li><li><a href="#terminal-codes">Codes de sortie</a></li></ul></li><li><a href="#linux">Linux : visionneuse de rapports</a><ul><li><a href="#appimage">AppImage</a></li><li><a href="#paquets">Paquets .deb et .rpm</a></li></ul></li><li><a href="#depannage">Dépannage</a></li><li><a href="#developpement">Développement</a><ul><li><a href="#construire">Construire les exécutables</a></li><li><a href="#code">Organisation du code</a></li></ul></li><li><a href="#licence">Licence</a></li></ul>
 </details></nav>
 <main class="doc">
 <section id="presentation">
@@ -120,26 +120,19 @@ dl{margin:0}dt{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:
 
 <section id="installation">
 <h2>Installation et premier lancement</h2>
-<h3 id="installation-windows">Sous Windows, sans Python</h3>
+<h3 id="installation-windows">Sous Windows</h3>
 <p>Téléchargez l'un des fichiers suivants sur la <a href="https://github.com/Bulls64/atlas-pc-monitor/releases/latest">page de la dernière version</a>. Ils fonctionnent sous Windows 10 et 11, sans installation.</p>
 <div class="table"><table>
 <thead><tr><th>Fichier</th><th>Pour quoi faire</th></tr></thead>
 <tbody>
-<tr><td><code>AtlasPCMonitor.exe</code></td><td>L'application en un seul fichier, facile à transporter sur une clé USB. Elle se décompresse dans le dossier temporaire à chaque lancement.</td></tr>
-<tr><td><code>AtlasPCMonitor-windows.zip</code></td><td>La même application en dossier : elle démarre plus vite et les antivirus la signalent moins souvent. Décompressez le dossier entier, puis lancez <code>AtlasPCMonitor.exe</code>.</td></tr>
+<tr><td><code>AtlasPCMonitor.exe</code></td><td>L'application en un seul fichier, facile à transporter sur une clé USB. Rien à installer.</td></tr>
+<tr><td><code>AtlasPCMonitor-windows.zip</code></td><td>L'application, la version terminal et les licences dans un dossier.</td></tr>
 <tr><td><code>AtlasPCMonitor-CLI.exe</code></td><td>La <a href="#terminal">version terminal</a>, pour PowerShell ou l'Invite de commandes, sans interface graphique.</td></tr>
 <tr><td><code>SHA256SUMS.txt</code></td><td>Les empreintes SHA-256 de tous les fichiers de la version.</td></tr>
 </tbody></table></div>
 <div class="note"><p><strong>Alerte SmartScreen.</strong> Les exécutables ne sont pas signés : au premier lancement, Windows peut afficher « Windows a protégé votre ordinateur ». Cliquez sur <em>Informations complémentaires</em>, puis sur <em>Exécuter quand même</em>.</p>
 <p>Pour vérifier que le fichier est bien celui publié, comparez son empreinte avec la ligne correspondante de <code>SHA256SUMS.txt</code> :</p>
 <pre>Get-FileHash .\AtlasPCMonitor.exe</pre></div>
-
-<h3 id="installation-sources">Depuis les sources, avec Python</h3>
-<p>Il faut Python 3.9 ou plus récent. Le plus simple est de double-cliquer sur <code>lancer_atlas.bat</code> : au premier lancement, il installe PySide6 (l'interface graphique) pour l'utilisateur courant. À la main :</p>
-<pre>git clone https://github.com/Bulls64/atlas-pc-monitor.git
-cd atlas-pc-monitor
-python -m pip install -r requirements.txt
-python atlas_pc.py</pre>
 
 <h3 id="administrateur">Droits administrateur</h3>
 <p>L'application fonctionne sans droits particuliers, mais certaines sources ne se lisent qu'en session administrateur : le TPM, BitLocker, le démarrage sécurisé, les compteurs de fiabilité des disques (température, heures, usure) et les températures. Le bouton <strong>Relancer en administrateur</strong> apparaît dans la barre latérale quand c'est utile, et chaque page indique pourquoi une information manque. Le constat « Analyse partielle sans droits administrateur » le rappelle aussi.</p>
@@ -227,7 +220,7 @@ python atlas_pc.py</pre>
 <h3 id="windows-11">Critères de Windows 11</h3>
 <p>Le constat Windows 11 vérifie les critères matériels un par un : TPM 2.0, démarrage UEFI, 4 Go de mémoire, 64 Go de stockage, processeur 64 bits avec 2 cœurs à 1 GHz. Le TPM et l'UEFI s'activent souvent dans le BIOS (fTPM, PTT, mode UEFI) avant de conclure à un remplacement. La liste des processeurs pris en charge par Microsoft n'est pas vérifiée.</p>
 <h3 id="seuils">Régler les seuils</h3>
-<p>Les seuils se règlent en tête de <a href="https://github.com/Bulls64/atlas-pc-monitor/blob/main/atlas/findings.py"><code>atlas/findings.py</code></a> (usure des SSD, température des disques, espace libre, usure de la batterie, âge des pilotes, durée sans redémarrage…), pour une version lancée depuis les sources.</p>
+<p>Les seuils se règlent en tête de <a href="https://github.com/Bulls64/atlas-pc-monitor/blob/main/crates/core/src/findings.rs"><code>crates/core/src/findings.rs</code></a> (usure des SSD, température des disques, espace libre, usure de la batterie, âge des pilotes, durée sans redémarrage…), pour une version lancée depuis les sources.</p>
 </section>
 
 <section id="pages">
@@ -307,11 +300,10 @@ python atlas_pc.py</pre>
 <div class="table"><table>
 <thead><tr><th>Installation</th><th>Ce qui se passe</th></tr></thead>
 <tbody>
-<tr><td>Fichier unique <code>AtlasPCMonitor.exe</code></td><td>Remplacé sur place ; l'ancien reste en <code>.old</code> jusqu'au lancement suivant.</td></tr>
-<tr><td>Dossier (<code>AtlasPCMonitor-windows.zip</code>)</td><td><code>_internal</code> et l'exe sont échangés une fois l'application fermée ; vos propres fichiers rangés dans le dossier ne sont pas touchés.</td></tr>
+<tr><td><code>AtlasPCMonitor.exe</code></td><td>Remplacé sur place ; l'ancien reste en <code>.old</code> jusqu'au lancement suivant. Fonctionne aussi depuis les versions 1.1.0 à 1.3.0, écrites en Python.</td></tr>
 <tr><td>AppImage</td><td>Remplacée par la nouvelle AppImage.</td></tr>
 <tr><td>Paquet .deb ou .rpm</td><td>Rien n'est remplacé : les paramètres renvoient vers le nouveau paquet, à installer de la même façon.</td></tr>
-<tr><td>Sources (<code>python atlas_pc.py</code>)</td><td>Rien n'est remplacé : faites <code>git pull</code> ou téléchargez la nouvelle version.</td></tr>
+<tr><td>Sources (<code>cargo run</code>)</td><td>Rien n'est remplacé : faites <code>git pull</code> ou téléchargez la nouvelle version.</td></tr>
 </tbody></table></div>
 <p>Dans un dossier où vous n'avez pas le droit d'écrire (Program Files), relancez en administrateur avant d'installer. La recherche au démarrage est une option, désactivée par défaut.</p>
 <p>Au premier lancement après une mise à jour, une fenêtre <em>Nouveautés de la vX</em> liste les changements de la version, tirés du <a href="https://github.com/Bulls64/atlas-pc-monitor/blob/main/CHANGELOG.md">journal des versions</a>. Elle se rouvre depuis les paramètres.</p>
@@ -330,7 +322,7 @@ python atlas_pc.py</pre>
 
 <section id="ligne-de-commande">
 <h2>Ligne de commande</h2>
-<p><code>AtlasPCMonitor.exe</code> (ou <code>python atlas_pc.py</code>) accepte des options pour tout faire sans ouvrir l'interface. Ces commandes n'ont pas besoin de PySide6, sauf le PDF.</p>
+<p><code>AtlasPCMonitor.exe</code> accepte des options pour tout faire sans ouvrir l'interface.</p>
 <pre>AtlasPCMonitor.exe --json                    <span class="c">inventaire JSON sur la sortie standard</span>
 AtlasPCMonitor.exe --text                    <span class="c">rapport texte</span>
 AtlasPCMonitor.exe -o rapport.html           <span class="c">rapport dans un fichier (.json, .pdf, .html ou .txt)</span>
@@ -360,14 +352,14 @@ AtlasPCMonitor.exe --help</pre>
 
 <section id="terminal">
 <h2>Version terminal</h2>
-<p><code>AtlasPCMonitor-CLI.exe</code> (ou <code>python atlas_cli.py</code>) affiche le même diagnostic dans un terminal (PowerShell, Invite de commandes, Windows Terminal), en couleur, sans interface graphique. C'est un programme console, environ trois fois plus léger que l'application, car il se passe de Qt. Il convient aux scripts et au dépannage à distance.</p>
+<p><code>AtlasPCMonitor-CLI.exe</code> affiche le même diagnostic dans un terminal (PowerShell, Invite de commandes, Windows Terminal), en couleur, sans interface graphique. Elle convient aux scripts et au dépannage à distance.</p>
 <pre>AtlasPCMonitor-CLI.exe                       <span class="c">résumé : poste, constats, composants</span>
 AtlasPCMonitor-CLI.exe constats              <span class="c">tous les constats, avec leurs conseils</span>
 AtlasPCMonitor-CLI.exe voir memoire          <span class="c">une page de détail (voir tout : toutes)</span>
 AtlasPCMonitor-CLI.exe pages                 <span class="c">liste des pages : systeme, processeur, memoire, stockage…</span>
 AtlasPCMonitor-CLI.exe chercher ddr4         <span class="c">recherche dans toutes les pages</span>
 AtlasPCMonitor-CLI.exe comparer ancien.json  <span class="c">ce qui a changé depuis un rapport antérieur</span>
-AtlasPCMonitor-CLI.exe exporter rapport.html <span class="c">rapport en HTML, JSON ou texte</span>
+AtlasPCMonitor-CLI.exe exporter rapport.html <span class="c">rapport en HTML, PDF, JSON ou texte</span>
 AtlasPCMonitor-CLI.exe fiche fiche.html --client "Mme Dupont"
                                              <span class="c">fiche d'intervention</span>
 AtlasPCMonitor-CLI.exe json                  <span class="c">inventaire complet en JSON</span>
@@ -402,7 +394,7 @@ AtlasPCMonitor-CLI.exe -r rapport.json       <span class="c">travaille sur un ra
 <tbody>
 <tr><td><code>0</code></td><td>Tout s'est bien passé.</td></tr>
 <tr><td><code>1</code></td><td>L'analyse du poste a échoué, ou la recherche n'a rien trouvé.</td></tr>
-<tr><td><code>2</code></td><td>Mauvaise utilisation : commande ou page inconnue, fichier illisible, PDF demandé, rapport manquant hors Windows.</td></tr>
+<tr><td><code>2</code></td><td>Mauvaise utilisation : commande ou page inconnue, fichier illisible, rapport manquant hors Windows.</td></tr>
 <tr><td><code>3</code></td><td>Avec <code>--fail-on</code> : un constat du niveau demandé a été trouvé.</td></tr>
 </tbody></table></div>
 <p>Exemple dans un script PowerShell, pour signaler les postes qui ont un problème à corriger :</p>
@@ -414,7 +406,7 @@ if ($LASTEXITCODE -eq 3) { Write-Warning "$env:COMPUTERNAME : intervention néce
 <h2>Linux : visionneuse de rapports</h2>
 <p>L'inventaire se fait sous Windows. Sous Linux, Atlas PC Monitor est une <strong>visionneuse</strong> : il ouvre les rapports JSON faits sur des PC Windows (<em>Exporter le rapport</em>, ou <code>AtlasPCMonitor.exe --json -o rapport.json</code>) et en tire les constats, la fiche d'intervention, les exports et la comparaison.</p>
 <h3 id="appimage">AppImage</h3>
-<p>Elle fonctionne sur toutes les distributions dont la glibc vaut 2.35 ou plus (Ubuntu 22.04, Debian 12, Fedora récente…).</p>
+<p>Elle fonctionne sur toutes les distributions dont la glibc vaut 2.35 ou plus (Ubuntu 22.04, Debian 12, Fedora récente…), avec un pilote OpenGL ou Vulkan.</p>
 <pre>chmod +x AtlasPCMonitor-<span data-version-num>1.4.0</span>-x86_64.AppImage
 ./AtlasPCMonitor-<span data-version-num>1.4.0</span>-x86_64.AppImage                    <span class="c">interface</span>
 ./AtlasPCMonitor-<span data-version-num>1.4.0</span>-x86_64.AppImage rapport.json       <span class="c">ouvre directement un rapport</span>
@@ -427,24 +419,26 @@ sudo dnf install ./atlas-pc-monitor-<span data-version-num>1.4.0</span>-1.x86_64
 sudo zypper install --allow-unsigned-rpm ./atlas-pc-monitor-<span data-version-num>1.4.0</span>-1.x86_64.rpm   <span class="c">openSUSE</span>
 atlas-pc-monitor rapport.json</pre>
 <p>Les paquets ne sont pas signés. Installée ainsi, l'application ne se met pas à jour elle-même : installez le nouveau paquet de la même façon.</p>
-<p>Avec Python, la <a href="#terminal">version terminal</a> lit aussi un rapport sous Linux : <code>python3 atlas_cli.py -r rapport.json</code>.</p>
+<p>La <a href="#terminal">version terminal</a> est incluse : <code>atlas-pc-monitor --cli -r rapport.json</code>, ou <code>--cli</code> en premier argument de l'AppImage.</p>
 </section>
 
 <section id="depannage">
 <h2>Dépannage</h2>
 <dl>
 <dt>Windows bloque le lancement (SmartScreen)</dt>
-<dd>Les exécutables ne sont pas signés. <em>Informations complémentaires</em>, puis <em>Exécuter quand même</em>. Vérifiez l'empreinte avec <code>SHA256SUMS.txt</code> en cas de doute. Le dossier <code>AtlasPCMonitor-windows.zip</code> déclenche moins d'alertes que le fichier unique.</dd>
+<dd>Les exécutables ne sont pas signés. <em>Informations complémentaires</em>, puis <em>Exécuter quand même</em>. Vérifiez l'empreinte avec <code>SHA256SUMS.txt</code> en cas de doute.</dd>
 <dt>Des informations manquent (TPM, BitLocker, températures, usure des disques)</dt>
 <dd>Ces sources demandent une session administrateur : utilisez <strong>Relancer en administrateur</strong>. Certaines restent vides sur une machine virtuelle ou un matériel qui ne les expose pas (températures, batterie, audio) ; la page l'indique.</dd>
 <dt>La mise à jour échoue</dt>
 <dd>Dans un dossier protégé comme Program Files, relancez en administrateur avant d'installer. Si l'empreinte ne correspond pas, rien n'est remplacé : réessayez plus tard ou téléchargez la version à la main.</dd>
-<dt>L'export PDF ne marche pas dans la version terminal</dt>
-<dd>C'est normal : le PDF est mis en page par Qt, que la version terminal n'embarque pas. Utilisez <code>AtlasPCMonitor.exe --pdf -o rapport.pdf</code>.</dd>
 <dt>Pas de couleurs ou des caractères bizarres dans le terminal</dt>
 <dd>Utilisez Windows Terminal ou PowerShell récent. <code>--sans-couleur</code> retire les couleurs.</dd>
 <dt>L'AppImage ne démarre pas</dt>
 <dd>Installez <code>libfuse2</code>, ou lancez-la avec <code>--appimage-extract-and-run</code>. Elle demande une glibc 2.35 ou plus.</dd>
+<dt>Sous Linux, l'interface ne s'ouvre pas (« Failed to create surface »)</dt>
+<dd>Aucun pilote graphique n'est utilisable, ce qui arrive surtout dans une machine virtuelle. Installez le rendu logiciel de Mesa : <code>mesa-vulkan-drivers</code> (Debian, Ubuntu, Fedora) ou <code>libvulkan_lvp</code> (openSUSE).</dd>
+<dt>Sous Linux, « Ouvrir » ou « Exporter » n'affiche rien</dt>
+<dd>Ces fenêtres passent par le portail du bureau (<code>xdg-desktop-portal</code>). Installez-le, ou installez <code>zenity</code>.</dd>
 <dt>Signaler un problème</dt>
 <dd>Ouvrez une <a href="https://github.com/Bulls64/atlas-pc-monitor/issues">issue sur GitHub</a>. Joignez le rapport JSON exporté <strong>en mode partage</strong>, et si besoin le journal <code>--debug</code> (attention : ce journal n'est pas masqué, relisez-le avant de l'envoyer).</dd>
 </dl>
@@ -452,44 +446,41 @@ atlas-pc-monitor rapport.json</pre>
 
 <section id="developpement">
 <h2>Développement</h2>
-<p>Atlas PC Monitor est écrit en Python avec une interface PySide6 (Qt 6). L'analyse, les constats, les pages et les exports ne dépendent pas de Qt.</p>
-<pre>python -m pip install -r requirements-dev.txt
-pytest                          <span class="c">tests (l'interface est testée sans écran)</span>
-ruff check . ; ruff format .    <span class="c">contrôle et mise en forme</span>
-python tools/captures.py [--lang en]
-                                <span class="c">régénère les captures</span>
-python tools/check_scan.py scan.json
-                                <span class="c">vérifie un inventaire Windows réel</span></pre>
+<p>Atlas PC Monitor est écrit en Rust avec une interface <a href="https://www.gpui.rs/">GPUI</a>. L'analyse, les constats, les pages et les exports ne dépendent pas de l'interface. Jusqu'à la 1.3.0, l'application était écrite en Python.</p>
+<pre>cargo test -p atlas-core -p atlas-cli   <span class="c">tests</span>
+cargo run -p atlas-gui                  <span class="c">interface</span>
+cargo clippy --all-targets ; cargo fmt  <span class="c">contrôle et mise en forme</span>
+cargo run -p atlas-core --example check_scan -- scan.json
+                                        <span class="c">vérifie un inventaire Windows réel</span></pre>
 <h3 id="construire">Construire les exécutables</h3>
-<pre>pyinstaller atlas_pc.spec --noconfirm                            <span class="c">dossier dist/AtlasPCMonitor/</span>
-set "ATLAS_ONEFILE=1" &amp;&amp; pyinstaller atlas_pc.spec --noconfirm   <span class="c">fichier unique dist/AtlasPCMonitor.exe</span>
-pyinstaller atlas_cli.spec --noconfirm                           <span class="c">version terminal dist/AtlasPCMonitor-CLI.exe</span>
-tools/build_appimage.sh                                          <span class="c">AppImage (sous Linux)</span>
-tools/build_linux_packages.sh                                    <span class="c">paquets .deb et .rpm (sous Linux)</span></pre>
+<p>Sous Windows, il faut <a href="https://rustup.rs/">Rust</a> et les <em>Build Tools</em> de Visual Studio (« Développement Desktop en C++ », avec le SDK Windows).</p>
+<pre>cargo build --release -p atlas-gui -p atlas-cli   <span class="c">target\release\AtlasPCMonitor.exe et AtlasPCMonitor-CLI.exe</span>
+tools/build_appimage.sh                           <span class="c">AppImage (sous Linux)</span>
+tools/build_linux_packages.sh                     <span class="c">paquets .deb et .rpm (sous Linux)</span></pre>
 <p>La CI GitHub lance les tests sous Linux et Windows, fait un vrai inventaire sur Windows, construit et essaie les exécutables, l'AppImage et les paquets (installés sur Debian, Ubuntu, Fedora et openSUSE). Un tag <code>v*</code> publie la version avec tous ses fichiers et leurs empreintes.</p>
 <h3 id="code">Organisation du code</h3>
 <div class="table"><table>
 <thead><tr><th>Fichier</th><th>Rôle</th></tr></thead>
 <tbody>
-<tr><td><code>atlas_pc.py</code></td><td>lanceur de l'application</td></tr>
-<tr><td><code>atlas_cli.py</code>, <code>atlas/cli.py</code></td><td>version terminal : commandes, couleurs, mise en page</td></tr>
-<tr><td><code>atlas/collect.py</code></td><td>script PowerShell, appel, normalisation de l'inventaire</td></tr>
-<tr><td><code>atlas/findings.py</code></td><td>règles des constats et leurs seuils</td></tr>
-<tr><td><code>atlas/pages.py</code></td><td>contenu des pages, recherche, comparaison de rapports</td></tr>
-<tr><td><code>atlas/upgrade.py</code></td><td>conseiller d'évolution mémoire</td></tr>
-<tr><td><code>atlas/fiche.py</code></td><td>fiche d'intervention A4</td></tr>
-<tr><td><code>atlas/privacy.py</code></td><td>mode partage (masquage des identifiants)</td></tr>
-<tr><td><code>atlas/export.py</code>, <code>atlas/pdf.py</code></td><td>exports JSON, texte, HTML et PDF</td></tr>
-<tr><td><code>atlas/i18n.py</code>, <code>atlas/locale_en.py</code></td><td>choix de la langue et catalogue anglais</td></tr>
-<tr><td><code>atlas/settings.py</code>, <code>atlas/update.py</code></td><td>préférences, relance en administrateur, mises à jour</td></tr>
-<tr><td><code>atlas/gui/</code></td><td>interface PySide6 : thème, plan de carte, barrettes, écrans, fenêtre</td></tr>
-<tr><td><code>tests/</code>, <code>tools/</code>, <code>site/</code></td><td>tests, outils de construction et de vérification, ce site</td></tr>
+<tr><td><code>crates/core/</code></td><td>moteur sans interface ; les fichiers ci-dessous sont dans <code>src/</code></td></tr>
+<tr><td><code>collect.rs</code>, <code>assets/inventory.ps1</code></td><td>script PowerShell, appel, normalisation de l'inventaire</td></tr>
+<tr><td><code>findings.rs</code></td><td>règles des constats et leurs seuils</td></tr>
+<tr><td><code>pages.rs</code></td><td>contenu des pages, recherche, comparaison de rapports</td></tr>
+<tr><td><code>upgrade.rs</code></td><td>conseiller d'évolution mémoire</td></tr>
+<tr><td><code>fiche.rs</code></td><td>fiche d'intervention A4</td></tr>
+<tr><td><code>privacy.rs</code></td><td>mode partage (masquage des identifiants)</td></tr>
+<tr><td><code>export.rs</code>, <code>pdf.rs</code></td><td>exports JSON, texte, HTML et PDF</td></tr>
+<tr><td><code>i18n.rs</code>, <code>assets/locale_en.json</code></td><td>choix de la langue et catalogue anglais</td></tr>
+<tr><td><code>settings.rs</code>, <code>update.rs</code></td><td>préférences, relance en administrateur, mises à jour</td></tr>
+<tr><td><code>crates/gui/</code></td><td>interface GPUI : thème, plan de carte, barrettes, écrans, fenêtre</td></tr>
+<tr><td><code>crates/cli/</code></td><td>version terminal : commandes, couleurs, mise en page</td></tr>
+<tr><td><code>tests/</code>, <code>tools/</code>, <code>site/</code></td><td>inventaire d'exemple, outils de construction, ce site</td></tr>
 </tbody></table></div>
 </section>
 
 <section id="licence">
 <h2>Licence</h2>
-<p>Le code est sous licence <a href="https://github.com/Bulls64/atlas-pc-monitor/blob/main/LICENSE">MIT</a>. Les polices embarquées (Space Grotesk, Inter, IBM Plex Mono) sont sous licence SIL Open Font License. Les exécutables et l'AppImage contiennent aussi Qt et PySide6 (LGPL-3.0) et Python (licence PSF) : voir les <a href="https://github.com/Bulls64/atlas-pc-monitor/blob/main/THIRD-PARTY-NOTICES.md">mentions tierces</a>, livrées avec chaque version.</p>
+<p>Le code est sous licence <a href="https://github.com/Bulls64/atlas-pc-monitor/blob/main/LICENSE">MIT</a>. Les polices embarquées (Space Grotesk, Inter, IBM Plex Mono) sont sous licence SIL Open Font License. Les exécutables contiennent aussi GPUI (Apache-2.0) et d'autres bibliothèques Rust : voir les <a href="https://github.com/Bulls64/atlas-pc-monitor/blob/main/THIRD-PARTY-NOTICES.md">mentions tierces</a>, livrées avec chaque version.</p>
 </section>
 
 </main>
