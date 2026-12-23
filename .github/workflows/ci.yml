@@ -190,7 +190,7 @@ jobs:
           env -u DISPLAY -u WAYLAND_DISPLAY "$app" tests/exemple.json --pdf -o rapport.pdf && head -c 4 rapport.pdf | grep -q "%PDF"
           # Interface sur un vrai serveur X : elle doit s'ouvrir et rester ouverte.
           # Interface on a real X server: it must open and stay open.
-          xvfb-run -a sh -c "\"$app\" tests/exemple.json & pid=\$!; sleep 10; kill -0 \$pid && kill \$pid"
+          xvfb-run -a -s "-screen 0 1280x1024x24" sh -c "\"$app\" tests/exemple.json & pid=\$!; sleep 10; kill -0 \$pid && kill \$pid"
       - name: Installer le paquet .deb sur Ubuntu 22.04
         run: |
           sudo apt-get install -y -q ./dist/atlas-pc-monitor_*_amd64.deb

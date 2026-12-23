@@ -15,5 +15,6 @@ atlas-pc-monitor --cli --lang en -r "$report" findings | grep -q "TO WATCH\|To w
 test -f /usr/share/applications/atlas-pc-monitor.desktop
 grep -q "^Exec=atlas-pc-monitor %f" /usr/share/applications/atlas-pc-monitor.desktop
 test -f /usr/share/icons/hicolor/256x256/apps/atlas-pc-monitor.png
-xvfb-run -a sh -c 'atlas-pc-monitor "$1" & pid=$!; sleep 10; kill -0 $pid && kill $pid' sh "$report"
+# 24 bits : openSUSE ouvre par défaut un écran en 256 couleurs. — 24 bits: openSUSE opens a 256-color screen by default.
+xvfb-run -a -s "-screen 0 1280x1024x24" sh -c 'atlas-pc-monitor "$1" & pid=$!; sleep 10; kill -0 $pid && kill $pid' sh "$report"
 echo "Paquet installé : OK"
