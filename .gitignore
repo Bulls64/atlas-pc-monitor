@@ -4,3 +4,4 @@
 atlas-pc-monitor-*.json
 atlas-pc-monitor-*.txt
 atlas-pc-monitor-*.html
+/build
